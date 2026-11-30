@@ -1,0 +1,996 @@
+[
+  {
+    "publication_id": "2a7c144b611a8c26a1cd04f3",
+    "publication_date": "2026-11-23",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-11-23 | GR | 2026-11-18 | <FT TYPE=\"F\">Braun Hospitality Management GmbH</FT>, in <FT TYPE=\"S\">Flims</FT>, <FT TYPE=\"A\">CHE-407.007.695</FT>, Gesellschaft mit beschrÃ¤nkter Haftung (SHAB Nr. 166 vom 29.08.2023, Publ. 1005825962). Aktiven und Passiven (Fremdkapital) gehen infolge Fusion auf die Table &amp; Vin GmbH (<FT TYPE=\"B\">CHE-253.411.911</FT>), in Flims, Ã¼ber. Die Gesellschaft wird gelÃ¶scht. | status | status.loeschung | fusion | Braun Hospitality Management GmbH | CHE407007695 | CH35040047446 | Flims | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | CANCELLED | 2026-11-23 | 2026-11-23",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "005825962)",
+      "040047446"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-11-23",
+        "sogcId": 1006817655,
+        "registryOfCommerceId": 350,
+        "registryOfCommerceCanton": "GR",
+        "registryOfCommerceJournalId": 5768,
+        "registryOfCommerceJournalDate": "2026-11-18",
+        "message": "<FT TYPE=\"F\">Braun Hospitality Management GmbH</FT>, in <FT TYPE=\"S\">Flims</FT>, <FT TYPE=\"A\">CHE-407.007.695</FT>, Gesellschaft mit beschrÃ¤nkter Haftung (SHAB Nr. 166 vom 29.08.2023, Publ. 1005825962). Aktiven und Passiven (Fremdkapital) gehen infolge Fusion auf die Table &amp; Vin GmbH (<FT TYPE=\"B\">CHE-253.411.911</FT>), in Flims, Ã¼ber. Die Gesellschaft wird gelÃ¶scht.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 7,
+            "key": "status.loeschung"
+          },
+          {
+            "id": 19,
+            "key": "fusion"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Braun Hospitality Management GmbH",
+        "ehraid": 1298894,
+        "uid": "CHE407007695",
+        "chid": "CH35040047446",
+        "legalSeatId": 3732,
+        "legalSeat": "Flims",
+        "registryOfCommerceId": 350,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "CANCELLED",
+        "sogcDate": "2026-11-23",
+        "deletionDate": "2026-11-23"
+      }
+    }
+  },
+  {
+    "publication_id": "75dd36a6962fb7e7535e8aab",
+    "publication_date": "2026-11-23",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-11-23 | BE | 2026-11-18 | <FT TYPE=\"F\">CafÃ© Bar Cecil GmbH</FT>, in <FT TYPE=\"S\">Biel/Bienne</FT>, <FT TYPE=\"A\">CHE-113.810.256</FT>, Gesellschaft mit beschrÃ¤nkter Haftung (SHAB Nr. 219 vom 11.11.2026, Publ. 1006807202). Ausgeschiedene Personen und erloschene Unterschriften: BDO AG (<FT TYPE=\"B\">CHE-305.494.906</FT>), in Biel/Bienne, Revisionsstelle. | aenderungorgane | Café Bar Cecil GmbH | CHE113810256 | CH03640400870 | Biel/Bienne | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-11-23",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006807202)",
+      "03640400870"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-11-23",
+        "sogcId": 1006817089,
+        "registryOfCommerceId": 36,
+        "registryOfCommerceCanton": "BE",
+        "registryOfCommerceJournalId": 21507,
+        "registryOfCommerceJournalDate": "2026-11-18",
+        "message": "<FT TYPE=\"F\">CafÃ© Bar Cecil GmbH</FT>, in <FT TYPE=\"S\">Biel/Bienne</FT>, <FT TYPE=\"A\">CHE-113.810.256</FT>, Gesellschaft mit beschrÃ¤nkter Haftung (SHAB Nr. 219 vom 11.11.2026, Publ. 1006807202). Ausgeschiedene Personen und erloschene Unterschriften: BDO AG (<FT TYPE=\"B\">CHE-305.494.906</FT>), in Biel/Bienne, Revisionsstelle.",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Café Bar Cecil GmbH",
+        "ehraid": 883688,
+        "uid": "CHE113810256",
+        "chid": "CH03640400870",
+        "legalSeatId": 371,
+        "legalSeat": "Biel/Bienne",
+        "registryOfCommerceId": 36,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-11-23",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "1bb2dcd6c5a01d9bc33ee12f",
+    "publication_date": "2026-11-23",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-11-23 | VD | 2026-11-18 | <FT TYPE=\"F\">CafÃ©-restaurant Palais Indien SÃ rl</FT>, Ã  <FT TYPE=\"S\">Vevey</FT>, <FT TYPE=\"A\">CHE-467.487.347</FT> (FOSC du 26.10.2026, p. 0/1006792735). Par dÃ©cision du 16.11.2026, le PrÃ©sident du Tribunal de l&apos;arrondissement de l&apos;Est vaudois a admis la requÃªte en restitution de dÃ©lai et rÃ©voquÃ© le prononcÃ© de faillite rendu le 06.10.2026 contre la sociÃ©tÃ©. | status | status.wiederrufliq | Café-restaurant Palais Indien Sàrl | CHE467487347 | CH55011237134 | Vevey | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-11-23",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006792735)",
+      "011237134"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-11-23",
+        "sogcId": 1006817839,
+        "registryOfCommerceId": 550,
+        "registryOfCommerceCanton": "VD",
+        "registryOfCommerceJournalId": 24105,
+        "registryOfCommerceJournalDate": "2026-11-18",
+        "message": "<FT TYPE=\"F\">CafÃ©-restaurant Palais Indien SÃ rl</FT>, Ã  <FT TYPE=\"S\">Vevey</FT>, <FT TYPE=\"A\">CHE-467.487.347</FT> (FOSC du 26.10.2026, p. 0/1006792735). Par dÃ©cision du 16.11.2026, le PrÃ©sident du Tribunal de l&apos;arrondissement de l&apos;Est vaudois a admis la requÃªte en restitution de dÃ©lai et rÃ©voquÃ© le prononcÃ© de faillite rendu le 06.10.2026 contre la sociÃ©tÃ©.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 6,
+            "key": "status.wiederrufliq"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Café-restaurant Palais Indien Sàrl",
+        "ehraid": 1143139,
+        "uid": "CHE467487347",
+        "chid": "CH55011237134",
+        "legalSeatId": 5890,
+        "legalSeat": "Vevey",
+        "registryOfCommerceId": 550,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-11-23",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "763a537366db5a38a615d1bf",
+    "publication_date": "2026-11-23",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-11-23 | VD | 2026-11-18 | <FT TYPE=\"F\">Distillerie de Montreux Messager</FT>, Ã  <FT TYPE=\"S\">Montreux</FT>, <FT TYPE=\"A\">CHE-352.978.570</FT> (FOSC du 13.02.2019, p. 0/1004565774). L&apos;entreprise individuelle est radiÃ©e par suite de dÃ©cÃ¨s du titulaire. | status | status.loeschung | Distillerie de Montreux Messager | CHE352978570 | CH55011831558 | Montreux | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | CANCELLED | 2026-11-23 | 2026-11-23",
+    "categories": [
+      "spirituosen"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "004565774)",
+      "011831558"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-11-23",
+        "sogcId": 1006817885,
+        "registryOfCommerceId": 550,
+        "registryOfCommerceCanton": "VD",
+        "registryOfCommerceJournalId": 24146,
+        "registryOfCommerceJournalDate": "2026-11-18",
+        "message": "<FT TYPE=\"F\">Distillerie de Montreux Messager</FT>, Ã  <FT TYPE=\"S\">Montreux</FT>, <FT TYPE=\"A\">CHE-352.978.570</FT> (FOSC du 13.02.2019, p. 0/1004565774). L&apos;entreprise individuelle est radiÃ©e par suite de dÃ©cÃ¨s du titulaire.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 7,
+            "key": "status.loeschung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Distillerie de Montreux Messager",
+        "ehraid": 1381400,
+        "uid": "CHE352978570",
+        "chid": "CH55011831558",
+        "legalSeatId": 5886,
+        "legalSeat": "Montreux",
+        "registryOfCommerceId": 550,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "CANCELLED",
+        "sogcDate": "2026-11-23",
+        "deletionDate": "2026-11-23"
+      }
+    }
+  },
+  {
+    "publication_id": "cb456fdf7ab5f53f48425847",
+    "publication_date": "2026-11-23",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-11-23 | TG | 2026-11-18 | <FT TYPE=\"F\">Garmofix SUISSE GmbH in Liquidation</FT>, in <FT TYPE=\"S\">Weinfelden</FT>, <FT TYPE=\"A\">CHE-182.158.116</FT>, Gesellschaft mit beschrÃ¤nkter Haftung (SHAB Nr. 31 vom 16.02.2026, Publ. 1006570908). Mit Entscheid des Bezirksgerichts Weinfelden vom 16.11.2026 wurde Ã¼ber die bereits aufgelÃ¶ste Gesellschaft der Konkurs erÃ¶ffnet und mangels Aktiven eingestellt. | status | status.wiederrufliq | Garmofix SUISSE GmbH in Liquidation | CHE182158116 | CH40044451311 | Weinfelden | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | BEING_CANCELLED | 2026-11-23",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006570908)",
+      "0044451311"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-11-23",
+        "sogcId": 1006817739,
+        "registryOfCommerceId": 440,
+        "registryOfCommerceCanton": "TG",
+        "registryOfCommerceJournalId": 7218,
+        "registryOfCommerceJournalDate": "2026-11-18",
+        "message": "<FT TYPE=\"F\">Garmofix SUISSE GmbH in Liquidation</FT>, in <FT TYPE=\"S\">Weinfelden</FT>, <FT TYPE=\"A\">CHE-182.158.116</FT>, Gesellschaft mit beschrÃ¤nkter Haftung (SHAB Nr. 31 vom 16.02.2026, Publ. 1006570908). Mit Entscheid des Bezirksgerichts Weinfelden vom 16.11.2026 wurde Ã¼ber die bereits aufgelÃ¶ste Gesellschaft der Konkurs erÃ¶ffnet und mangels Aktiven eingestellt.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 6,
+            "key": "status.wiederrufliq"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Garmofix SUISSE GmbH in Liquidation",
+        "ehraid": 1376316,
+        "uid": "CHE182158116",
+        "chid": "CH40044451311",
+        "legalSeatId": 4946,
+        "legalSeat": "Weinfelden",
+        "registryOfCommerceId": 440,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "BEING_CANCELLED",
+        "sogcDate": "2026-11-23",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "112e3d4b34bdf5d1a54343db",
+    "publication_date": "2026-11-23",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-11-23 | TG | 2026-11-18 | <FT TYPE=\"F\">Genossenschaft Messen Weinfelden</FT>, in <FT TYPE=\"S\">Weinfelden</FT>, <FT TYPE=\"A\">CHE-100.585.771</FT>, Genossenschaft (SHAB Nr. 62 vom 29.03.2023, Publ. 1005712298). [Aktualisierung der Funktionsbezeichnung.]. Ausgeschiedene Personen und erloschene Unterschriften: Joss, Peter, von Worb, in Weinfelden, PrÃ¤sident, mit Kollektivunterschrift zu zweien; Lei, Hermann, von Berneck, in Frauenfeld, Mitglied, mit Kollektivunterschrift zu zweien. Eingetragene Personen neu oder mutierend: Wagner, Erwin, von Ebnat-Kappel, in Weinfelden, PrÃ¤sident der Verwaltung, mit Kollektivunterschrift zu zweien [bisher: Mitglied der GeschÃ¤ftsleitung, mit Kollektivunterschrift zu zweien]; MÃ¼ller, Rolf, von Roggwil (TG), in Bischofszell, VizeprÃ¤sident der Verwaltung, mit Kollektivunterschrift zu zweien [bisher: Mitglied, mit Kollektivunterschrift zu zweien]; Brandenberger, Fabienne, von Engelberg, in Ottoberg (MÃ¤rstetten), Mitglied der Verwaltung, mit Kollektivunterschrift zu zweien; Schadegg, Heinz, von Amriswil, in Weinfelden, Mitglied der Verwaltung, mit Kollektivunterschrift zu zweien [bisher: Mitglied, mit Kollektivunterschrift zu zweien]; VÃ¶geli, Max , von Wichtrach, in Weinfelden, Mitglied der Verwaltung, mit Kollektivunterschrift zu zweien [bisher: Mitglied, mit Kollektivunterschrift zu zweien]; Eschenmoser, Hans, von Balgach, in Weinfelden, Mitglied der Verwaltung, mit Kollektivunterschrift zu zweien; Notter, Andreas, von Boswil, in Sulgen, Mitglied der Verwaltung, mit Kollektivunterschrift zu zweien. | aenderungorgane | Genossenschaft Messen Weinfelden | CHE100585771 | CH44050042620 | Weinfelden | 0108 | Genossenschaft | Société coopérative | Cooperativa | Cooperative | Gen | Scoop | Scoop | Coop | ACTIVE | 2026-11-23",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "005712298)",
+      "050042620"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-11-23",
+        "sogcId": 1006817741,
+        "registryOfCommerceId": 440,
+        "registryOfCommerceCanton": "TG",
+        "registryOfCommerceJournalId": 7220,
+        "registryOfCommerceJournalDate": "2026-11-18",
+        "message": "<FT TYPE=\"F\">Genossenschaft Messen Weinfelden</FT>, in <FT TYPE=\"S\">Weinfelden</FT>, <FT TYPE=\"A\">CHE-100.585.771</FT>, Genossenschaft (SHAB Nr. 62 vom 29.03.2023, Publ. 1005712298). [Aktualisierung der Funktionsbezeichnung.]. Ausgeschiedene Personen und erloschene Unterschriften: Joss, Peter, von Worb, in Weinfelden, PrÃ¤sident, mit Kollektivunterschrift zu zweien; Lei, Hermann, von Berneck, in Frauenfeld, Mitglied, mit Kollektivunterschrift zu zweien. Eingetragene Personen neu oder mutierend: Wagner, Erwin, von Ebnat-Kappel, in Weinfelden, PrÃ¤sident der Verwaltung, mit Kollektivunterschrift zu zweien [bisher: Mitglied der GeschÃ¤ftsleitung, mit Kollektivunterschrift zu zweien]; MÃ¼ller, Rolf, von Roggwil (TG), in Bischofszell, VizeprÃ¤sident der Verwaltung, mit Kollektivunterschrift zu zweien [bisher: Mitglied, mit Kollektivunterschrift zu zweien]; Brandenberger, Fabienne, von Engelberg, in Ottoberg (MÃ¤rstetten), Mitglied der Verwaltung, mit Kollektivunterschrift zu zweien; Schadegg, Heinz, von Amriswil, in Weinfelden, Mitglied der Verwaltung, mit Kollektivunterschrift zu zweien [bisher: Mitglied, mit Kollektivunterschrift zu zweien]; VÃ¶geli, Max , von Wichtrach, in Weinfelden, Mitglied der Verwaltung, mit Kollektivunterschrift zu zweien [bisher: Mitglied, mit Kollektivunterschrift zu zweien]; Eschenmoser, Hans, von Balgach, in Weinfelden, Mitglied der Verwaltung, mit Kollektivunterschrift zu zweien; Notter, Andreas, von Boswil, in Sulgen, Mitglied der Verwaltung, mit Kollektivunterschrift zu zweien.",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Genossenschaft Messen Weinfelden",
+        "ehraid": 386086,
+        "uid": "CHE100585771",
+        "chid": "CH44050042620",
+        "legalSeatId": 4946,
+        "legalSeat": "Weinfelden",
+        "registryOfCommerceId": 440,
+        "legalForm": {
+          "id": 5,
+          "uid": "0108",
+          "name": {
+            "de": "Genossenschaft",
+            "fr": "Société coopérative",
+            "it": "Cooperativa",
+            "en": "Cooperative"
+          },
+          "shortName": {
+            "de": "Gen",
+            "fr": "Scoop",
+            "it": "Scoop",
+            "en": "Coop"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-11-23",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "296373ca2773ca8b1275aa87",
+    "publication_date": "2026-11-23",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-11-23 | AG | 2026-11-18 | <FT TYPE=\"N\">Lusoria Antunes de Leandro Carita</FT>, in <FT TYPE=\"5\">Endingen</FT>, <FT TYPE=\"A\">CHE-338.407.050</FT>, Schlattstrasse 10, 5304 Endingen, Einzelunternehmen (Neueintragung). Zweck: Import und Handel mit Weinen, Lebensmitteln und weiteren Genussprodukten, insbesondere aus Portugal, sowie deren Verkauf Ã¼ber den Onlinehandel und andere VertriebskanÃ¤le. Eingetragene Personen: Antunes de Leandro Carita, Rita Margarida, portugiesische StaatsangehÃ¶rige, in Endingen, Inhaberin, mit Einzelunterschrift. | status | status.neu | Lusoria Antunes de Leandro Carita | CHE338407050 | CH40016150612 | Endingen | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-11-23",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "0016150612"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-11-23",
+        "sogcId": 1006817680,
+        "registryOfCommerceId": 400,
+        "registryOfCommerceCanton": "AG",
+        "registryOfCommerceJournalId": 16455,
+        "registryOfCommerceJournalDate": "2026-11-18",
+        "message": "<FT TYPE=\"N\">Lusoria Antunes de Leandro Carita</FT>, in <FT TYPE=\"5\">Endingen</FT>, <FT TYPE=\"A\">CHE-338.407.050</FT>, Schlattstrasse 10, 5304 Endingen, Einzelunternehmen (Neueintragung). Zweck: Import und Handel mit Weinen, Lebensmitteln und weiteren Genussprodukten, insbesondere aus Portugal, sowie deren Verkauf Ã¼ber den Onlinehandel und andere VertriebskanÃ¤le. Eingetragene Personen: Antunes de Leandro Carita, Rita Margarida, portugiesische StaatsangehÃ¶rige, in Endingen, Inhaberin, mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Lusoria Antunes de Leandro Carita",
+        "ehraid": 1777860,
+        "uid": "CHE338407050",
+        "chid": "CH40016150612",
+        "legalSeatId": 4305,
+        "legalSeat": "Endingen",
+        "registryOfCommerceId": 400,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-11-23",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "6c2eb3b7632b29bb35cf4afc",
+    "publication_date": "2026-11-23",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-11-23 | ZH | 2026-11-18 | <FT TYPE=\"N\">MaPa Living GmbH</FT>, in <FT TYPE=\"5\">Weiningen (ZH)</FT>, <FT TYPE=\"A\">CHE-231.037.359</FT>, Niederholzstrasse 5, 8951 Fahrweid, Gesellschaft mit beschrÃ¤nkter Haftung (Neueintragung). Statutendatum: 17.11.2026. Zweck: Die Gesellschaft bezweckt die Beratung und Realisierung von KÃ¼chenprojekten von der Planung und Projektierung bis zur Ãœbergabe. Dazu gehÃ¶ren insbesondere die Gestaltung, Lieferung, Montage und Installation von KÃ¼chen, KÃ¼chengerÃ¤ten und KÃ¼cheneinrichtungen sowie die Koordination der beteiligten Gewerke. Sie fÃ¼hrt auch weitere Innenausbauten aus, insbesondere EinbauschrÃ¤nke. Die Gesellschaft Ã¼bernimmt bei Neubauten und Umbauten die AusfÃ¼hrung von Badezimmern und SanitÃ¤rbereichen als Gesamtleistung. Dazu gehÃ¶ren insbesondere die Lieferung und Montage, die Koordination der beteiligten Gewerke, die Bauleitung und die Ãœbergabe. Die Gesellschaft betreibt den Handel mit KÃ¼chen, KÃ¼chengerÃ¤ten, MÃ¶beln, EinrichtungsgegenstÃ¤nden, Baumaterialien und ZubehÃ¶r aller Art sowie mit sÃ¤mtlichen Materialien und Ausstattungen fÃ¼r Badezimmer und SanitÃ¤rbereiche, insbesondere mit SanitÃ¤rkeramik, keramischen Wand- und BodenbelÃ¤gen, BadmÃ¶beln, Armaturen aller Art einschliesslich Unterbau- und Unterputzarmaturen sowie EinbaukÃ¶rpern und Installationsmaterial. Die Gesellschaft Ã¼bernimmt als Generalunternehmerin (GU) oder Totalunternehmerin (TU) AuftrÃ¤ge fÃ¼r Neubauten, Umbauten und Sanierungen. Ihre Leistungen umfassen je nach Auftrag die Planung und Projektierung, die Bauleitung, die Vergabe und Koordination von Leistungen an Subunternehmen, die AusfÃ¼hrung sowie die Ãœbergabe. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle GeschÃ¤fte tÃ¤tigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, v",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "02040943127"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-11-23",
+        "sogcId": 1006816827,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 54150,
+        "registryOfCommerceJournalDate": "2026-11-18",
+        "message": "<FT TYPE=\"N\">MaPa Living GmbH</FT>, in <FT TYPE=\"5\">Weiningen (ZH)</FT>, <FT TYPE=\"A\">CHE-231.037.359</FT>, Niederholzstrasse 5, 8951 Fahrweid, Gesellschaft mit beschrÃ¤nkter Haftung (Neueintragung). Statutendatum: 17.11.2026. Zweck: Die Gesellschaft bezweckt die Beratung und Realisierung von KÃ¼chenprojekten von der Planung und Projektierung bis zur Ãœbergabe. Dazu gehÃ¶ren insbesondere die Gestaltung, Lieferung, Montage und Installation von KÃ¼chen, KÃ¼chengerÃ¤ten und KÃ¼cheneinrichtungen sowie die Koordination der beteiligten Gewerke. Sie fÃ¼hrt auch weitere Innenausbauten aus, insbesondere EinbauschrÃ¤nke. Die Gesellschaft Ã¼bernimmt bei Neubauten und Umbauten die AusfÃ¼hrung von Badezimmern und SanitÃ¤rbereichen als Gesamtleistung. Dazu gehÃ¶ren insbesondere die Lieferung und Montage, die Koordination der beteiligten Gewerke, die Bauleitung und die Ãœbergabe. Die Gesellschaft betreibt den Handel mit KÃ¼chen, KÃ¼chengerÃ¤ten, MÃ¶beln, EinrichtungsgegenstÃ¤nden, Baumaterialien und ZubehÃ¶r aller Art sowie mit sÃ¤mtlichen Materialien und Ausstattungen fÃ¼r Badezimmer und SanitÃ¤rbereiche, insbesondere mit SanitÃ¤rkeramik, keramischen Wand- und BodenbelÃ¤gen, BadmÃ¶beln, Armaturen aller Art einschliesslich Unterbau- und Unterputzarmaturen sowie EinbaukÃ¶rpern und Installationsmaterial. Die Gesellschaft Ã¼bernimmt als Generalunternehmerin (GU) oder Totalunternehmerin (TU) AuftrÃ¤ge fÃ¼r Neubauten, Umbauten und Sanierungen. Ihre Leistungen umfassen je nach Auftrag die Planung und Projektierung, die Bauleitung, die Vergabe und Koordination von Leistungen an Subunternehmen, die AusfÃ¼hrung sowie die Ãœbergabe. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle GeschÃ¤fte tÃ¤tigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, verÃ¤ussern und verwalten. Sie kann auch Finanzierungen fÃ¼r eigene oder fremde Rechnung vornehmen sowie Garantien und BÃ¼rgschaften fÃ¼r Tochtergesellschaften und Dritte eingehen. Stammkapital: CHF 20&apos;000.00. Publikationsorgan: SHAB. Mitteilungen der GeschÃ¤ftsfÃ¼hrung an die Gesellschafter erfolgen per Brief, E-Mail oder Telefax an die im Anteilbuch verzeichneten Adressen. GemÃ¤ss ErklÃ¤rung bei der GrÃ¼ndung der Gesellschaft wird auf eine eingeschrÃ¤nkte Revision verzichtet. Eingetragene Personen: Machado Mendes, LuÃ­s Armindo, portugiesischer StaatsangehÃ¶riger, in Weiningen (ZH), Gesellschafter und GeschÃ¤ftsfÃ¼hrer, mit Einzelunterschrift, mit 200 Stammanteilen zu je CHF 100.00.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "MaPa Living GmbH",
+        "ehraid": 1777765,
+        "uid": "CHE231037359",
+        "chid": "CH02040943127",
+        "legalSeatId": 251,
+        "legalSeat": "Weiningen (ZH)",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-11-23",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "593541073914639f71c9ecfa",
+    "publication_date": "2026-11-23",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-11-23 | ZH | 2026-11-18 | <FT TYPE=\"F\">Protektor Profil GmbH</FT>, in <FT TYPE=\"S\">Regensdorf</FT>, <FT TYPE=\"A\">CHE-104.859.571</FT>, Gesellschaft mit beschrÃ¤nkter Haftung (SHAB Nr. 146 vom 31.07.2026, Publ. 1006720941). Ausgeschiedene Personen und erloschene Unterschriften: Speidel, Yves, von DÃ¼bendorf, in Weiningen (ZH), GeschÃ¤ftsfÃ¼hrer, mit Einzelunterschrift. Eingetragene Personen neu oder mutierend: Metzger, Dr. Andreas, deutscher StaatsangehÃ¶riger, in Baden-Baden (DE), GeschÃ¤ftsfÃ¼hrer, mit Einzelunterschrift [bisher: Vorsitzender der GeschÃ¤ftsfÃ¼hrung, mit Einzelunterschrift]; Dittli, Beat, von Gurtnellen, in Buochs, mit Kollektivunterschrift zu zweien; Eichner, Frank, deutscher StaatsangehÃ¶riger, in Freienbach, mit Kollektivunterschrift zu zweien; Frischke, Jan-Phillip, deutscher StaatsangehÃ¶riger, in Rue, mit Kollektivunterschrift zu zweien; Mertens, Johannes, deutscher StaatsangehÃ¶riger, in Winterthur, mit Kollektivunterschrift zu zweien. | aenderungorgane | Protektor Profil GmbH | CHE104859571 | CH02040191978 | Regensdorf | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-11-23",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006720941)",
+      "02040191978"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-11-23",
+        "sogcId": 1006816961,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 54284,
+        "registryOfCommerceJournalDate": "2026-11-18",
+        "message": "<FT TYPE=\"F\">Protektor Profil GmbH</FT>, in <FT TYPE=\"S\">Regensdorf</FT>, <FT TYPE=\"A\">CHE-104.859.571</FT>, Gesellschaft mit beschrÃ¤nkter Haftung (SHAB Nr. 146 vom 31.07.2026, Publ. 1006720941). Ausgeschiedene Personen und erloschene Unterschriften: Speidel, Yves, von DÃ¼bendorf, in Weiningen (ZH), GeschÃ¤ftsfÃ¼hrer, mit Einzelunterschrift. Eingetragene Personen neu oder mutierend: Metzger, Dr. Andreas, deutscher StaatsangehÃ¶riger, in Baden-Baden (DE), GeschÃ¤ftsfÃ¼hrer, mit Einzelunterschrift [bisher: Vorsitzender der GeschÃ¤ftsfÃ¼hrung, mit Einzelunterschrift]; Dittli, Beat, von Gurtnellen, in Buochs, mit Kollektivunterschrift zu zweien; Eichner, Frank, deutscher StaatsangehÃ¶riger, in Freienbach, mit Kollektivunterschrift zu zweien; Frischke, Jan-Phillip, deutscher StaatsangehÃ¶riger, in Rue, mit Kollektivunterschrift zu zweien; Mertens, Johannes, deutscher StaatsangehÃ¶riger, in Winterthur, mit Kollektivunterschrift zu zweien.",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Protektor Profil GmbH",
+        "ehraid": 440715,
+        "uid": "CHE104859571",
+        "chid": "CH02040191978",
+        "legalSeatId": 96,
+        "legalSeat": "Regensdorf",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-11-23",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "d114f839fafaea0336d52e2a",
+    "publication_date": "2026-11-23",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-11-23 | SH | 2026-11-18 | <FT TYPE=\"N\">Quattrocchi Fahrzeugtransfer &amp; Logistik</FT>, in <FT TYPE=\"5\">Schaffhausen</FT>, <FT TYPE=\"A\">CHE-301.450.525</FT>, Weinsteig 209, 8200 Schaffhausen, Einzelunternehmen (Neueintragung). Zweck: ÃœberfÃ¼hrung von Neu- und Gebrauchtwagen. Hol- und Bringservice fÃ¼r LeasingrÃ¼cklÃ¤ufer. Eingetragene Personen: Quattrocchi, Salvatore, italienischer StaatsangehÃ¶riger, in Schaffhausen, Inhaber, mit Einzelunterschrift. | status | status.neu | Quattrocchi Fahrzeugtransfer & Logistik | CHE301450525 | CH29010231700 | Schaffhausen | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-11-23",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "010231700"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-11-23",
+        "sogcId": 1006817556,
+        "registryOfCommerceId": 290,
+        "registryOfCommerceCanton": "SH",
+        "registryOfCommerceJournalId": 2276,
+        "registryOfCommerceJournalDate": "2026-11-18",
+        "message": "<FT TYPE=\"N\">Quattrocchi Fahrzeugtransfer &amp; Logistik</FT>, in <FT TYPE=\"5\">Schaffhausen</FT>, <FT TYPE=\"A\">CHE-301.450.525</FT>, Weinsteig 209, 8200 Schaffhausen, Einzelunternehmen (Neueintragung). Zweck: ÃœberfÃ¼hrung von Neu- und Gebrauchtwagen. Hol- und Bringservice fÃ¼r LeasingrÃ¼cklÃ¤ufer. Eingetragene Personen: Quattrocchi, Salvatore, italienischer StaatsangehÃ¶riger, in Schaffhausen, Inhaber, mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Quattrocchi Fahrzeugtransfer & Logistik",
+        "ehraid": 1777699,
+        "uid": "CHE301450525",
+        "chid": "CH29010231700",
+        "legalSeatId": 2939,
+        "legalSeat": "Schaffhausen",
+        "registryOfCommerceId": 290,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-11-23",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "a9a634d8e673dc7b4c688dc3",
+    "publication_date": "2026-11-23",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-11-23 | OW | 2026-11-18 | <FT TYPE=\"F\">Restaurant Gerschnialp CafÃ© Ritz AG</FT>, in <FT TYPE=\"S\">Engelberg</FT>, <FT TYPE=\"A\">CHE-397.991.360</FT>, Aktiengesellschaft (SHAB Nr. 232 vom 29.11.2018, Publ. 1004508583). Ausgeschiedene Personen und erloschene Unterschriften: HÃ¤cki, Paul Anton, von Engelberg, in Engelberg, PrÃ¤sident, mit Einzelunterschrift; HÃ¤cki-Steiner, Berta Walburga genannt Wally, von Engelberg, in Engelberg, Mitglied, mit Einzelunterschrift. Eingetragene Personen neu oder mutierend: HÃ¤cki, Christine Helena, von Engelberg, in Engelberg, Mitglied des Verwaltungsrates, mit Einzelunterschrift; HÃ¤cki, Andreas, von Engelberg, in Engelberg, GeschÃ¤ftsfÃ¼hrer, PrÃ¤sident des Verwaltungsrates, mit Einzelunterschrift [bisher: GeschÃ¤ftsfÃ¼hrer, mit Einzelunterschrift]. | aenderungorgane | Restaurant Gerschnialp Café Ritz AG | CHE397991360 | CH14030044046 | Engelberg | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-11-23",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "004508583)",
+      "030044046"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-11-23",
+        "sogcId": 1006817285,
+        "registryOfCommerceId": 140,
+        "registryOfCommerceCanton": "OW",
+        "registryOfCommerceJournalId": 1295,
+        "registryOfCommerceJournalDate": "2026-11-18",
+        "message": "<FT TYPE=\"F\">Restaurant Gerschnialp CafÃ© Ritz AG</FT>, in <FT TYPE=\"S\">Engelberg</FT>, <FT TYPE=\"A\">CHE-397.991.360</FT>, Aktiengesellschaft (SHAB Nr. 232 vom 29.11.2018, Publ. 1004508583). Ausgeschiedene Personen und erloschene Unterschriften: HÃ¤cki, Paul Anton, von Engelberg, in Engelberg, PrÃ¤sident, mit Einzelunterschrift; HÃ¤cki-Steiner, Berta Walburga genannt Wally, von Engelberg, in Engelberg, Mitglied, mit Einzelunterschrift. Eingetragene Personen neu oder mutierend: HÃ¤cki, Christine Helena, von Engelberg, in Engelberg, Mitglied des Verwaltungsrates, mit Einzelunterschrift; HÃ¤cki, Andreas, von Engelberg, in Engelberg, GeschÃ¤ftsfÃ¼hrer, PrÃ¤sident des Verwaltungsrates, mit Einzelunterschrift [bisher: GeschÃ¤ftsfÃ¼hrer, mit Einzelunterschrift].",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Restaurant Gerschnialp Café Ritz AG",
+        "ehraid": 1134173,
+        "uid": "CHE397991360",
+        "chid": "CH14030044046",
+        "legalSeatId": 1402,
+        "legalSeat": "Engelberg",
+        "registryOfCommerceId": 140,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-11-23",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "5fbd856ab78098b1809e3d8a",
+    "publication_date": "2026-11-23",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-11-23 | LU | 2026-11-18 | <FT TYPE=\"N\">Venturi Drinks GmbH</FT>, in <FT TYPE=\"5\">Luzern</FT>, <FT TYPE=\"A\">CHE-275.646.173</FT>, Seeburgstrasse 39, 6006 Luzern, Gesellschaft mit beschrÃ¤nkter Haftung (Neueintragung). Statutendatum: 16.11.2026. Zweck: Die Gesellschaft bezweckt den Import, Export, Handel und Vertrieb von alkoholischen und alkoholfreien GetrÃ¤nken aller Art sowie die Vermietung, den Verkauf, die Installation und Wartung von GetrÃ¤nke-Schankanlagen und Barequipment sowie die Erbringung von Beratungs-, Schulungs- und Serviceleistungen fÃ¼r Gastronomie, Hotellerie, Events und Handel und kann Beteiligungen eingehen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle GeschÃ¤fte tÃ¤tigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, verÃ¤ussern und verwalten. Sie kann auch Finanzierungen fÃ¼r eigene oder fremde Rechnung vornehmen sowie Sicherheiten fÃ¼r Verbindlichkeiten verbundener Gesellschaften abgeben. Stammkapital: CHF 20&apos;000.00. Publikationsorgan: SHAB. Mitteilungen erfolgen schriftlich (einschliesslich E-Mail oder in einer anderen Form der Ãœbermittlung, die den Nachweis der Mitteilung durch Text ermÃ¶glicht). GemÃ¤ss ErklÃ¤rung bei der GrÃ¼ndung der Gesellschaft wird auf eine eingeschrÃ¤nkte Revision verzichtet. Eingetragene Personen: Martd GmbH (HRB 240493), in Assling (DE), Gesellschafterin, mit 20&apos;000 Stammanteilen zu je CHF 1.00; Lechler, Martin, deutscher StaatsangehÃ¶riger, in Assling (DE), GeschÃ¤ftsfÃ¼hrer, mit Einzelunterschrift; Suter, Patricia Alexandra, von KÃ¶lliken, in KÃ¼ssnacht (SZ), mit Einzelunterschrift. | status | status.neu | Venturi Drinks GmbH | CHE275646173 | CH10048249233 | Luzern | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited",
+    "categories": [
+      "allgemein"
+    ],
+    "confidence": 60,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "0048249233"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-11-23",
+        "sogcId": 1006817188,
+        "registryOfCommerceId": 100,
+        "registryOfCommerceCanton": "LU",
+        "registryOfCommerceJournalId": 12119,
+        "registryOfCommerceJournalDate": "2026-11-18",
+        "message": "<FT TYPE=\"N\">Venturi Drinks GmbH</FT>, in <FT TYPE=\"5\">Luzern</FT>, <FT TYPE=\"A\">CHE-275.646.173</FT>, Seeburgstrasse 39, 6006 Luzern, Gesellschaft mit beschrÃ¤nkter Haftung (Neueintragung). Statutendatum: 16.11.2026. Zweck: Die Gesellschaft bezweckt den Import, Export, Handel und Vertrieb von alkoholischen und alkoholfreien GetrÃ¤nken aller Art sowie die Vermietung, den Verkauf, die Installation und Wartung von GetrÃ¤nke-Schankanlagen und Barequipment sowie die Erbringung von Beratungs-, Schulungs- und Serviceleistungen fÃ¼r Gastronomie, Hotellerie, Events und Handel und kann Beteiligungen eingehen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle GeschÃ¤fte tÃ¤tigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, verÃ¤ussern und verwalten. Sie kann auch Finanzierungen fÃ¼r eigene oder fremde Rechnung vornehmen sowie Sicherheiten fÃ¼r Verbindlichkeiten verbundener Gesellschaften abgeben. Stammkapital: CHF 20&apos;000.00. Publikationsorgan: SHAB. Mitteilungen erfolgen schriftlich (einschliesslich E-Mail oder in einer anderen Form der Ãœbermittlung, die den Nachweis der Mitteilung durch Text ermÃ¶glicht). GemÃ¤ss ErklÃ¤rung bei der GrÃ¼ndung der Gesellschaft wird auf eine eingeschrÃ¤nkte Revision verzichtet. Eingetragene Personen: Martd GmbH (HRB 240493), in Assling (DE), Gesellschafterin, mit 20&apos;000 Stammanteilen zu je CHF 1.00; Lechler, Martin, deutscher StaatsangehÃ¶riger, in Assling (DE), GeschÃ¤ftsfÃ¼hrer, mit Einzelunterschrift; Suter, Patricia Alexandra, von KÃ¶lliken, in KÃ¼ssnacht (SZ), mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Venturi Drinks GmbH",
+        "ehraid": 1777893,
+        "uid": "CHE275646173",
+        "chid": "CH10048249233",
+        "legalSeatId": 1061,
+        "legalSeat": "Luzern",
+        "registryOfCommerceId": 100,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-11-23",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "a328cb79cbcf4a7f2a8bd83a",
+    "publication_date": "2026-11-23",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-11-23 | BE | 2026-11-18 | <FT TYPE=\"F\">Von Graffenried Bissig Architekten AG</FT>, in <FT TYPE=\"S\">Bern</FT>, <FT TYPE=\"A\">CHE-429.404.283</FT>, Aktiengesellschaft (SHAB Nr. 210 vom 29.10.2026, Publ. 1006795599). Ausgeschiedene Personen und erloschene Unterschriften: Bieri, Philipp Niklaus, von Ostermundigen, in Stettlen, mit Kollektivprokura zu zweien; Zanin, Tamara, von Oftringen, in Laupen BE (Laupen), mit Kollektivprokura zu zweien. Eingetragene Personen neu oder mutierend: Messerli, Ralph, von RÃ¼eggisberg, in WÃ¼nnewil (WÃ¼nnewil-Flamatt), mit Kollektivprokura zu zweien; Rast, Julian Till, von Hitzkirch, in Ostermundigen, mit Kollektivprokura zu zweien. | aenderungorgane | Von Graffenried Bissig Architekten AG | CHE429404283 | CH03630944665 | Bern | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-11-23",
+    "categories": [
+      "bier"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006795599)",
+      "03630944665"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-11-23",
+        "sogcId": 1006817140,
+        "registryOfCommerceId": 36,
+        "registryOfCommerceCanton": "BE",
+        "registryOfCommerceJournalId": 21558,
+        "registryOfCommerceJournalDate": "2026-11-18",
+        "message": "<FT TYPE=\"F\">Von Graffenried Bissig Architekten AG</FT>, in <FT TYPE=\"S\">Bern</FT>, <FT TYPE=\"A\">CHE-429.404.283</FT>, Aktiengesellschaft (SHAB Nr. 210 vom 29.10.2026, Publ. 1006795599). Ausgeschiedene Personen und erloschene Unterschriften: Bieri, Philipp Niklaus, von Ostermundigen, in Stettlen, mit Kollektivprokura zu zweien; Zanin, Tamara, von Oftringen, in Laupen BE (Laupen), mit Kollektivprokura zu zweien. Eingetragene Personen neu oder mutierend: Messerli, Ralph, von RÃ¼eggisberg, in WÃ¼nnewil (WÃ¼nnewil-Flamatt), mit Kollektivprokura zu zweien; Rast, Julian Till, von Hitzkirch, in Ostermundigen, mit Kollektivprokura zu zweien.",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Von Graffenried Bissig Architekten AG",
+        "ehraid": 1590704,
+        "uid": "CHE429404283",
+        "chid": "CH03630944665",
+        "legalSeatId": 351,
+        "legalSeat": "Bern",
+        "registryOfCommerceId": 36,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-11-23",
+        "deletionDate": null
+      }
+    }
+  }
+]
