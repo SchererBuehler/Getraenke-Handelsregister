@@ -1,0 +1,1713 @@
+[
+  {
+    "publication_id": "21161e0f7083b182f73f07cf",
+    "publication_date": "2026-12-03",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | ZH | 2026-11-30 | <FT TYPE=\"F\">Aspects GmbH</FT>, in <FT TYPE=\"S\">Weiningen (ZH)</FT>, <FT TYPE=\"A\">CHE-110.619.710</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 99 vom 23.05.2014, S.0, Publ. 1517803). Firma neu: <FT TYPE=\"N\">Aspects GmbH in Liquidation</FT>. Uebersetzungen der Firma neu: <FT TYPE=\"V\">(Aspects Ltd. liab. co. in liquidation) (Aspects Sarl en liquidation)</FT>. Die Gesellschaft ist mit Beschluss der Gesellschafterversammlung vom 24.11.2026 aufgelöst. Eingetragene Personen neu oder mutierend: Schmidt, Ralph, deutscher Staatsangehöriger, in Weiningen (ZH), Gesellschafter und Geschäftsführer, Liquidator, mit Einzelunterschrift, mit 2 Stammanteilen zu je CHF 10&apos;000.00 [bisher: Gesellschafter und Geschäftsführer, mit Einzelunterschrift]. | status | status.aufl | status.aufl.liq | firmenaenderung | aenderungorgane | Aspects GmbH in Liquidation | CHE110619710 | CH17040048256 | Weiningen (ZH) | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | BEING_CANCELLED | 2026-12-03",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "040048256"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006827095,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 56019,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">Aspects GmbH</FT>, in <FT TYPE=\"S\">Weiningen (ZH)</FT>, <FT TYPE=\"A\">CHE-110.619.710</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 99 vom 23.05.2014, S.0, Publ. 1517803). Firma neu: <FT TYPE=\"N\">Aspects GmbH in Liquidation</FT>. Uebersetzungen der Firma neu: <FT TYPE=\"V\">(Aspects Ltd. liab. co. in liquidation) (Aspects Sarl en liquidation)</FT>. Die Gesellschaft ist mit Beschluss der Gesellschafterversammlung vom 24.11.2026 aufgelöst. Eingetragene Personen neu oder mutierend: Schmidt, Ralph, deutscher Staatsangehöriger, in Weiningen (ZH), Gesellschafter und Geschäftsführer, Liquidator, mit Einzelunterschrift, mit 2 Stammanteilen zu je CHF 10&apos;000.00 [bisher: Gesellschafter und Geschäftsführer, mit Einzelunterschrift].",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 3,
+            "key": "status.aufl"
+          },
+          {
+            "id": 4,
+            "key": "status.aufl.liq"
+          },
+          {
+            "id": 9,
+            "key": "firmenaenderung"
+          },
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Aspects GmbH in Liquidation",
+        "ehraid": 743727,
+        "uid": "CHE110619710",
+        "chid": "CH17040048256",
+        "legalSeatId": 251,
+        "legalSeat": "Weiningen (ZH)",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "BEING_CANCELLED",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "4f5a8a45293c4de0370aa786",
+    "publication_date": "2026-12-03",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | VD | 2026-11-30 | <FT TYPE=\"F\">Brasserie La Mine de Bex SA en liquidation</FT>, à <FT TYPE=\"S\">Bex</FT>, <FT TYPE=\"A\">CHE-317.443.904</FT> (FOSC du 27.11.2026, p. 0/1006822779). Le président du Tribunal de l&apos;arrondissement de l&apos;Est vaudois a prononcé le 26.11.2026 l&apos;effet suspensif de la décision de dissolution rendue le 14.09.2026. La raison de commerce redevient <FT TYPE=\"N\">Brasserie La Mine de Bex SA</FT>. | status | status.wiederrufliq | Brasserie La Mine de Bex SA | CHE317443904 | CH55011965121 | Bex | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-03",
+    "categories": [
+      "bier"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006822779)",
+      "011965121"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006828178,
+        "registryOfCommerceId": 550,
+        "registryOfCommerceCanton": "VD",
+        "registryOfCommerceJournalId": 25027,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">Brasserie La Mine de Bex SA en liquidation</FT>, à <FT TYPE=\"S\">Bex</FT>, <FT TYPE=\"A\">CHE-317.443.904</FT> (FOSC du 27.11.2026, p. 0/1006822779). Le président du Tribunal de l&apos;arrondissement de l&apos;Est vaudois a prononcé le 26.11.2026 l&apos;effet suspensif de la décision de dissolution rendue le 14.09.2026. La raison de commerce redevient <FT TYPE=\"N\">Brasserie La Mine de Bex SA</FT>.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 6,
+            "key": "status.wiederrufliq"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Brasserie La Mine de Bex SA",
+        "ehraid": 1495801,
+        "uid": "CHE317443904",
+        "chid": "CH55011965121",
+        "legalSeatId": 5402,
+        "legalSeat": "Bex",
+        "registryOfCommerceId": 550,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "abe82ea0281ec81d1cd4e322",
+    "publication_date": "2026-12-03",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | VS | 2026-11-30 | <FT TYPE=\"F\">Café Bar le Rendez-vous Bogo Maurizio</FT>, à <FT TYPE=\"S\">Conthey</FT>, <FT TYPE=\"A\">CHE-471.185.530</FT>, entreprise individuelle (No. FOSC 228 du 23.11.2018, Publ. 1004505038). Radiation par suite de cessation d&apos;activité. | status | status.loeschung | Café Bar le Rendez-vous Bogo Maurizio | CHE471185530 | CH62610191192 | Conthey | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | CANCELLED | 2026-12-03 | 2026-12-03",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "004505038)"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006828307,
+        "registryOfCommerceId": 626,
+        "registryOfCommerceCanton": "VS",
+        "registryOfCommerceJournalId": 5263,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">Café Bar le Rendez-vous Bogo Maurizio</FT>, à <FT TYPE=\"S\">Conthey</FT>, <FT TYPE=\"A\">CHE-471.185.530</FT>, entreprise individuelle (No. FOSC 228 du 23.11.2018, Publ. 1004505038). Radiation par suite de cessation d&apos;activité.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 7,
+            "key": "status.loeschung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Café Bar le Rendez-vous Bogo Maurizio",
+        "ehraid": 1370952,
+        "uid": "CHE471185530",
+        "chid": "CH62610191192",
+        "legalSeatId": 6023,
+        "legalSeat": "Conthey",
+        "registryOfCommerceId": 626,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "CANCELLED",
+        "sogcDate": "2026-12-03",
+        "deletionDate": "2026-12-03"
+      }
+    }
+  },
+  {
+    "publication_id": "11e4debe199a8d7292abd588",
+    "publication_date": "2026-12-03",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | VD | 2026-11-30 | <FT TYPE=\"F\">Café-Restaurant de la Vallonnette Sàrl</FT>, à <FT TYPE=\"S\">Lausanne</FT>, <FT TYPE=\"A\">CHE-287.465.744</FT> (FOSC du 08.12.2017, p. 0/3920473). Par décision du Tribunal de l&apos;arrondissement de Lausanne du 26.11.2026, la société a été déclarée en faillite par défaut des parties avec effet à partir du 26.11.2026, à 9h45. La raison de commerce devient <FT TYPE=\"N\">Café-Restaurant de la Vallonnette Sàrl en liquidation</FT>. | status | status.aufl | status.aufl.konk | Café-Restaurant de la Vallonnette Sàrl en liquidation | CHE287465744 | CH55011602555 | Lausanne | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | BEING_CANCELLED | 2026-12-03",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "011602555"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006828179,
+        "registryOfCommerceId": 550,
+        "registryOfCommerceCanton": "VD",
+        "registryOfCommerceJournalId": 25028,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">Café-Restaurant de la Vallonnette Sàrl</FT>, à <FT TYPE=\"S\">Lausanne</FT>, <FT TYPE=\"A\">CHE-287.465.744</FT> (FOSC du 08.12.2017, p. 0/3920473). Par décision du Tribunal de l&apos;arrondissement de Lausanne du 26.11.2026, la société a été déclarée en faillite par défaut des parties avec effet à partir du 26.11.2026, à 9h45. La raison de commerce devient <FT TYPE=\"N\">Café-Restaurant de la Vallonnette Sàrl en liquidation</FT>.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 3,
+            "key": "status.aufl"
+          },
+          {
+            "id": 5,
+            "key": "status.aufl.konk"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Café-Restaurant de la Vallonnette Sàrl en liquidation",
+        "ehraid": 1217766,
+        "uid": "CHE287465744",
+        "chid": "CH55011602555",
+        "legalSeatId": 5586,
+        "legalSeat": "Lausanne",
+        "registryOfCommerceId": 550,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "BEING_CANCELLED",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "f5866ad99cae7a04e67ece52",
+    "publication_date": "2026-12-03",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | SG | 2026-11-30 | <FT TYPE=\"F\">Cleanfix Reinigungssysteme AG</FT>, in <FT TYPE=\"S\">Uzwil</FT>, <FT TYPE=\"A\">CHE-105.972.388</FT>, Aktiengesellschaft (SHAB Nr. 53 vom 15.03.2024, Publ. 1005986861). Ausgeschiedene Personen und erloschene Unterschriften: Klapper, Norbert, deutscher Staatsangehöriger, in Korntal-Münchingen (DE), Präsident des Verwaltungsrates, mit Kollektivunterschrift zu zweien; Abbis, Jonathan, von Mümliswil-Ramiswil, in Wil SG, Mitglied des Verwaltungsrates, mit Kollektivunterschrift zu zweien; Rey, Michael, von Muri (AG), in Frauenfeld, Mitglied des Verwaltungsrates, mit Kollektivunterschrift zu zweien; Stutz, Daniel, von Hüttlingen, in Wigoltingen, Mitglied der Geschäftsleitung, mit Kollektivunterschrift zu zweien. Eingetragene Personen neu oder mutierend: Thöny, Judith, von Wyssachen und Bischofszell, in Oberuzwil, Präsidentin des Verwaltungsrates, Mitglied der Geschäftsleitung, mit Kollektivunterschrift zu zweien [bisher: Mitglied des Verwaltungsrates, Mitglied der Geschäftsleitung, mit Kollektivunterschrift zu zweien]; Bayer, Peter, von Weinfelden, in Weinfelden, Mitglied der Geschäftsleitung, mit Kollektivunterschrift zu zweien. | aenderungorgane | Cleanfix Reinigungssysteme AG | CHE105972388 | CH32030147298 | Uzwil | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-08",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "005986861)",
+      "030147298"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006827860,
+        "registryOfCommerceId": 320,
+        "registryOfCommerceCanton": "SG",
+        "registryOfCommerceJournalId": 13712,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">Cleanfix Reinigungssysteme AG</FT>, in <FT TYPE=\"S\">Uzwil</FT>, <FT TYPE=\"A\">CHE-105.972.388</FT>, Aktiengesellschaft (SHAB Nr. 53 vom 15.03.2024, Publ. 1005986861). Ausgeschiedene Personen und erloschene Unterschriften: Klapper, Norbert, deutscher Staatsangehöriger, in Korntal-Münchingen (DE), Präsident des Verwaltungsrates, mit Kollektivunterschrift zu zweien; Abbis, Jonathan, von Mümliswil-Ramiswil, in Wil SG, Mitglied des Verwaltungsrates, mit Kollektivunterschrift zu zweien; Rey, Michael, von Muri (AG), in Frauenfeld, Mitglied des Verwaltungsrates, mit Kollektivunterschrift zu zweien; Stutz, Daniel, von Hüttlingen, in Wigoltingen, Mitglied der Geschäftsleitung, mit Kollektivunterschrift zu zweien. Eingetragene Personen neu oder mutierend: Thöny, Judith, von Wyssachen und Bischofszell, in Oberuzwil, Präsidentin des Verwaltungsrates, Mitglied der Geschäftsleitung, mit Kollektivunterschrift zu zweien [bisher: Mitglied des Verwaltungsrates, Mitglied der Geschäftsleitung, mit Kollektivunterschrift zu zweien]; Bayer, Peter, von Weinfelden, in Weinfelden, Mitglied der Geschäftsleitung, mit Kollektivunterschrift zu zweien.",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Cleanfix Reinigungssysteme AG",
+        "ehraid": 359390,
+        "uid": "CHE105972388",
+        "chid": "CH32030147298",
+        "legalSeatId": 3408,
+        "legalSeat": "Uzwil",
+        "registryOfCommerceId": 320,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-08",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "0d39ae052e13886230e8f998",
+    "publication_date": "2026-12-03",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | FR | 2026-11-30 | <FT TYPE=\"F\">FARINE Kultur und Genuss</FT>, in <FT TYPE=\"S\">Murten</FT>, <FT TYPE=\"A\">CHE-114.930.733</FT> (SHAB vom 09.11.2026, s. 0/1006805049). Neuer Zweck: Das Einzelunternehmen betreibt einen Verlag und befasst sich mit der Herausgabe und dem Vertrieb von Büchern und anderen Publikationen. Es erbringt Dienstleistungen im Bereich der Hauswartung und des Liegenschaftsunterhalts, insbesondere Gebäudereinigung, Gartenpflege, Pflege von Aussenanlagen, Winterdienst, kleinere Reparatur- und Unterhaltsarbeiten sowie Wohnungsräumungen. Das Einzelunternehmen kann Immobilien auf eigene Rechnung erwerben und veräussern. Es handelt mit Waren aller Art, insbesondere mit Smartphones und anderen elektronischen Geräten. Es betreibt Gastronomiebetriebe sowie Softeisautomaten und verkauft Speisen, Speiseeis und Getränke. | zweckaenderung | FARINE Kultur und Genuss | CHE114930733 | CH03610450308 | Murten | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-12-03",
+    "categories": [
+      "allgemein",
+      "handel_vertrieb"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006805049)",
+      "03610450308"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006827721,
+        "registryOfCommerceId": 217,
+        "registryOfCommerceCanton": "FR",
+        "registryOfCommerceJournalId": 8449,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">FARINE Kultur und Genuss</FT>, in <FT TYPE=\"S\">Murten</FT>, <FT TYPE=\"A\">CHE-114.930.733</FT> (SHAB vom 09.11.2026, s. 0/1006805049). Neuer Zweck: Das Einzelunternehmen betreibt einen Verlag und befasst sich mit der Herausgabe und dem Vertrieb von Büchern und anderen Publikationen. Es erbringt Dienstleistungen im Bereich der Hauswartung und des Liegenschaftsunterhalts, insbesondere Gebäudereinigung, Gartenpflege, Pflege von Aussenanlagen, Winterdienst, kleinere Reparatur- und Unterhaltsarbeiten sowie Wohnungsräumungen. Das Einzelunternehmen kann Immobilien auf eigene Rechnung erwerben und veräussern. Es handelt mit Waren aller Art, insbesondere mit Smartphones und anderen elektronischen Geräten. Es betreibt Gastronomiebetriebe sowie Softeisautomaten und verkauft Speisen, Speiseeis und Getränke.",
+        "mutationTypes": [
+          {
+            "id": 11,
+            "key": "zweckaenderung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "FARINE Kultur und Genuss",
+        "ehraid": 948622,
+        "uid": "CHE114930733",
+        "chid": "CH03610450308",
+        "legalSeatId": 2275,
+        "legalSeat": "Murten",
+        "registryOfCommerceId": 217,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "0b5e2bf1e31b594b7479963d",
+    "publication_date": "2026-12-03",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | BE | 2026-11-30 | <FT TYPE=\"F\">Greiner Getränke AG</FT>, in <FT TYPE=\"S\">Bern</FT>, <FT TYPE=\"A\">CHE-106.023.684</FT>, Aktiengesellschaft (SHAB Nr. 137 vom 18.07.2023, Publ. 1005797729). Ausgeschiedene Personen und erloschene Unterschriften: Müller-Telese, Carla, von Zihlschlacht-Sitterdorf, in Lyss, Mitglied der Geschäftsleitung, mit Einzelunterschrift. | aenderungorgane | Greiner Getränke AG | CHE106023684 | CH03530117714 | Bern | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-03",
+    "categories": [
+      "allgemein"
+    ],
+    "confidence": 60,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "005797729)",
+      "03530117714"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006827342,
+        "registryOfCommerceId": 36,
+        "registryOfCommerceCanton": "BE",
+        "registryOfCommerceJournalId": 22306,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">Greiner Getränke AG</FT>, in <FT TYPE=\"S\">Bern</FT>, <FT TYPE=\"A\">CHE-106.023.684</FT>, Aktiengesellschaft (SHAB Nr. 137 vom 18.07.2023, Publ. 1005797729). Ausgeschiedene Personen und erloschene Unterschriften: Müller-Telese, Carla, von Zihlschlacht-Sitterdorf, in Lyss, Mitglied der Geschäftsleitung, mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Greiner Getränke AG",
+        "ehraid": 72967,
+        "uid": "CHE106023684",
+        "chid": "CH03530117714",
+        "legalSeatId": 351,
+        "legalSeat": "Bern",
+        "registryOfCommerceId": 36,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "52b32dc3d028cfe9f8bf3b2e",
+    "publication_date": "2026-12-03",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | TG | 2026-11-30 | <FT TYPE=\"F\">H. Ehrenbold-Weine, La Rampa die Fugnano</FT>, in <FT TYPE=\"S\">Bottighofen</FT>, <FT TYPE=\"A\">CHE-108.267.062</FT>, Einzelunternehmen (SHAB Nr. 153 vom 12.08.2014, S.0, Publ. 1659009). Das Einzelunternehmen ist infolge Geschäftsaufgabe erloschen. | status | status.loeschung | H. Ehrenbold-Weine, La Rampa die Fugnano | CHE108267062 | CH44010100564 | Bottighofen | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | CANCELLED | 2026-12-03 | 2026-12-03",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "010100564"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006828040,
+        "registryOfCommerceId": 440,
+        "registryOfCommerceCanton": "TG",
+        "registryOfCommerceJournalId": 7447,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">H. Ehrenbold-Weine, La Rampa die Fugnano</FT>, in <FT TYPE=\"S\">Bottighofen</FT>, <FT TYPE=\"A\">CHE-108.267.062</FT>, Einzelunternehmen (SHAB Nr. 153 vom 12.08.2014, S.0, Publ. 1659009). Das Einzelunternehmen ist infolge Geschäftsaufgabe erloschen.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 7,
+            "key": "status.loeschung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "H. Ehrenbold-Weine, La Rampa die Fugnano",
+        "ehraid": 572333,
+        "uid": "CHE108267062",
+        "chid": "CH44010100564",
+        "legalSeatId": 4643,
+        "legalSeat": "Bottighofen",
+        "registryOfCommerceId": 440,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "CANCELLED",
+        "sogcDate": "2026-12-03",
+        "deletionDate": "2026-12-03"
+      }
+    }
+  },
+  {
+    "publication_id": "9098b497bdba2d1be07c93f7",
+    "publication_date": "2026-12-03",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | TG | 2026-11-30 | <FT TYPE=\"F\">Information Performance AG</FT>, in <FT TYPE=\"S\">Frauenfeld</FT>, <FT TYPE=\"A\">CHE-111.702.934</FT>, Aktiengesellschaft (SHAB Nr. 243 vom 16.12.2025, Publ. 1006514859). Statutenänderung: 20.10.2026. Sitz neu: <FT TYPE=\"5\">Weinfelden</FT>. Domizil neu: c/o Muri Partner Rechtsanwälte AG, Sangenstrasse 3, 8570 Weinfelden. Ausgeschiedene Personen und erloschene Unterschriften: Frefel, Daniel, von Lommis, in Aadorf, Mitglied des Verwaltungsrates, mit Kollektivunterschrift zu zweien. | adressaenderung | aenderungorgane | Information Performance AG | CHE111702934 | CH44030172499 | Weinfelden | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-03",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006514859)",
+      "030172499"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006828028,
+        "registryOfCommerceId": 440,
+        "registryOfCommerceCanton": "TG",
+        "registryOfCommerceJournalId": 7435,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">Information Performance AG</FT>, in <FT TYPE=\"S\">Frauenfeld</FT>, <FT TYPE=\"A\">CHE-111.702.934</FT>, Aktiengesellschaft (SHAB Nr. 243 vom 16.12.2025, Publ. 1006514859). Statutenänderung: 20.10.2026. Sitz neu: <FT TYPE=\"5\">Weinfelden</FT>. Domizil neu: c/o Muri Partner Rechtsanwälte AG, Sangenstrasse 3, 8570 Weinfelden. Ausgeschiedene Personen und erloschene Unterschriften: Frefel, Daniel, von Lommis, in Aadorf, Mitglied des Verwaltungsrates, mit Kollektivunterschrift zu zweien.",
+        "mutationTypes": [
+          {
+            "id": 16,
+            "key": "adressaenderung"
+          },
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Information Performance AG",
+        "ehraid": 751254,
+        "uid": "CHE111702934",
+        "chid": "CH44030172499",
+        "legalSeatId": 4946,
+        "legalSeat": "Weinfelden",
+        "registryOfCommerceId": 440,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "053047f6b1f76ac1b8125e38",
+    "publication_date": "2026-12-03",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | AR | 2026-11-30 | <FT TYPE=\"N\">Kafiwerk Kastrati</FT>, in <FT TYPE=\"5\">Herisau</FT>, <FT TYPE=\"A\">CHE-244.363.029</FT>, Oberdorfstrasse 66, 9100 Herisau, Einzelunternehmen (Neueintragung). Zweck: Das Einzelunternehmen bezweckt den Betrieb eines Cafés sowie die Herstellung, den Handel und den Verkauf von Kaffee, Kaffeebohnen, Gelati, Getränken, Lebensmitteln und weiteren Gastronomieprodukten. Es kann Catering- und Verpflegungsdienstleistungen anbieten sowie Veranstaltungen organisieren und durchführen. Das Einzelunternehmen kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten. Eingetragene Personen: Kastrati, Kujtim, von Herisau, in Herisau, Inhaber, mit Einzelunterschrift; Kastrati, Edona, kosovarische Staatsangehörige, in Herisau, mit Kollektivunterschrift zu zweien. | status | status.neu | Kafiwerk Kastrati | CHE244363029 | CH30010220352 | Herisau | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-12-03",
+    "categories": [
+      "allgemein",
+      "kaffee_tee",
+      "handel_vertrieb"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "0010220352"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006827835,
+        "registryOfCommerceId": 300,
+        "registryOfCommerceCanton": "AR",
+        "registryOfCommerceJournalId": 2201,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"N\">Kafiwerk Kastrati</FT>, in <FT TYPE=\"5\">Herisau</FT>, <FT TYPE=\"A\">CHE-244.363.029</FT>, Oberdorfstrasse 66, 9100 Herisau, Einzelunternehmen (Neueintragung). Zweck: Das Einzelunternehmen bezweckt den Betrieb eines Cafés sowie die Herstellung, den Handel und den Verkauf von Kaffee, Kaffeebohnen, Gelati, Getränken, Lebensmitteln und weiteren Gastronomieprodukten. Es kann Catering- und Verpflegungsdienstleistungen anbieten sowie Veranstaltungen organisieren und durchführen. Das Einzelunternehmen kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten. Eingetragene Personen: Kastrati, Kujtim, von Herisau, in Herisau, Inhaber, mit Einzelunterschrift; Kastrati, Edona, kosovarische Staatsangehörige, in Herisau, mit Kollektivunterschrift zu zweien.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Kafiwerk Kastrati",
+        "ehraid": 1779546,
+        "uid": "CHE244363029",
+        "chid": "CH30010220352",
+        "legalSeatId": 3001,
+        "legalSeat": "Herisau",
+        "registryOfCommerceId": 300,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "70d7e1fcfe55d7ea60f5462d",
+    "publication_date": "2026-12-03",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | TG | 2026-11-30 | <FT TYPE=\"N\">Kuhlow Consulting</FT>, in <FT TYPE=\"5\">Weinfelden</FT>, <FT TYPE=\"A\">CHE-471.351.099</FT>, Dunantstrasse 12, 8570 Weinfelden, Einzelunternehmen (Neueintragung). Zweck: Unternehmensberatung, Treuhandtätigkeiten. Eingetragene Personen: Kuhlow, Stefan, von Weinfelden, in Ottoberg (Märstetten), Inhaber, mit Einzelunterschrift. | status | status.neu | Kuhlow Consulting | CHE471351099 | CH44010452594 | Weinfelden | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-12-03",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "010452594"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006828015,
+        "registryOfCommerceId": 440,
+        "registryOfCommerceCanton": "TG",
+        "registryOfCommerceJournalId": 7422,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"N\">Kuhlow Consulting</FT>, in <FT TYPE=\"5\">Weinfelden</FT>, <FT TYPE=\"A\">CHE-471.351.099</FT>, Dunantstrasse 12, 8570 Weinfelden, Einzelunternehmen (Neueintragung). Zweck: Unternehmensberatung, Treuhandtätigkeiten. Eingetragene Personen: Kuhlow, Stefan, von Weinfelden, in Ottoberg (Märstetten), Inhaber, mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Kuhlow Consulting",
+        "ehraid": 1779572,
+        "uid": "CHE471351099",
+        "chid": "CH44010452594",
+        "legalSeatId": 4946,
+        "legalSeat": "Weinfelden",
+        "registryOfCommerceId": 440,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "6303a62140ef26700a9287a9",
+    "publication_date": "2026-12-03",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | AG | 2026-11-30 | <FT TYPE=\"F\">Margherita (Schweiz) AG</FT>, in <FT TYPE=\"S\">Spreitenbach</FT>, <FT TYPE=\"A\">CHE-115.018.274</FT>, Aktiengesellschaft (SHAB Nr. 197 vom 12.10.2026, Publ. 1006780608). Eingetragene Personen neu oder mutierend: Paessens, Lea, von Wartau, in Weiningen (ZH), Mitglied des Verwaltungsrates, mit Kollektivunterschrift zu zweien. | aenderungorgane | Margherita (Schweiz) AG | CHE115018274 | CH17030336518 | Spreitenbach | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-03",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006780608)",
+      "030336518"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006827998,
+        "registryOfCommerceId": 400,
+        "registryOfCommerceCanton": "AG",
+        "registryOfCommerceJournalId": 17086,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">Margherita (Schweiz) AG</FT>, in <FT TYPE=\"S\">Spreitenbach</FT>, <FT TYPE=\"A\">CHE-115.018.274</FT>, Aktiengesellschaft (SHAB Nr. 197 vom 12.10.2026, Publ. 1006780608). Eingetragene Personen neu oder mutierend: Paessens, Lea, von Wartau, in Weiningen (ZH), Mitglied des Verwaltungsrates, mit Kollektivunterschrift zu zweien.",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Margherita (Schweiz) AG",
+        "ehraid": 954059,
+        "uid": "CHE115018274",
+        "chid": "CH17030336518",
+        "legalSeatId": 4040,
+        "legalSeat": "Spreitenbach",
+        "registryOfCommerceId": 400,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "090823eee10edf0e1ab48f0c",
+    "publication_date": "2026-12-03",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | ZH | 2026-11-30 | <FT TYPE=\"N\">Milam Take-Away &amp; Cafe, Tenzin Keyzom</FT>, in <FT TYPE=\"5\">Zürich</FT>, <FT TYPE=\"A\">CHE-414.669.654</FT>, Rosengartenstrasse 5, 8037 Zürich, Einzelunternehmen (Neueintragung). Zweck: Betrieb eines Takeaway Lokals mit Cafe sowie Zubereitung und Verkauf von Speisen, insbesondere Bowls und Momo, sowie Kaffee, Cakes und weiteren Getränken. Eingetragene Personen: Tenzin Keyzom, Tenzin Keyzom, chinesische Staatsangehörige, in St. Gallen, Inhaberin, mit Einzelunterschrift. | status | status.neu | Milam Take-Away & Cafe, Tenzin Keyzom | CHE414669654 | CH02011084328 | Zürich | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-12-03",
+    "categories": [
+      "allgemein",
+      "kaffee_tee"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "02011084328"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006827064,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 55988,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"N\">Milam Take-Away &amp; Cafe, Tenzin Keyzom</FT>, in <FT TYPE=\"5\">Zürich</FT>, <FT TYPE=\"A\">CHE-414.669.654</FT>, Rosengartenstrasse 5, 8037 Zürich, Einzelunternehmen (Neueintragung). Zweck: Betrieb eines Takeaway Lokals mit Cafe sowie Zubereitung und Verkauf von Speisen, insbesondere Bowls und Momo, sowie Kaffee, Cakes und weiteren Getränken. Eingetragene Personen: Tenzin Keyzom, Tenzin Keyzom, chinesische Staatsangehörige, in St. Gallen, Inhaberin, mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Milam Take-Away & Cafe, Tenzin Keyzom",
+        "ehraid": 1779645,
+        "uid": "CHE414669654",
+        "chid": "CH02011084328",
+        "legalSeatId": 261,
+        "legalSeat": "Zürich",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "5bc9b2413b36d967fe92c9e7",
+    "publication_date": "2026-12-03",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | VD | 2026-11-30 | <FT TYPE=\"N\">Miran DK Sàrl</FT>, à <FT TYPE=\"5\">Lausanne</FT>, Rue des Terreaux 25, 1003 Lausanne, <FT TYPE=\"A\">CHE-215.647.341</FT>. Nouvelle société à responsabilité limitée. Statuts: 24.11.2026. But: la société a pour but l&apos;acquisition, la détention, l&apos;administration et la vente de participations dans tous types d&apos;entreprise, en Suisse ou à l&apos;étranger, notamment commerciales, financières, industrielles et immobilières (à l&apos;exclusion des activités prohibées par la LFAIE); l&apos;exploitation de cafés, restaurants et bars. Elle peut créer des succursales en Suisse et à l&apos;étranger, participer à d&apos;autres entreprises en Suisse et à l&apos;étranger, acquérir des entreprises visant un but identique ou analogue, ou fusionner avec de telles entreprises, acquérir ou vendre des immeubles (à l&apos;exclusion des activités prohibées par la LFAIE), faire toutes opérations et conclure tous contrats propres à développer et à étendre son but ou s&apos;y rapportant directement ou indirectement. La société peut octroyer des garanties, consentir des prêts ou des avances à des associés ou à des tiers. Obligation de fournir des prestations accessoires, droits de préférence, de préemption ou d&apos;emption: pour les détails, voir les statuts. Capital social: CHF 20&apos;000.00. Associé-gérant avec signature individuelle: Kilinç Ibrahim, de Renens (VD), à Prilly, avec 20 parts de CHF 1&apos;000. Organe de publication: Feuille officielle suisse du commerce. Communications aux associés: par écrit ou par courriel. Selon déclaration à la constitution de la société, il est renoncé à un contrôle restreint. | status | status.neu | Miran DK Sàrl | CHE215647341 | CH55012604540 | Lausanne | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-03",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "012604540"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006828153,
+        "registryOfCommerceId": 550,
+        "registryOfCommerceCanton": "VD",
+        "registryOfCommerceJournalId": 25004,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"N\">Miran DK Sàrl</FT>, à <FT TYPE=\"5\">Lausanne</FT>, Rue des Terreaux 25, 1003 Lausanne, <FT TYPE=\"A\">CHE-215.647.341</FT>. Nouvelle société à responsabilité limitée. Statuts: 24.11.2026. But: la société a pour but l&apos;acquisition, la détention, l&apos;administration et la vente de participations dans tous types d&apos;entreprise, en Suisse ou à l&apos;étranger, notamment commerciales, financières, industrielles et immobilières (à l&apos;exclusion des activités prohibées par la LFAIE); l&apos;exploitation de cafés, restaurants et bars. Elle peut créer des succursales en Suisse et à l&apos;étranger, participer à d&apos;autres entreprises en Suisse et à l&apos;étranger, acquérir des entreprises visant un but identique ou analogue, ou fusionner avec de telles entreprises, acquérir ou vendre des immeubles (à l&apos;exclusion des activités prohibées par la LFAIE), faire toutes opérations et conclure tous contrats propres à développer et à étendre son but ou s&apos;y rapportant directement ou indirectement. La société peut octroyer des garanties, consentir des prêts ou des avances à des associés ou à des tiers. Obligation de fournir des prestations accessoires, droits de préférence, de préemption ou d&apos;emption: pour les détails, voir les statuts. Capital social: CHF 20&apos;000.00. Associé-gérant avec signature individuelle: Kilinç Ibrahim, de Renens (VD), à Prilly, avec 20 parts de CHF 1&apos;000. Organe de publication: Feuille officielle suisse du commerce. Communications aux associés: par écrit ou par courriel. Selon déclaration à la constitution de la société, il est renoncé à un contrôle restreint.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Miran DK Sàrl",
+        "ehraid": 1779706,
+        "uid": "CHE215647341",
+        "chid": "CH55012604540",
+        "legalSeatId": 5586,
+        "legalSeat": "Lausanne",
+        "registryOfCommerceId": 550,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "11ebe8cf16d120a3ce368a12",
+    "publication_date": "2026-12-03",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | VD | 2026-11-30 | <FT TYPE=\"N\">Panilima Sàrl</FT>, à <FT TYPE=\"5\">Yverdon-les-Bains</FT>, Rue des Moulins 95A, 1400 Yverdon-les-Bains, <FT TYPE=\"A\">CHE-453.710.272</FT>. Nouvelle société à responsabilité limitée. Statuts: 16.11.2026. But: la société a pour but l&apos;achat, la vente, l&apos;importation, la distribution et la commercialisation en général de tous types de denrées alimentaires, notamment de tout produit de boulangerie et de pâtisserie et de boissons alcoolisées ou non. La société a également pour but l&apos;exécution de tous types de prestations dans le domaine de la restauration. La société peut en outre exercer toute autre activité ayant un lien direct ou indirect avec ces buts; elle peut notamment créer des succursales en Suisse et à l&apos;étranger, participer à d&apos;autres entreprises en Suisse et à l&apos;étranger, acquérir des entreprises visant un but identique ou analogue, ou fusionner avec de telles entreprises, faire toutes opérations et conclure tous contrats propres à développer et à étendre son but ou s&apos;y rapportant directement ou indirectement. Obligation de fournir des prestations accessoires, droits de préférence, de préemption ou d&apos;emption: pour les détails, voir les statuts. Capital social: CHF 20&apos;000.00. Associés-gérants avec signature individuelle: Fernandes de Araújo Santos Ana Paula, de Portugal, à Yverdon-les-Bains, avec 10 parts de CHF 1&apos;000, présidente, et Gonçalves dos Santos Sérgio José, de Portugal, à Yverdon-les-Bains, avec 10 parts de CHF 1&apos;000. Organe de publication: Feuille officielle suisse du commerce. Communications aux associés: par écrit ou par courriel. Selon déclaration à la constitution de la société, il est renoncé à un contrôle restreint. | status | status.neu | Panilima Sàrl | CHE453710272 | CH55012604582 | Yverdon-les-Bains | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH ",
+    "categories": [
+      "allgemein",
+      "handel_vertrieb"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "012604582"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006828154,
+        "registryOfCommerceId": 550,
+        "registryOfCommerceCanton": "VD",
+        "registryOfCommerceJournalId": 25005,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"N\">Panilima Sàrl</FT>, à <FT TYPE=\"5\">Yverdon-les-Bains</FT>, Rue des Moulins 95A, 1400 Yverdon-les-Bains, <FT TYPE=\"A\">CHE-453.710.272</FT>. Nouvelle société à responsabilité limitée. Statuts: 16.11.2026. But: la société a pour but l&apos;achat, la vente, l&apos;importation, la distribution et la commercialisation en général de tous types de denrées alimentaires, notamment de tout produit de boulangerie et de pâtisserie et de boissons alcoolisées ou non. La société a également pour but l&apos;exécution de tous types de prestations dans le domaine de la restauration. La société peut en outre exercer toute autre activité ayant un lien direct ou indirect avec ces buts; elle peut notamment créer des succursales en Suisse et à l&apos;étranger, participer à d&apos;autres entreprises en Suisse et à l&apos;étranger, acquérir des entreprises visant un but identique ou analogue, ou fusionner avec de telles entreprises, faire toutes opérations et conclure tous contrats propres à développer et à étendre son but ou s&apos;y rapportant directement ou indirectement. Obligation de fournir des prestations accessoires, droits de préférence, de préemption ou d&apos;emption: pour les détails, voir les statuts. Capital social: CHF 20&apos;000.00. Associés-gérants avec signature individuelle: Fernandes de Araújo Santos Ana Paula, de Portugal, à Yverdon-les-Bains, avec 10 parts de CHF 1&apos;000, présidente, et Gonçalves dos Santos Sérgio José, de Portugal, à Yverdon-les-Bains, avec 10 parts de CHF 1&apos;000. Organe de publication: Feuille officielle suisse du commerce. Communications aux associés: par écrit ou par courriel. Selon déclaration à la constitution de la société, il est renoncé à un contrôle restreint.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Panilima Sàrl",
+        "ehraid": 1779707,
+        "uid": "CHE453710272",
+        "chid": "CH55012604582",
+        "legalSeatId": 5938,
+        "legalSeat": "Yverdon-les-Bains",
+        "registryOfCommerceId": 550,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "dda4e4cd030f94080749ef1d",
+    "publication_date": "2026-12-03",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | GR | 2026-11-30 | <FT TYPE=\"F\">Ravenhead Brewery GmbH in Liquidation</FT>, in <FT TYPE=\"S\">Rhäzüns</FT>, <FT TYPE=\"A\">CHE-187.480.298</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 232 vom 28.11.2024, Publ. 1006190314). Nachdem kein begründeter Einspruch gegen die Löschung erhoben wurde, wird die Gesellschaft im Sinne von Art. 159a Abs. 1 lit. a HRegV von Amtes wegen gelöscht. | status | status.loeschung | Ravenhead Brewery GmbH in Liquidation | CHE187480298 | CH35040052102 | Rhäzüns | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | CANCELLED | 2026-12-03 | 2026-12-03",
+    "categories": [
+      "bier"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006190314)",
+      "040052102"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006827923,
+        "registryOfCommerceId": 350,
+        "registryOfCommerceCanton": "GR",
+        "registryOfCommerceJournalId": 5977,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">Ravenhead Brewery GmbH in Liquidation</FT>, in <FT TYPE=\"S\">Rhäzüns</FT>, <FT TYPE=\"A\">CHE-187.480.298</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 232 vom 28.11.2024, Publ. 1006190314). Nachdem kein begründeter Einspruch gegen die Löschung erhoben wurde, wird die Gesellschaft im Sinne von Art. 159a Abs. 1 lit. a HRegV von Amtes wegen gelöscht.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 7,
+            "key": "status.loeschung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Ravenhead Brewery GmbH in Liquidation",
+        "ehraid": 1357911,
+        "uid": "CHE187480298",
+        "chid": "CH35040052102",
+        "legalSeatId": 3723,
+        "legalSeat": "Rhäzüns",
+        "registryOfCommerceId": 350,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "CANCELLED",
+        "sogcDate": "2026-12-03",
+        "deletionDate": "2026-12-03"
+      }
+    }
+  },
+  {
+    "publication_id": "cfa4442274a7a77bc30c1451",
+    "publication_date": "2026-12-03",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | ZH | 2026-11-30 | <FT TYPE=\"F\">Respecta KLG</FT>, in <FT TYPE=\"S\">Egg</FT>, <FT TYPE=\"A\">CHE-162.240.944</FT>, Kollektivgesellschaft (SHAB Nr. 107 vom 08.06.2026, Publ. 1006669619). Firma neu: <FT TYPE=\"N\">Respecta - Zurlinden</FT>. Sitz neu: <FT TYPE=\"5\">Kloten</FT>. Domizil neu: Weinbergstrasse 33, 8302 Kloten. Rechtsform neu: Einzelunternehmen. Zweck neu: Zweck des Einzelunternehmens ist die Erbringung von Dienstleistungen in den Bereichen Prävention und Aufarbeitung von Mobbing, sexueller Belästigung und Diskriminierung in Organisationen. Dazu gehören insbesondere Schulungen, Workshops und Sensibilisierungsmassnahmen, die Tätigkeit als externe Vertrauensstelle sowie die Durchführung von Abklärungen bei entsprechenden Vorfällen. Das Einzelunternehmen berät Unternehmen, Führungskräfte und HR-Fachpersonen in arbeitsrechtlichen Fragestellungen im Zusammenhang mit Integritätsverletzungen und bietet Coaching sowie weitere damit verbundene Dienstleistungen an. Das Einzelunternehmen ist politisch und konfessionell neutral. Die Gesellschaft hat sich infolge Ausscheidens des Gesellschafters Vetsch, Michael Andres aufgelöst. Die Firma ist erloschen. Die Gesellschafterin Zurlinden, Olivia Francine führt im Sinne von Art. 579 OR das Geschäft als Einzelkauffrau fort. Ausgeschiedene Personen und erloschene Unterschriften: Vetsch, Michael Andres, von Grabs, in Küsnacht (ZH), Gesellschafter, mit Einzelunterschrift. Eingetragene Personen neu oder mutierend: Zurlinden, Olivia Francine, von Attiswil, in Kloten, Inhaberin, mit Einzelunterschrift [bisher: Gesellschafterin, mit Einzelunterschrift]. | firmenaenderung | rechtsformaenderung | zweckaenderung | adressaenderung | aenderungorgane | Respecta - Zurlinden | CHE162240944 | CH02020103637 | Kloten | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-12-03",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006669619)",
+      "02020103637"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006827226,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 56150,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">Respecta KLG</FT>, in <FT TYPE=\"S\">Egg</FT>, <FT TYPE=\"A\">CHE-162.240.944</FT>, Kollektivgesellschaft (SHAB Nr. 107 vom 08.06.2026, Publ. 1006669619). Firma neu: <FT TYPE=\"N\">Respecta - Zurlinden</FT>. Sitz neu: <FT TYPE=\"5\">Kloten</FT>. Domizil neu: Weinbergstrasse 33, 8302 Kloten. Rechtsform neu: Einzelunternehmen. Zweck neu: Zweck des Einzelunternehmens ist die Erbringung von Dienstleistungen in den Bereichen Prävention und Aufarbeitung von Mobbing, sexueller Belästigung und Diskriminierung in Organisationen. Dazu gehören insbesondere Schulungen, Workshops und Sensibilisierungsmassnahmen, die Tätigkeit als externe Vertrauensstelle sowie die Durchführung von Abklärungen bei entsprechenden Vorfällen. Das Einzelunternehmen berät Unternehmen, Führungskräfte und HR-Fachpersonen in arbeitsrechtlichen Fragestellungen im Zusammenhang mit Integritätsverletzungen und bietet Coaching sowie weitere damit verbundene Dienstleistungen an. Das Einzelunternehmen ist politisch und konfessionell neutral. Die Gesellschaft hat sich infolge Ausscheidens des Gesellschafters Vetsch, Michael Andres aufgelöst. Die Firma ist erloschen. Die Gesellschafterin Zurlinden, Olivia Francine führt im Sinne von Art. 579 OR das Geschäft als Einzelkauffrau fort. Ausgeschiedene Personen und erloschene Unterschriften: Vetsch, Michael Andres, von Grabs, in Küsnacht (ZH), Gesellschafter, mit Einzelunterschrift. Eingetragene Personen neu oder mutierend: Zurlinden, Olivia Francine, von Attiswil, in Kloten, Inhaberin, mit Einzelunterschrift [bisher: Gesellschafterin, mit Einzelunterschrift].",
+        "mutationTypes": [
+          {
+            "id": 9,
+            "key": "firmenaenderung"
+          },
+          {
+            "id": 10,
+            "key": "rechtsformaenderung"
+          },
+          {
+            "id": 11,
+            "key": "zweckaenderung"
+          },
+          {
+            "id": 16,
+            "key": "adressaenderung"
+          },
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Respecta - Zurlinden",
+        "ehraid": 1752669,
+        "uid": "CHE162240944",
+        "chid": "CH02020103637",
+        "legalSeatId": 62,
+        "legalSeat": "Kloten",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "b2b019afcfbc232e6ff0db8e",
+    "publication_date": "2026-12-03",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | BE | 2026-11-30 | <FT TYPE=\"F\">RIPLAN GmbH</FT>, in <FT TYPE=\"S\">Riggisberg</FT>, <FT TYPE=\"A\">CHE-112.661.367</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 217 vom 09.11.2026, Publ. 1006804806). Ausgeschiedene Personen und erloschene Unterschriften: Spycher, Bruno, von Köniz, in Rüeggisberg, Gesellschafter, mit Kollektivunterschrift zu zweien, mit 50 Stammanteilen zu je CHF 100.00. Eingetragene Personen neu oder mutierend: Bieri, Markus Werner, von Schangnau, in Riggisberg, Gesellschafter und Geschäftsführer, mit Einzelunterschrift, mit 200 Stammanteilen zu je CHF 100.00 [bisher: mit 150 Stammanteilen zu je CHF 100.00]. | aenderungorgane | RIPLAN GmbH | CHE112661367 | CH03540356533 | Riggisberg | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-03",
+    "categories": [
+      "bier"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006804806)",
+      "03540356533"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006827374,
+        "registryOfCommerceId": 36,
+        "registryOfCommerceCanton": "BE",
+        "registryOfCommerceJournalId": 22338,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">RIPLAN GmbH</FT>, in <FT TYPE=\"S\">Riggisberg</FT>, <FT TYPE=\"A\">CHE-112.661.367</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 217 vom 09.11.2026, Publ. 1006804806). Ausgeschiedene Personen und erloschene Unterschriften: Spycher, Bruno, von Köniz, in Rüeggisberg, Gesellschafter, mit Kollektivunterschrift zu zweien, mit 50 Stammanteilen zu je CHF 100.00. Eingetragene Personen neu oder mutierend: Bieri, Markus Werner, von Schangnau, in Riggisberg, Gesellschafter und Geschäftsführer, mit Einzelunterschrift, mit 200 Stammanteilen zu je CHF 100.00 [bisher: mit 150 Stammanteilen zu je CHF 100.00].",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "RIPLAN GmbH",
+        "ehraid": 821176,
+        "uid": "CHE112661367",
+        "chid": "CH03540356533",
+        "legalSeatId": 879,
+        "legalSeat": "Riggisberg",
+        "registryOfCommerceId": 36,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "eeeafd06f1e6b3acbce8d3dc",
+    "publication_date": "2026-12-03",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | BE | 2026-11-30 | <FT TYPE=\"N\">Saad Multibusiness</FT>, à <FT TYPE=\"5\">Biel/Bienne</FT>, <FT TYPE=\"A\">CHE-364.428.112</FT>, c/o Rabah Saad, Chemin du Long-Champ 17, 2504 Biel/Bienne, entreprise individuelle (Nouvelle inscription). But de l&apos;entreprise: L&apos;entreprise a pour but l&apos;exploitation et la gestion de commerces de détail et de gros, notamment dans les domaines de l&apos;alimentation, de la boulangerie, de la pâtisserie, de la petite restauration, des boissons non alcoolisées et des articles de consommation courante. Elle exerce également des activités d&apos;achat, de vente, de distribution, d&apos;importation et d&apos;exportation de produits alimentaires, de vêtements, d&apos;accessoires, d&apos;articles ménagers, d&apos;équipements et de fournitures destinés aux particuliers et aux professionnels, pour autant que leur commercialisation soit autorisée par la législation applicable. L&apos;entreprise exerce également des activités dans le secteur automobile, notamment rachat, la vente, l&apos;importation, l&apos;exportation et le commerce de véhicules automobiles neufs et d&apos;occasion, ainsi que la vente de pièces détachées, d&apos;accessoires et d&apos;équipements automobiles. L&apos;entreprise peut assurer la gestion de points de vente, la préparation et la vente de produits alimentaires, la vente à emporter, la livraison de marchandises ainsi que la commercialisation de produits par l&apos;intermédiaire de plateformes de vente en ligne. Elle peut créer, reprendre et exploiter des établissements commerciaux dans les domaines précités et effectuer toutes opérations directement liées à ses activités, sous réserve des autorisations légales nécessaires. Personne(s) inscrite(s): Saad, Rabah, de Biel/Bienne, à Biel/Bienne, titulaire, avec signature individuelle. | status | status.neu | Saad Multibusiness | CHE364428112 | CH03611099133 | Biel/Bienne | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole propri",
+    "categories": [
+      "allgemein",
+      "handel_vertrieb"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "03611099133"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006827328,
+        "registryOfCommerceId": 36,
+        "registryOfCommerceCanton": "BE",
+        "registryOfCommerceJournalId": 22292,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"N\">Saad Multibusiness</FT>, à <FT TYPE=\"5\">Biel/Bienne</FT>, <FT TYPE=\"A\">CHE-364.428.112</FT>, c/o Rabah Saad, Chemin du Long-Champ 17, 2504 Biel/Bienne, entreprise individuelle (Nouvelle inscription). But de l&apos;entreprise: L&apos;entreprise a pour but l&apos;exploitation et la gestion de commerces de détail et de gros, notamment dans les domaines de l&apos;alimentation, de la boulangerie, de la pâtisserie, de la petite restauration, des boissons non alcoolisées et des articles de consommation courante. Elle exerce également des activités d&apos;achat, de vente, de distribution, d&apos;importation et d&apos;exportation de produits alimentaires, de vêtements, d&apos;accessoires, d&apos;articles ménagers, d&apos;équipements et de fournitures destinés aux particuliers et aux professionnels, pour autant que leur commercialisation soit autorisée par la législation applicable. L&apos;entreprise exerce également des activités dans le secteur automobile, notamment rachat, la vente, l&apos;importation, l&apos;exportation et le commerce de véhicules automobiles neufs et d&apos;occasion, ainsi que la vente de pièces détachées, d&apos;accessoires et d&apos;équipements automobiles. L&apos;entreprise peut assurer la gestion de points de vente, la préparation et la vente de produits alimentaires, la vente à emporter, la livraison de marchandises ainsi que la commercialisation de produits par l&apos;intermédiaire de plateformes de vente en ligne. Elle peut créer, reprendre et exploiter des établissements commerciaux dans les domaines précités et effectuer toutes opérations directement liées à ses activités, sous réserve des autorisations légales nécessaires. Personne(s) inscrite(s): Saad, Rabah, de Biel/Bienne, à Biel/Bienne, titulaire, avec signature individuelle.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Saad Multibusiness",
+        "ehraid": 1779663,
+        "uid": "CHE364428112",
+        "chid": "CH03611099133",
+        "legalSeatId": 371,
+        "legalSeat": "Biel/Bienne",
+        "registryOfCommerceId": 36,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "b2fde59befad4f078392647b",
+    "publication_date": "2026-12-03",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | ZH | 2026-11-30 | <FT TYPE=\"F\">SGK Sterbe- und Grabkasse Zürich AG</FT>, in <FT TYPE=\"S\">Zürich</FT>, <FT TYPE=\"A\">CHE-107.986.674</FT>, Aktiengesellschaft (SHAB Nr. 215 vom 05.11.2026, Publ. 1006801887). Eingetragene Personen neu oder mutierend: Kovacevic, Vanessa, von Horgen, in Uzwil, mit Kollektivunterschrift zu zweien [bisher: in Wädenswil]; Nicoli, Jill Nadine, von Quarten, in Weiningen (ZH), mit Kollektivunterschrift zu zweien [bisher: Manhart, Jill Nadine, in Dietikon]. | aenderungorgane | SGK Sterbe- und Grabkasse Zürich AG | CHE107986674 | CH02039238857 | Zürich | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-03",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006801887)",
+      "02039238857"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006827239,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 56163,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">SGK Sterbe- und Grabkasse Zürich AG</FT>, in <FT TYPE=\"S\">Zürich</FT>, <FT TYPE=\"A\">CHE-107.986.674</FT>, Aktiengesellschaft (SHAB Nr. 215 vom 05.11.2026, Publ. 1006801887). Eingetragene Personen neu oder mutierend: Kovacevic, Vanessa, von Horgen, in Uzwil, mit Kollektivunterschrift zu zweien [bisher: in Wädenswil]; Nicoli, Jill Nadine, von Quarten, in Weiningen (ZH), mit Kollektivunterschrift zu zweien [bisher: Manhart, Jill Nadine, in Dietikon].",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "SGK Sterbe- und Grabkasse Zürich AG",
+        "ehraid": 387588,
+        "uid": "CHE107986674",
+        "chid": "CH02039238857",
+        "legalSeatId": 261,
+        "legalSeat": "Zürich",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "e79168f13a02448d0161bbc8",
+    "publication_date": "2026-12-03",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | JU | 2026-11-30 | <FT TYPE=\"N\">Stedor Sàrl</FT>, à <FT TYPE=\"5\">Haute-Sorne</FT>, <FT TYPE=\"A\">CHE-465.170.342</FT>, Au Cras 9, 2864 Soulce, société à responsabilité limitée (Nouvelle inscription). Date des statuts: 16.11.2026. But: Exploitation et gestion d&apos;établissements de restauration et de débits de boissons, ainsi que la préparation, la vente et la livraison de plats et de boissons destinés à être consommés sur place ou à emporter, et la prestation de service de restauration. En outre, la société a pour but l&apos;organisation et la réalisation d&apos;événements liés à ces activités, y compris en dehors de ses propres locaux. Par ailleurs, elle a pour but l&apos;exploitation d&apos;établissements d&apos;hébergement touristique, notamment de chambres d&apos;hôtes, d&apos;appartements de vacances et de chambres d&apos;hôtes avec petit-déjeuner. La société peut constituer des succursales et des filiales et peut participer à d&apos;autres entreprises, tant en Suisse qu&apos;à l&apos;étranger et, de manière générale, exercer toute activité en rapport direct ou indirect avec son but. Elle peut acquérir, détenir et aliéner des biens immobiliers tant en Suisse qu&apos;à l&apos;étranger. Elle peut faire, soit pour son compte, soit pour le compte de tiers, toutes opérations financières ainsi que se porter caution ou garant pour des filiales ou des tiers. Capital social: CHF 20&apos;000.00. prestations accessoires, droits de préférence, de préemption ou d&apos;emption: selon statuts. Organe de publication: FOSC. Communications aux associés: par lettre ou par courriel. Selon déclaration à la constitution de la société, il est renoncé à un contrôle restreint. Personne(s) inscrite(s): Savogni, Doris, ressortissante italienne, à Soulce (Haute-Sorne), associée et présidente des gérants, avec signature individuelle, pour 100 parts sociales de CHF 100.00; Geiger, Steve, ressortissant français, à Soulce (Haute-Sorne), associé et gérant, avec signature individue",
+    "categories": [
+      "allgemein"
+    ],
+    "confidence": 60,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "040109723"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006828427,
+        "registryOfCommerceId": 670,
+        "registryOfCommerceCanton": "JU",
+        "registryOfCommerceJournalId": 2499,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"N\">Stedor Sàrl</FT>, à <FT TYPE=\"5\">Haute-Sorne</FT>, <FT TYPE=\"A\">CHE-465.170.342</FT>, Au Cras 9, 2864 Soulce, société à responsabilité limitée (Nouvelle inscription). Date des statuts: 16.11.2026. But: Exploitation et gestion d&apos;établissements de restauration et de débits de boissons, ainsi que la préparation, la vente et la livraison de plats et de boissons destinés à être consommés sur place ou à emporter, et la prestation de service de restauration. En outre, la société a pour but l&apos;organisation et la réalisation d&apos;événements liés à ces activités, y compris en dehors de ses propres locaux. Par ailleurs, elle a pour but l&apos;exploitation d&apos;établissements d&apos;hébergement touristique, notamment de chambres d&apos;hôtes, d&apos;appartements de vacances et de chambres d&apos;hôtes avec petit-déjeuner. La société peut constituer des succursales et des filiales et peut participer à d&apos;autres entreprises, tant en Suisse qu&apos;à l&apos;étranger et, de manière générale, exercer toute activité en rapport direct ou indirect avec son but. Elle peut acquérir, détenir et aliéner des biens immobiliers tant en Suisse qu&apos;à l&apos;étranger. Elle peut faire, soit pour son compte, soit pour le compte de tiers, toutes opérations financières ainsi que se porter caution ou garant pour des filiales ou des tiers. Capital social: CHF 20&apos;000.00. prestations accessoires, droits de préférence, de préemption ou d&apos;emption: selon statuts. Organe de publication: FOSC. Communications aux associés: par lettre ou par courriel. Selon déclaration à la constitution de la société, il est renoncé à un contrôle restreint. Personne(s) inscrite(s): Savogni, Doris, ressortissante italienne, à Soulce (Haute-Sorne), associée et présidente des gérants, avec signature individuelle, pour 100 parts sociales de CHF 100.00; Geiger, Steve, ressortissant français, à Soulce (Haute-Sorne), associé et gérant, avec signature individuelle, pour 100 parts sociales de CHF 100.00.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Stedor Sàrl",
+        "ehraid": 1779557,
+        "uid": "CHE465170342",
+        "chid": "CH67040109723",
+        "legalSeatId": 6729,
+        "legalSeat": "Haute-Sorne",
+        "registryOfCommerceId": 670,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "fe0f37ee3c9dfd653c3139ea",
+    "publication_date": "2026-12-03",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-03 | ZH | 2026-11-30 | <FT TYPE=\"F\">Steiner Vorsorge AG</FT>, in <FT TYPE=\"S\">Zürich</FT>, <FT TYPE=\"A\">CHE-107.820.341</FT>, Aktiengesellschaft (SHAB Nr. 212 vom 02.11.2026, Publ. 1006798042). Eingetragene Personen neu oder mutierend: Kovacevic, Vanessa, von Horgen, in Uzwil, mit Kollektivunterschrift zu zweien [bisher: in Wädenswil]; Nicoli, Jill Nadine, von Quarten, in Weiningen (ZH), mit Kollektivunterschrift zu zweien [bisher: Manhart, Jill Nadine]. | aenderungorgane | Steiner Vorsorge AG | CHE107820341 | CH02039250562 | Zürich | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-03",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006798042)",
+      "02039250562"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-03",
+        "sogcId": 1006827248,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 56172,
+        "registryOfCommerceJournalDate": "2026-11-30",
+        "message": "<FT TYPE=\"F\">Steiner Vorsorge AG</FT>, in <FT TYPE=\"S\">Zürich</FT>, <FT TYPE=\"A\">CHE-107.820.341</FT>, Aktiengesellschaft (SHAB Nr. 212 vom 02.11.2026, Publ. 1006798042). Eingetragene Personen neu oder mutierend: Kovacevic, Vanessa, von Horgen, in Uzwil, mit Kollektivunterschrift zu zweien [bisher: in Wädenswil]; Nicoli, Jill Nadine, von Quarten, in Weiningen (ZH), mit Kollektivunterschrift zu zweien [bisher: Manhart, Jill Nadine].",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Steiner Vorsorge AG",
+        "ehraid": 387585,
+        "uid": "CHE107820341",
+        "chid": "CH02039250562",
+        "legalSeatId": 261,
+        "legalSeat": "Zürich",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-03",
+        "deletionDate": null
+      }
+    }
+  }
+]
