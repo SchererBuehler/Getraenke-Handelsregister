@@ -1,0 +1,1457 @@
+[
+  {
+    "publication_id": "29af9aa59cbfb7816d1350d8",
+    "publication_date": "2026-12-11",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | GL | 2026-12-08 | <FT TYPE=\"F\">Aqua-Terra Holding AG</FT>, in <FT TYPE=\"S\">Glarus</FT>, <FT TYPE=\"A\">CHE-102.689.329</FT>, Aktiengesellschaft (SHAB Nr. 88 vom 08.05.2025, Publ. 1006326472). Domizil neu: c/o Rhyner Rechtsanwälte Notare, Schweizerhofstrasse 2, 8750 Glarus. Eingetragene Personen neu oder mutierend: Böhi, Hans Kaspar, von Schönholzerswilen, in Weinfelden, Mitglied des Verwaltungsrates, mit Einzelunterschrift [bisher: Mitglied, mit Einzelunterschrift]. | adressaenderung | aenderungorgane | Aqua-Terra Holding AG | CHE102689329 | CH16030032135 | Glarus | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-11",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006326472)",
+      "030032135"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836243,
+        "registryOfCommerceId": 160,
+        "registryOfCommerceCanton": "GL",
+        "registryOfCommerceJournalId": 1192,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"F\">Aqua-Terra Holding AG</FT>, in <FT TYPE=\"S\">Glarus</FT>, <FT TYPE=\"A\">CHE-102.689.329</FT>, Aktiengesellschaft (SHAB Nr. 88 vom 08.05.2025, Publ. 1006326472). Domizil neu: c/o Rhyner Rechtsanwälte Notare, Schweizerhofstrasse 2, 8750 Glarus. Eingetragene Personen neu oder mutierend: Böhi, Hans Kaspar, von Schönholzerswilen, in Weinfelden, Mitglied des Verwaltungsrates, mit Einzelunterschrift [bisher: Mitglied, mit Einzelunterschrift].",
+        "mutationTypes": [
+          {
+            "id": 16,
+            "key": "adressaenderung"
+          },
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Aqua-Terra Holding AG",
+        "ehraid": 188023,
+        "uid": "CHE102689329",
+        "chid": "CH16030032135",
+        "legalSeatId": 1632,
+        "legalSeat": "Glarus",
+        "registryOfCommerceId": 160,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "3cf1eab2851a2bda8102170a",
+    "publication_date": "2026-12-11",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | BE | 2026-12-08 | <FT TYPE=\"F\">Bäriswyl Classics &amp; Trading</FT>, in <FT TYPE=\"S\">Lyss</FT>, <FT TYPE=\"A\">CHE-145.540.316</FT>, Einzelunternehmen (SHAB Nr. 71 vom 15.04.2026, Publ. 1006625098). Zweck neu: Handel mit Fahrzeugen, Ersatzteilen, Vintage-Objekten sowie deren Aufbereitung und Weiterverkauf; Handel mit Tee. | zweckaenderung | Bäriswyl Classics & Trading | CHE145540316 | CH03611071484 | Lyss | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-12-11",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006625098)",
+      "03611071484"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836160,
+        "registryOfCommerceId": 36,
+        "registryOfCommerceCanton": "BE",
+        "registryOfCommerceJournalId": 22992,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"F\">Bäriswyl Classics &amp; Trading</FT>, in <FT TYPE=\"S\">Lyss</FT>, <FT TYPE=\"A\">CHE-145.540.316</FT>, Einzelunternehmen (SHAB Nr. 71 vom 15.04.2026, Publ. 1006625098). Zweck neu: Handel mit Fahrzeugen, Ersatzteilen, Vintage-Objekten sowie deren Aufbereitung und Weiterverkauf; Handel mit Tee.",
+        "mutationTypes": [
+          {
+            "id": 11,
+            "key": "zweckaenderung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Bäriswyl Classics & Trading",
+        "ehraid": 1744859,
+        "uid": "CHE145540316",
+        "chid": "CH03611071484",
+        "legalSeatId": 306,
+        "legalSeat": "Lyss",
+        "registryOfCommerceId": 36,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "29490a57319acdfbe6b76428",
+    "publication_date": "2026-12-11",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | BE | 2026-12-08 | <FT TYPE=\"F\">Blacafé Holding AG</FT>, in <FT TYPE=\"S\">Bern</FT>, <FT TYPE=\"A\">CHE-102.187.884</FT>, Aktiengesellschaft (SHAB Nr. 175 vom 11.09.2025, Publ. 1006430351). Statutenänderung: 01.12.2026. Aktien neu: 30&apos;000 Namenaktien zu CHF 2.00 und 32&apos;000 Namenaktien zu CHF 1.25 (Stimmrechtsaktien) [bisher: 100&apos;000 Namenaktien zu CHF 1.00]. | kapitalaenderung | kapitalaenderung.stueckelung | Blacafé Holding AG | CHE102187884 | CH03530132254 | Bern | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-11",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006430351)",
+      "03530132254"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836165,
+        "registryOfCommerceId": 36,
+        "registryOfCommerceCanton": "BE",
+        "registryOfCommerceJournalId": 22997,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"F\">Blacafé Holding AG</FT>, in <FT TYPE=\"S\">Bern</FT>, <FT TYPE=\"A\">CHE-102.187.884</FT>, Aktiengesellschaft (SHAB Nr. 175 vom 11.09.2025, Publ. 1006430351). Statutenänderung: 01.12.2026. Aktien neu: 30&apos;000 Namenaktien zu CHF 2.00 und 32&apos;000 Namenaktien zu CHF 1.25 (Stimmrechtsaktien) [bisher: 100&apos;000 Namenaktien zu CHF 1.00].",
+        "mutationTypes": [
+          {
+            "id": 12,
+            "key": "kapitalaenderung"
+          },
+          {
+            "id": 15,
+            "key": "kapitalaenderung.stueckelung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Blacafé Holding AG",
+        "ehraid": 329345,
+        "uid": "CHE102187884",
+        "chid": "CH03530132254",
+        "legalSeatId": 351,
+        "legalSeat": "Bern",
+        "registryOfCommerceId": 36,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "d42c79c5509b312c7587db0b",
+    "publication_date": "2026-12-11",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | SO | 2026-12-08 | <FT TYPE=\"N\">B &amp; L GmbH</FT>, in <FT TYPE=\"5\">Grenchen</FT>, <FT TYPE=\"A\">CHE-343.287.219</FT>, Ringstrasse 37, 2540 Grenchen, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 04.12.2026. Zweck: Erbringung von Dienstleistungen im Gastronomie- und Hotelgewerbe sowie Herstellung von als auch Handel mit Lebensmitteln und Getränken. Kann Zweigniederlassungen in der Schweiz und im Ausland errichten, sich an anderen Unternehmungen des In- und des Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben oder sich mit solchen zusammenschliessen sowie alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen, ferner Grundstücke, Immaterialgüterrechte und Lizenzen aller Art erwerben, verwalten, belasten und veräussern. Stammkapital: CHF 20&apos;000.00. Nebenleistungspflichten, Vorhand-, Vorkaufs- oder Kaufsrechte: gemäss näherer Umschreibung in den Statuten. Publikationsorgan: SHAB. Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen schriftlich oder per E-Mail. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Imeri, Blerim, deutscher Staatsangehöriger, in Grenchen, Gesellschafter und Vorsitzender der Geschäftsführung, mit Einzelunterschrift, mit 100 Stammanteilen zu je CHF 100.00; Imeri, Liridonë, deutsche Staatsangehörige, in Grenchen, Gesellschafterin und Geschäftsführerin, mit Einzelunterschrift, mit 100 Stammanteilen zu je CHF 100.00. | status | status.neu | B & L GmbH | CHE343287219 | CH24140277448 | Grenchen | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-11",
+    "categories": [
+      "allgemein",
+      "handel_vertrieb"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": []
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836254,
+        "registryOfCommerceId": 241,
+        "registryOfCommerceCanton": "SO",
+        "registryOfCommerceJournalId": 7162,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"N\">B &amp; L GmbH</FT>, in <FT TYPE=\"5\">Grenchen</FT>, <FT TYPE=\"A\">CHE-343.287.219</FT>, Ringstrasse 37, 2540 Grenchen, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 04.12.2026. Zweck: Erbringung von Dienstleistungen im Gastronomie- und Hotelgewerbe sowie Herstellung von als auch Handel mit Lebensmitteln und Getränken. Kann Zweigniederlassungen in der Schweiz und im Ausland errichten, sich an anderen Unternehmungen des In- und des Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben oder sich mit solchen zusammenschliessen sowie alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen, ferner Grundstücke, Immaterialgüterrechte und Lizenzen aller Art erwerben, verwalten, belasten und veräussern. Stammkapital: CHF 20&apos;000.00. Nebenleistungspflichten, Vorhand-, Vorkaufs- oder Kaufsrechte: gemäss näherer Umschreibung in den Statuten. Publikationsorgan: SHAB. Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen schriftlich oder per E-Mail. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Imeri, Blerim, deutscher Staatsangehöriger, in Grenchen, Gesellschafter und Vorsitzender der Geschäftsführung, mit Einzelunterschrift, mit 100 Stammanteilen zu je CHF 100.00; Imeri, Liridonë, deutsche Staatsangehörige, in Grenchen, Gesellschafterin und Geschäftsführerin, mit Einzelunterschrift, mit 100 Stammanteilen zu je CHF 100.00.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "B & L GmbH",
+        "ehraid": 1781250,
+        "uid": "CHE343287219",
+        "chid": "CH24140277448",
+        "legalSeatId": 2546,
+        "legalSeat": "Grenchen",
+        "registryOfCommerceId": 241,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "a0d7be73f7f5fe0df98902fe",
+    "publication_date": "2026-12-11",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | SG | 2026-12-08 | <FT TYPE=\"F\">American Lounge GmbH</FT>, in <FT TYPE=\"S\">St. Margrethen</FT>, <FT TYPE=\"A\">CHE-222.619.769</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 70 vom 11.04.2024, Publ. 1006006644). Statutenänderung: 02.12.2026. Firma neu: <FT TYPE=\"N\">Café Toni GmbH</FT>. | firmenaenderung | Café Toni GmbH | CHE222619769 | CH32040969528 | St. Margrethen | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-11",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006006644)",
+      "040969528"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836494,
+        "registryOfCommerceId": 320,
+        "registryOfCommerceCanton": "SG",
+        "registryOfCommerceJournalId": 14077,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"F\">American Lounge GmbH</FT>, in <FT TYPE=\"S\">St. Margrethen</FT>, <FT TYPE=\"A\">CHE-222.619.769</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 70 vom 11.04.2024, Publ. 1006006644). Statutenänderung: 02.12.2026. Firma neu: <FT TYPE=\"N\">Café Toni GmbH</FT>.",
+        "mutationTypes": [
+          {
+            "id": 9,
+            "key": "firmenaenderung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Café Toni GmbH",
+        "ehraid": 1585726,
+        "uid": "CHE222619769",
+        "chid": "CH32040969528",
+        "legalSeatId": 3236,
+        "legalSeat": "St. Margrethen",
+        "registryOfCommerceId": 320,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "760b6b661003caa24c2bf201",
+    "publication_date": "2026-12-11",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | ZH | 2026-12-08 | <FT TYPE=\"N\">Callisol GmbH</FT>, in <FT TYPE=\"5\">Zürich</FT>, <FT TYPE=\"A\">CHE-194.977.405</FT>, Badenerstrasse 60, 8004 Zürich, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 02.12.2026. Zweck: Die Gesellschaft bezweckt den Import, Export und Handel mit Fahrrädern, Komponenten, Zubehör, Bekleidung, Sportnahrung und weiteren Sportartikeln im Ladengeschäft und online sowie die Vermietung von Sportartikeln und die Entwicklung und den Vertrieb von Eigenmarken in diesen Bereichen. Sie bezweckt ferner die Erbringung von Werkstatt-, Reparatur- und Serviceleistungen für Fahrräder sowie von Bikefitting, Leistungsdiagnostik, Trainingsplanung, Coaching und damit zusammenhängenden Dienstleistungen im Sportbereich. Weiter bezweckt sie den Betrieb von Gastronomiebetrieben, insbesondere eines Cafés, die Organisation und Durchführung von Sportveranstaltungen, Ausfahrten, Kursen, Reisen und Camps sowie das Sponsoring von Teams und Athletinnen und Athleten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Stammkapital: CHF 20&apos;000.00. Publikationsorgan: SHAB. Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen per Brief oder E-Mail an die im Anteilbuch verzeichneten Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Francis, Joshua Martin, irischer Staatsangehöriger, in Oberengstringen, Gesellschafter und Vorsitzender der Geschäftsführung, mit Einzelunterschrift, mit 9&apos;000 Stam",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "02040945525"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006835871,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 57676,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"N\">Callisol GmbH</FT>, in <FT TYPE=\"5\">Zürich</FT>, <FT TYPE=\"A\">CHE-194.977.405</FT>, Badenerstrasse 60, 8004 Zürich, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 02.12.2026. Zweck: Die Gesellschaft bezweckt den Import, Export und Handel mit Fahrrädern, Komponenten, Zubehör, Bekleidung, Sportnahrung und weiteren Sportartikeln im Ladengeschäft und online sowie die Vermietung von Sportartikeln und die Entwicklung und den Vertrieb von Eigenmarken in diesen Bereichen. Sie bezweckt ferner die Erbringung von Werkstatt-, Reparatur- und Serviceleistungen für Fahrräder sowie von Bikefitting, Leistungsdiagnostik, Trainingsplanung, Coaching und damit zusammenhängenden Dienstleistungen im Sportbereich. Weiter bezweckt sie den Betrieb von Gastronomiebetrieben, insbesondere eines Cafés, die Organisation und Durchführung von Sportveranstaltungen, Ausfahrten, Kursen, Reisen und Camps sowie das Sponsoring von Teams und Athletinnen und Athleten. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Stammkapital: CHF 20&apos;000.00. Publikationsorgan: SHAB. Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen per Brief oder E-Mail an die im Anteilbuch verzeichneten Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Francis, Joshua Martin, irischer Staatsangehöriger, in Oberengstringen, Gesellschafter und Vorsitzender der Geschäftsführung, mit Einzelunterschrift, mit 9&apos;000 Stammanteilen zu je CHF 1.00; Penny, Ralph-Christian, von Zürich, in Zürich, Gesellschafter und Geschäftsführer, mit Einzelunterschrift, mit 9&apos;000 Stammanteilen zu je CHF 1.00; Anrig, Isabelle Josefine, von Sargans, in Zürich, Gesellschafterin, ohne Zeichnungsberechtigung, mit 2&apos;000 Stammanteilen zu je CHF 1.00.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Callisol GmbH",
+        "ehraid": 1781086,
+        "uid": "CHE194977405",
+        "chid": "CH02040945525",
+        "legalSeatId": 261,
+        "legalSeat": "Zürich",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "cfca12d2dee58b8b35ea7400",
+    "publication_date": "2026-12-11",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | SG | 2026-12-08 | <FT TYPE=\"F\">CARATELLO WEINE AG</FT>, in <FT TYPE=\"S\">St. Gallen</FT>, <FT TYPE=\"A\">CHE-105.864.586</FT>, Aktiengesellschaft (SHAB Nr. 178 vom 15.09.2026, Publ. 1006756843). Ausgeschiedene Personen und erloschene Unterschriften: Schiess, Ueli, von Gais, in Berneck, Vizepräsident des Verwaltungsrates, mit Kollektivunterschrift zu zweien. | aenderungorgane | CARATELLO WEINE AG | CHE105864586 | CH32030326321 | St. Gallen | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-11",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006756843)",
+      "030326321"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836501,
+        "registryOfCommerceId": 320,
+        "registryOfCommerceCanton": "SG",
+        "registryOfCommerceJournalId": 14084,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"F\">CARATELLO WEINE AG</FT>, in <FT TYPE=\"S\">St. Gallen</FT>, <FT TYPE=\"A\">CHE-105.864.586</FT>, Aktiengesellschaft (SHAB Nr. 178 vom 15.09.2026, Publ. 1006756843). Ausgeschiedene Personen und erloschene Unterschriften: Schiess, Ueli, von Gais, in Berneck, Vizepräsident des Verwaltungsrates, mit Kollektivunterschrift zu zweien.",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "CARATELLO WEINE AG",
+        "ehraid": 257948,
+        "uid": "CHE105864586",
+        "chid": "CH32030326321",
+        "legalSeatId": 3203,
+        "legalSeat": "St. Gallen",
+        "registryOfCommerceId": 320,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "1b78352de575a92a12534123",
+    "publication_date": "2026-12-11",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | BE | 2026-12-08 | <FT TYPE=\"N\">Dancong von Arx</FT>, in <FT TYPE=\"5\">Burgdorf</FT>, <FT TYPE=\"A\">CHE-400.395.640</FT>, Frommgutweg 26, 3400 Burgdorf, Einzelunternehmen (Neueintragung). Zweck: Einkauf von Tee direkt in China. Import in die Schweiz. Lückenlose Herkunftsbescheinigung. Test Report. Verkauf über Onlinehandel. Eingetragene Personen: von Arx, Marco, von Stüsslingen, in Burgdorf, Inhaber, mit Einzelunterschrift. | status | status.neu | Dancong von Arx | CHE400395640 | CH03611100413 | Burgdorf | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-12-11",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "03611100413"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836133,
+        "registryOfCommerceId": 36,
+        "registryOfCommerceCanton": "BE",
+        "registryOfCommerceJournalId": 22964,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"N\">Dancong von Arx</FT>, in <FT TYPE=\"5\">Burgdorf</FT>, <FT TYPE=\"A\">CHE-400.395.640</FT>, Frommgutweg 26, 3400 Burgdorf, Einzelunternehmen (Neueintragung). Zweck: Einkauf von Tee direkt in China. Import in die Schweiz. Lückenlose Herkunftsbescheinigung. Test Report. Verkauf über Onlinehandel. Eingetragene Personen: von Arx, Marco, von Stüsslingen, in Burgdorf, Inhaber, mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Dancong von Arx",
+        "ehraid": 1781182,
+        "uid": "CHE400395640",
+        "chid": "CH03611100413",
+        "legalSeatId": 404,
+        "legalSeat": "Burgdorf",
+        "registryOfCommerceId": 36,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "ac89cace7eeaa95fbc765673",
+    "publication_date": "2026-12-11",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | TG | 2026-12-08 | <FT TYPE=\"F\">ENZ Premium Spezialitäten</FT>, in <FT TYPE=\"S\">Schönholzerswilen</FT>, <FT TYPE=\"A\">CHE-210.034.088</FT>, Einzelunternehmen (SHAB Nr. 88 vom 08.05.2026, Publ. 1006646610). Mit Entscheid des Bezirksgerichts Weinfelden vom 04.12.2026 wurde das Konkursverfahren mangels Aktiven eingestellt. | status | status.wiederrufliq | ENZ Premium Spezialitäten | CHE210034088 | CH44010400725 | Schönholzerswilen | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | BEING_CANCELLED | 2026-12-11",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006646610)",
+      "010400725"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836697,
+        "registryOfCommerceId": 440,
+        "registryOfCommerceCanton": "TG",
+        "registryOfCommerceJournalId": 7582,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"F\">ENZ Premium Spezialitäten</FT>, in <FT TYPE=\"S\">Schönholzerswilen</FT>, <FT TYPE=\"A\">CHE-210.034.088</FT>, Einzelunternehmen (SHAB Nr. 88 vom 08.05.2026, Publ. 1006646610). Mit Entscheid des Bezirksgerichts Weinfelden vom 04.12.2026 wurde das Konkursverfahren mangels Aktiven eingestellt.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 6,
+            "key": "status.wiederrufliq"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "ENZ Premium Spezialitäten",
+        "ehraid": 1594500,
+        "uid": "CHE210034088",
+        "chid": "CH44010400725",
+        "legalSeatId": 4756,
+        "legalSeat": "Schönholzerswilen",
+        "registryOfCommerceId": 440,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "BEING_CANCELLED",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "08ef869beb11dce90f0c9abe",
+    "publication_date": "2026-12-11",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | TG | 2026-12-08 | <FT TYPE=\"F\">I.I.Q.P. AG in Liquidation</FT>, in <FT TYPE=\"S\">Affeltrangen</FT>, <FT TYPE=\"A\">CHE-116.229.514</FT>, Aktiengesellschaft (SHAB Nr. 170 vom 03.09.2026, Publ. 1006747299). Mit Entscheid des Bezirksgerichts Weinfelden vom 04.12.2026 wurde über die bereits aufgelöste Gesellschaft der Konkurs eröffnet und mangels Aktiven eingestellt. | status | status.wiederrufliq | I.I.Q.P. AG in Liquidation | CHE116229514 | CH44030245845 | Affeltrangen | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | BEING_CANCELLED | 2026-12-11",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006747299)",
+      "030245845"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836703,
+        "registryOfCommerceId": 440,
+        "registryOfCommerceCanton": "TG",
+        "registryOfCommerceJournalId": 7588,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"F\">I.I.Q.P. AG in Liquidation</FT>, in <FT TYPE=\"S\">Affeltrangen</FT>, <FT TYPE=\"A\">CHE-116.229.514</FT>, Aktiengesellschaft (SHAB Nr. 170 vom 03.09.2026, Publ. 1006747299). Mit Entscheid des Bezirksgerichts Weinfelden vom 04.12.2026 wurde über die bereits aufgelöste Gesellschaft der Konkurs eröffnet und mangels Aktiven eingestellt.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 6,
+            "key": "status.wiederrufliq"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "I.I.Q.P. AG in Liquidation",
+        "ehraid": 999970,
+        "uid": "CHE116229514",
+        "chid": "CH44030245845",
+        "legalSeatId": 4711,
+        "legalSeat": "Affeltrangen",
+        "registryOfCommerceId": 440,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "BEING_CANCELLED",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "2c60d00760d3d845295c11d0",
+    "publication_date": "2026-12-11",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | ZH | 2026-12-08 | <FT TYPE=\"F\">Manell GmbH</FT>, in <FT TYPE=\"S\">Meilen</FT>, <FT TYPE=\"A\">CHE-244.486.198</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 181 vom 19.09.2022, Publ. 1005563730). Statutenänderung: 02.12.2026. Zweck neu: Die Gesellschaft bezweckt die Erbringung personenbezogener Dienstleistungen im Bereich Gesundheit, Schönheit und kosmetische Behandlungen sowie den Handel mit Kosmetik-, Pflege- und sonstigen Produkten sowie mit Weinen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. [Die Bestimmung über die Nebenleistungspflichten ist aufgehoben.] [gestrichen: Nebenleistungspflichten, Vorhand-, Vorkaufs- oder Kaufsrechte gemäss näherer Umschreibung in den Statuten.]. Mitteilungen neu: Die Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen per Brief oder E-Mail. Eingetragene Personen neu oder mutierend: Mäus, Marina, von Meilen, in Meilen, Gesellschafterin und Geschäftsführerin, mit Einzelunterschrift, mit 100 Stammanteilen zu je CHF 100.00 [bisher: estnische Staatsangehörige]; Mäus, Andrei, von Meilen, in Meilen, Gesellschafter, mit Einzelunterschrift, mit 100 Stammanteilen zu je CHF 100.00 [bisher: estnischer Staatsangehöriger]. | zweckaenderung | aenderungorgane | Manell GmbH | CHE244486198 | CH02040786229 | Meilen | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-11",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "005563730)",
+      "02040786229"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836003,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 57809,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"F\">Manell GmbH</FT>, in <FT TYPE=\"S\">Meilen</FT>, <FT TYPE=\"A\">CHE-244.486.198</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 181 vom 19.09.2022, Publ. 1005563730). Statutenänderung: 02.12.2026. Zweck neu: Die Gesellschaft bezweckt die Erbringung personenbezogener Dienstleistungen im Bereich Gesundheit, Schönheit und kosmetische Behandlungen sowie den Handel mit Kosmetik-, Pflege- und sonstigen Produkten sowie mit Weinen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. [Die Bestimmung über die Nebenleistungspflichten ist aufgehoben.] [gestrichen: Nebenleistungspflichten, Vorhand-, Vorkaufs- oder Kaufsrechte gemäss näherer Umschreibung in den Statuten.]. Mitteilungen neu: Die Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen per Brief oder E-Mail. Eingetragene Personen neu oder mutierend: Mäus, Marina, von Meilen, in Meilen, Gesellschafterin und Geschäftsführerin, mit Einzelunterschrift, mit 100 Stammanteilen zu je CHF 100.00 [bisher: estnische Staatsangehörige]; Mäus, Andrei, von Meilen, in Meilen, Gesellschafter, mit Einzelunterschrift, mit 100 Stammanteilen zu je CHF 100.00 [bisher: estnischer Staatsangehöriger].",
+        "mutationTypes": [
+          {
+            "id": 11,
+            "key": "zweckaenderung"
+          },
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Manell GmbH",
+        "ehraid": 1553314,
+        "uid": "CHE244486198",
+        "chid": "CH02040786229",
+        "legalSeatId": 156,
+        "legalSeat": "Meilen",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "fccb9a339ef3c00e01872f70",
+    "publication_date": "2026-12-11",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | ZH | 2026-12-08 | <FT TYPE=\"F\">Schlosser Kiosk GmbH</FT>, in <FT TYPE=\"S\">Schlieren</FT>, <FT TYPE=\"A\">CHE-173.139.775</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 27 vom 09.02.2016, S.0, Publ. 2655101). Statutenänderung: 04.12.2026. Firma neu: <FT TYPE=\"N\">Mani Imbiss GmbH</FT>. Uebersetzungen der Firma neu: <FT TYPE=\"V\">(Mani Imbiss S.à r.l.) (Mani Imbiss LLC)</FT>. Domizil neu: Trislerstrasse 19, 8952 Schlieren. Zweck neu: Die Gesellschaft bezweckt den Betrieb von Imbiss- und Takeaway-Lokalen, insbesondere die Zubereitung, den Verkauf und die Lieferung von Speisen und Getränken zum Mitnehmen, sowie Catering- und Partyservice-Dienstleistungen. Sie kann zudem Handel mit Lebensmitteln, Getränken und verwandten Konsumgütern betreiben. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. | firmenaenderung | zweckaenderung | adressaenderung | Mani Imbiss GmbH | CHE173139775 | CH02040576561 | Schlieren | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-11",
+    "categories": [
+      "allgemein",
+      "handel_vertrieb"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "02040576561"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836053,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 57859,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"F\">Schlosser Kiosk GmbH</FT>, in <FT TYPE=\"S\">Schlieren</FT>, <FT TYPE=\"A\">CHE-173.139.775</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 27 vom 09.02.2016, S.0, Publ. 2655101). Statutenänderung: 04.12.2026. Firma neu: <FT TYPE=\"N\">Mani Imbiss GmbH</FT>. Uebersetzungen der Firma neu: <FT TYPE=\"V\">(Mani Imbiss S.à r.l.) (Mani Imbiss LLC)</FT>. Domizil neu: Trislerstrasse 19, 8952 Schlieren. Zweck neu: Die Gesellschaft bezweckt den Betrieb von Imbiss- und Takeaway-Lokalen, insbesondere die Zubereitung, den Verkauf und die Lieferung von Speisen und Getränken zum Mitnehmen, sowie Catering- und Partyservice-Dienstleistungen. Sie kann zudem Handel mit Lebensmitteln, Getränken und verwandten Konsumgütern betreiben. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+        "mutationTypes": [
+          {
+            "id": 9,
+            "key": "firmenaenderung"
+          },
+          {
+            "id": 11,
+            "key": "zweckaenderung"
+          },
+          {
+            "id": 16,
+            "key": "adressaenderung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Mani Imbiss GmbH",
+        "ehraid": 1252218,
+        "uid": "CHE173139775",
+        "chid": "CH02040576561",
+        "legalSeatId": 247,
+        "legalSeat": "Schlieren",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "72fc982000736a59e408a9fe",
+    "publication_date": "2026-12-11",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | ZH | 2026-12-08 | <FT TYPE=\"N\">Maxmo Space GmbH</FT> <FT TYPE=\"V\">(Maxmo Space Sàrl) (Maxmo Space Sagl) (Maxmo Space LLC)</FT>, in <FT TYPE=\"5\">Zürich</FT>, <FT TYPE=\"A\">CHE-218.598.621</FT>, Dufourstrasse 57, 8008 Zürich, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 30.11.2026. Zweck: Die Gesellschaft bezweckt den Betrieb eines Cafés und einer Eventlocation sowie die Erbringung sämtlicher damit zusammenhängender Dienstleistungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Stammkapital: CHF 20&apos;000.00. Nebenleistungspflichten, Vorhand-, Vorkaufs- oder Kaufsrechte gemäss näherer Umschreibung in den Statuten. Publikationsorgan: SHAB. Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen per Brief oder E-Mail an die im Anteilbuch verzeichneten Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Bausback, Constantin Michael Marie, von Küsnacht (ZH), in Vaz/Obervaz, Gesellschafter und Geschäftsführer, mit Einzelunterschrift, mit 20&apos;000 Stammanteilen zu je CHF 1.00. | status | status.neu | Maxmo Space GmbH | CHE218598621 | CH02040945235 | Zürich | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-11",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "02040945235"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006835899,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 57704,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"N\">Maxmo Space GmbH</FT> <FT TYPE=\"V\">(Maxmo Space Sàrl) (Maxmo Space Sagl) (Maxmo Space LLC)</FT>, in <FT TYPE=\"5\">Zürich</FT>, <FT TYPE=\"A\">CHE-218.598.621</FT>, Dufourstrasse 57, 8008 Zürich, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 30.11.2026. Zweck: Die Gesellschaft bezweckt den Betrieb eines Cafés und einer Eventlocation sowie die Erbringung sämtlicher damit zusammenhängender Dienstleistungen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Stammkapital: CHF 20&apos;000.00. Nebenleistungspflichten, Vorhand-, Vorkaufs- oder Kaufsrechte gemäss näherer Umschreibung in den Statuten. Publikationsorgan: SHAB. Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen per Brief oder E-Mail an die im Anteilbuch verzeichneten Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Bausback, Constantin Michael Marie, von Küsnacht (ZH), in Vaz/Obervaz, Gesellschafter und Geschäftsführer, mit Einzelunterschrift, mit 20&apos;000 Stammanteilen zu je CHF 1.00.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Maxmo Space GmbH",
+        "ehraid": 1781131,
+        "uid": "CHE218598621",
+        "chid": "CH02040945235",
+        "legalSeatId": 261,
+        "legalSeat": "Zürich",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "d21d906a7c5e2abd1cc0a079",
+    "publication_date": "2026-12-11",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | BE | 2026-12-08 | <FT TYPE=\"F\">Melebi SA</FT>, à <FT TYPE=\"S\">Biel/Bienne</FT>, <FT TYPE=\"A\">CHE-114.867.460</FT>, société anonyme (No. FOSC 170 du 04.09.2017, Publ. 3730423). Inscription ou modification de personne(s): Bieri, Paul, de Schangnau, à La Neuveville, président du conseil d&apos;administration, avec signature collective à deux avec Patrice Hämmerli, Sonja Hämmerli ou Pascal Hämmerli [précédemment: membre du conseil d&apos;administration, avec signature collective à deux avec Patrice Hämmerli, Sonja Hämmerli ou Pascal Hämmerli]; Hämmerli, Patrice, de Tschugg, à Cressier NE, membre du conseil d&apos;administration, avec signature collective à deux avec Paul Bieri, Ursula Bieri ou Christine Calderara [précédemment: président du conseil d&apos;administration, avec signature collective à deux avec Paul Bieri, Ursula Bieri ou Christine Calderara ]. | aenderungorgane | Melebi SA | CHE114867460 | CH64541039522 | Biel/Bienne | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-11",
+    "categories": [
+      "bier"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": []
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836197,
+        "registryOfCommerceId": 36,
+        "registryOfCommerceCanton": "BE",
+        "registryOfCommerceJournalId": 23031,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"F\">Melebi SA</FT>, à <FT TYPE=\"S\">Biel/Bienne</FT>, <FT TYPE=\"A\">CHE-114.867.460</FT>, société anonyme (No. FOSC 170 du 04.09.2017, Publ. 3730423). Inscription ou modification de personne(s): Bieri, Paul, de Schangnau, à La Neuveville, président du conseil d&apos;administration, avec signature collective à deux avec Patrice Hämmerli, Sonja Hämmerli ou Pascal Hämmerli [précédemment: membre du conseil d&apos;administration, avec signature collective à deux avec Patrice Hämmerli, Sonja Hämmerli ou Pascal Hämmerli]; Hämmerli, Patrice, de Tschugg, à Cressier NE, membre du conseil d&apos;administration, avec signature collective à deux avec Paul Bieri, Ursula Bieri ou Christine Calderara [précédemment: président du conseil d&apos;administration, avec signature collective à deux avec Paul Bieri, Ursula Bieri ou Christine Calderara ].",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Melebi SA",
+        "ehraid": 944785,
+        "uid": "CHE114867460",
+        "chid": "CH64541039522",
+        "legalSeatId": 371,
+        "legalSeat": "Biel/Bienne",
+        "registryOfCommerceId": 36,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "6978014c55d3619bc849fb33",
+    "publication_date": "2026-12-11",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | BE | 2026-12-08 | <FT TYPE=\"F\">Moice.ch - Schwendimann</FT>, in <FT TYPE=\"S\">Oberlangenegg</FT>, <FT TYPE=\"A\">CHE-448.689.293</FT>, Einzelunternehmen (SHAB Nr. 64 vom 02.04.2026, Publ. 1006614956). Zweck neu: Herstellung von und Handel mit Speiseeis sowie weiteren Lebensmitteln und Getränken. Erbringung von Dienstleistungen im Bereich Gastronomie und Event-Catering. Erbringung von Beratungs- und Projektmanagementdienstleistungen im industriellen Bereich, insbesondere Planung, Aufbau, Inbetriebnahme und Betrieb von Produktionsanlagen und Produktionsstandorten, namentlich in den Bereichen Recycling, Rohstoffrückgewinnung und Kreislaufwirtschaft. | zweckaenderung | Moice.ch - Schwendimann | CHE448689293 | CH03611069750 | Oberlangenegg | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-12-11",
+    "categories": [
+      "allgemein",
+      "handel_vertrieb"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006614956)",
+      "03611069750"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836199,
+        "registryOfCommerceId": 36,
+        "registryOfCommerceCanton": "BE",
+        "registryOfCommerceJournalId": 23033,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"F\">Moice.ch - Schwendimann</FT>, in <FT TYPE=\"S\">Oberlangenegg</FT>, <FT TYPE=\"A\">CHE-448.689.293</FT>, Einzelunternehmen (SHAB Nr. 64 vom 02.04.2026, Publ. 1006614956). Zweck neu: Herstellung von und Handel mit Speiseeis sowie weiteren Lebensmitteln und Getränken. Erbringung von Dienstleistungen im Bereich Gastronomie und Event-Catering. Erbringung von Beratungs- und Projektmanagementdienstleistungen im industriellen Bereich, insbesondere Planung, Aufbau, Inbetriebnahme und Betrieb von Produktionsanlagen und Produktionsstandorten, namentlich in den Bereichen Recycling, Rohstoffrückgewinnung und Kreislaufwirtschaft.",
+        "mutationTypes": [
+          {
+            "id": 11,
+            "key": "zweckaenderung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Moice.ch - Schwendimann",
+        "ehraid": 1743158,
+        "uid": "CHE448689293",
+        "chid": "CH03611069750",
+        "legalSeatId": 935,
+        "legalSeat": "Oberlangenegg",
+        "registryOfCommerceId": 36,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "b3850ec1154a2d646374f0d2",
+    "publication_date": "2026-12-11",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | ZH | 2026-12-08 | <FT TYPE=\"N\">Raha Food Habibi KLG</FT>, in <FT TYPE=\"5\">Horgen</FT>, <FT TYPE=\"A\">CHE-234.960.442</FT>, Alte Landstrasse 24, 8810 Horgen, Kollektivgesellschaft (Neueintragung). Beginn: 02.11.2026. Zweck: Import, Export, Handel, Vertrieb und Verkauf von Lebensmitteln, Getränken, Reinigungsmittel, Haushaltwaren sowie weiteren Konsumgütern im In- und Ausland. Die Firma kann Gross- und Einzelhandel betreiben, Online-Handel führen. Waren lagern und transportieren sowie sämtliche damit zusammenhängende Dienstleistungen erbringen. Eingetragene Personen: Habibi, Mohamed, afghanischer Staatsangehöriger, in Winterthur, Gesellschafter, mit Einzelunterschrift; Rahimi, Naser, afghanischer Staatsangehöriger, in Thalwil, Gesellschafter, ohne Zeichnungsberechtigung. | status | status.neu | Raha Food Habibi KLG | CHE234960442 | CH02020105197 | Horgen | 0103 | Kollektivgesellschaft | Société en nom collectif | Società in nome collettivo | General Partnership | KlG | SNC | SNC | GP | ACTIVE | 2026-12-11",
+    "categories": [
+      "allgemein",
+      "handel_vertrieb"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "02020105197"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006835906,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 57711,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"N\">Raha Food Habibi KLG</FT>, in <FT TYPE=\"5\">Horgen</FT>, <FT TYPE=\"A\">CHE-234.960.442</FT>, Alte Landstrasse 24, 8810 Horgen, Kollektivgesellschaft (Neueintragung). Beginn: 02.11.2026. Zweck: Import, Export, Handel, Vertrieb und Verkauf von Lebensmitteln, Getränken, Reinigungsmittel, Haushaltwaren sowie weiteren Konsumgütern im In- und Ausland. Die Firma kann Gross- und Einzelhandel betreiben, Online-Handel führen. Waren lagern und transportieren sowie sämtliche damit zusammenhängende Dienstleistungen erbringen. Eingetragene Personen: Habibi, Mohamed, afghanischer Staatsangehöriger, in Winterthur, Gesellschafter, mit Einzelunterschrift; Rahimi, Naser, afghanischer Staatsangehöriger, in Thalwil, Gesellschafter, ohne Zeichnungsberechtigung.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Raha Food Habibi KLG",
+        "ehraid": 1781142,
+        "uid": "CHE234960442",
+        "chid": "CH02020105197",
+        "legalSeatId": 295,
+        "legalSeat": "Horgen",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 2,
+          "uid": "0103",
+          "name": {
+            "de": "Kollektivgesellschaft",
+            "fr": "Société en nom collectif",
+            "it": "Società in nome collettivo",
+            "en": "General Partnership"
+          },
+          "shortName": {
+            "de": "KlG",
+            "fr": "SNC",
+            "it": "SNC",
+            "en": "GP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "24d07bcbc92563a19fde8b29",
+    "publication_date": "2026-12-11",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | BL | 2026-12-08 | <FT TYPE=\"N\">Steilwand Rebellen Glatt</FT>, in <FT TYPE=\"5\">Liestal</FT>, <FT TYPE=\"A\">CHE-273.220.969</FT>, Oristalstrasse 85, 4410 Liestal, Einzelunternehmen (Neueintragung). Zweck: Betrieb von Onlineshops und Handel mit Waren aller Art, insbesondere Bekleidung, Accessoires, Sport-, Freizeit- und Lifestyle-Produkten, Fanartikeln, Lebensmitteln und Getränken. Import und Export von Waren, Entwicklung und Vertrieb eigener Markenprodukte sowie Erbringung von Dienstleistungen in den Bereichen Werbung, Marketing, Social Media, Content-Produktion, Fotografie, Sponsoring und Kooperationen. Eingetragene Personen: Glatt, Michèle, von Liestal, in Liestal, Inhaberin, mit Einzelunterschrift. | status | status.neu | Steilwand Rebellen Glatt | CHE273220969 | CH28010334993 | Liestal | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-12-11",
+    "categories": [
+      "allgemein",
+      "handel_vertrieb"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "010334993"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836396,
+        "registryOfCommerceId": 280,
+        "registryOfCommerceCanton": "BL",
+        "registryOfCommerceJournalId": 7530,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"N\">Steilwand Rebellen Glatt</FT>, in <FT TYPE=\"5\">Liestal</FT>, <FT TYPE=\"A\">CHE-273.220.969</FT>, Oristalstrasse 85, 4410 Liestal, Einzelunternehmen (Neueintragung). Zweck: Betrieb von Onlineshops und Handel mit Waren aller Art, insbesondere Bekleidung, Accessoires, Sport-, Freizeit- und Lifestyle-Produkten, Fanartikeln, Lebensmitteln und Getränken. Import und Export von Waren, Entwicklung und Vertrieb eigener Markenprodukte sowie Erbringung von Dienstleistungen in den Bereichen Werbung, Marketing, Social Media, Content-Produktion, Fotografie, Sponsoring und Kooperationen. Eingetragene Personen: Glatt, Michèle, von Liestal, in Liestal, Inhaberin, mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Steilwand Rebellen Glatt",
+        "ehraid": 1781061,
+        "uid": "CHE273220969",
+        "chid": "CH28010334993",
+        "legalSeatId": 2829,
+        "legalSeat": "Liestal",
+        "registryOfCommerceId": 280,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "6f779a586e8ba5f074b80980",
+    "publication_date": "2026-12-11",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | ZH | 2026-12-08 | <FT TYPE=\"F\">THE BARN Coffee Roasters AG in Liquidation</FT>, in <FT TYPE=\"S\">Zürich</FT>, <FT TYPE=\"A\">CHE-338.738.819</FT>, Aktiengesellschaft (SHAB Nr. 49 vom 12.03.2026, Publ. 1006593909). Die Liquidation ist beendet. Die Gesellschaft wird mit Bestätigung der zugelassenen Revisionsexpertin vom 08.07.2026 vor Ablauf des Sperrjahres gelöscht. | status | status.loeschung | THE BARN Coffee Roasters AG in Liquidation | CHE338738819 | CH02030554682 | Zürich | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | CANCELLED | 2026-12-11 | 2026-12-11",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006593909)",
+      "02030554682"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836127,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 57933,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"F\">THE BARN Coffee Roasters AG in Liquidation</FT>, in <FT TYPE=\"S\">Zürich</FT>, <FT TYPE=\"A\">CHE-338.738.819</FT>, Aktiengesellschaft (SHAB Nr. 49 vom 12.03.2026, Publ. 1006593909). Die Liquidation ist beendet. Die Gesellschaft wird mit Bestätigung der zugelassenen Revisionsexpertin vom 08.07.2026 vor Ablauf des Sperrjahres gelöscht.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 7,
+            "key": "status.loeschung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "THE BARN Coffee Roasters AG in Liquidation",
+        "ehraid": 1688261,
+        "uid": "CHE338738819",
+        "chid": "CH02030554682",
+        "legalSeatId": 261,
+        "legalSeat": "Zürich",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "CANCELLED",
+        "sogcDate": "2026-12-11",
+        "deletionDate": "2026-12-11"
+      }
+    }
+  },
+  {
+    "publication_id": "f9dadf71d48fcb3db43b0f74",
+    "publication_date": "2026-12-11",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-11 | VD | 2026-12-08 | <FT TYPE=\"N\">Veritas et Villars Sàrl</FT>, à <FT TYPE=\"5\">Ollon</FT>, Avenue Centrale 95, 1884 Villars-sur-Ollon, <FT TYPE=\"A\">CHE-307.838.684</FT>. Nouvelle société à responsabilité limitée. Statuts: 30.11.2026. But: la société a pour but l&apos;exploitation de restaurants, d&apos;établissements de restauration et de débits de boissons, ainsi que la préparation, la fabrication, la commercialisation et la livraison de repas et de produits alimentaires, notamment dans le cadre d&apos;activités de traiteur. Elle a également pour but l&apos;exploitation d&apos;épiceries et de commerces de détail ou de gros de produits alimentaires et de biens de consommation courante. La société exerce en outre des activités d&apos;importation, d&apos;exportation, d&apos;achat, de vente, de distribution, de représentation et de commercialisation de produits de grande consommation (Fast-Moving Consumer Goods - FMCG), notamment dans les domaines alimentaire, des boissons, de l&apos;hygiène, des soins personnels, de l&apos;entretien ménager et des produits connexes. La société pourra fournir des prestations de conseil, d&apos;accompagnement et d&apos;information dans le domaine de la nutrition et de l&apos;alimentation. La société pourra fournir des prestations de conseil, d&apos;accompagnement, d&apos;assistance et de formation en matière d&apos;intelligence artificielle (IA), notamment dans les domaines de la stratégie, de la transformation numérique, de l&apos;automatisation et de l&apos;intégration de solutions technologiques, ainsi qu&apos;exercer des activités de commerce, d&apos;importation et d&apos;exportation de produits robotiques, de développement, de commercialisation et de distribution de solutions et de technologies liées à l&apos;intelligence artificielle et à la robotique. La société pourra procéder à la rénovation et la transformation d&apos;immeubles. La société pourra également constituer des succursales et des filiales en Suisse et à l&a",
+    "categories": [
+      "allgemein",
+      "handel_vertrieb"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "012606165"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-11",
+        "sogcId": 1006836737,
+        "registryOfCommerceId": 550,
+        "registryOfCommerceCanton": "VD",
+        "registryOfCommerceJournalId": 25760,
+        "registryOfCommerceJournalDate": "2026-12-08",
+        "message": "<FT TYPE=\"N\">Veritas et Villars Sàrl</FT>, à <FT TYPE=\"5\">Ollon</FT>, Avenue Centrale 95, 1884 Villars-sur-Ollon, <FT TYPE=\"A\">CHE-307.838.684</FT>. Nouvelle société à responsabilité limitée. Statuts: 30.11.2026. But: la société a pour but l&apos;exploitation de restaurants, d&apos;établissements de restauration et de débits de boissons, ainsi que la préparation, la fabrication, la commercialisation et la livraison de repas et de produits alimentaires, notamment dans le cadre d&apos;activités de traiteur. Elle a également pour but l&apos;exploitation d&apos;épiceries et de commerces de détail ou de gros de produits alimentaires et de biens de consommation courante. La société exerce en outre des activités d&apos;importation, d&apos;exportation, d&apos;achat, de vente, de distribution, de représentation et de commercialisation de produits de grande consommation (Fast-Moving Consumer Goods - FMCG), notamment dans les domaines alimentaire, des boissons, de l&apos;hygiène, des soins personnels, de l&apos;entretien ménager et des produits connexes. La société pourra fournir des prestations de conseil, d&apos;accompagnement et d&apos;information dans le domaine de la nutrition et de l&apos;alimentation. La société pourra fournir des prestations de conseil, d&apos;accompagnement, d&apos;assistance et de formation en matière d&apos;intelligence artificielle (IA), notamment dans les domaines de la stratégie, de la transformation numérique, de l&apos;automatisation et de l&apos;intégration de solutions technologiques, ainsi qu&apos;exercer des activités de commerce, d&apos;importation et d&apos;exportation de produits robotiques, de développement, de commercialisation et de distribution de solutions et de technologies liées à l&apos;intelligence artificielle et à la robotique. La société pourra procéder à la rénovation et la transformation d&apos;immeubles. La société pourra également constituer des succursales et des filiales en Suisse et à l&apos;étranger. La société pourra en outre conclure des contrats de prêt avec ses associés, en qualité de débitrice ou de créancière, ou leur accorder des garanties, si cela favorise ses intérêts. Obligation de fournir des prestations accessoires, droits de préférence, de préemption ou d&apos;emption: pour les détails, voir les statuts. Capital social: CHF 20&apos;000.00. Associées: Hao Dan, de Chine, à Neuchâtel, avec 100 parts de CHF 100, gérante-présidente avec signature individuelle, Jin Guanghui, de Bowil, à Villeneuve (VD), avec 60 parts de CHF 100, gérante avec signature individuelle, et Lam Hoang Cam, de Neuchâtel, à Pully, avec 40 parts de CHF 100, sans signature. Organe de publication: Feuille officielle suisse du commerce. Communications aux associés: par écrit ou par courriel. Selon déclaration à la constitution de la société, il est renoncé à un contrôle restreint.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Veritas et Villars Sàrl",
+        "ehraid": 1781110,
+        "uid": "CHE307838684",
+        "chid": "CH55012606165",
+        "legalSeatId": 5409,
+        "legalSeat": "Ollon",
+        "registryOfCommerceId": 550,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-11",
+        "deletionDate": null
+      }
+    }
+  }
+]

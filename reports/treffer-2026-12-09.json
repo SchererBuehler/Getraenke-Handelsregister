@@ -1,0 +1,2173 @@
+[
+  {
+    "publication_id": "0de77c825084bcf89edd50f2",
+    "publication_date": "2026-12-09",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | ZH | 2026-12-04 | <FT TYPE=\"F\">A&amp;J BEVERAGE SOLUTIONS LIMITED, London, Zweigniederlassung Wallisellen</FT>, in <FT TYPE=\"S\">Wallisellen</FT>, <FT TYPE=\"A\">CHE-466.095.803</FT>, ausländische Zweigniederlassung (SHAB Nr. 77 vom 23.04.2025, Publ. 1006313877), Hauptsitz in: London. Da der Geschäftsbetrieb der Zweigniederlassung aufgehört hat, wird der auf sie bezügliche Eintrag im Handelsregister gelöscht. | status | status.loeschung | A&J BEVERAGE SOLUTIONS LIMITED, London, Zweigniederlassung Wallisellen | CHE466095803 | CH02090069238 | Wallisellen | 0111 | Zweigniederlassung einer ausl. Gesellschaft | Succursale étrangère | Succursale estera | Foreign branch | ZNA | SUCE | SUCE | FB | CANCELLED | 2026-12-09 | 2026-12-09",
+    "categories": [
+      "allgemein"
+    ],
+    "confidence": 60,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006313877)",
+      "02090069238"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833195,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 57289,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"F\">A&amp;J BEVERAGE SOLUTIONS LIMITED, London, Zweigniederlassung Wallisellen</FT>, in <FT TYPE=\"S\">Wallisellen</FT>, <FT TYPE=\"A\">CHE-466.095.803</FT>, ausländische Zweigniederlassung (SHAB Nr. 77 vom 23.04.2025, Publ. 1006313877), Hauptsitz in: London. Da der Geschäftsbetrieb der Zweigniederlassung aufgehört hat, wird der auf sie bezügliche Eintrag im Handelsregister gelöscht.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 7,
+            "key": "status.loeschung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "A&J BEVERAGE SOLUTIONS LIMITED, London, Zweigniederlassung Wallisellen",
+        "ehraid": 1689797,
+        "uid": "CHE466095803",
+        "chid": "CH02090069238",
+        "legalSeatId": 69,
+        "legalSeat": "Wallisellen",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 11,
+          "uid": "0111",
+          "name": {
+            "de": "Zweigniederlassung einer ausl. Gesellschaft",
+            "fr": "Succursale étrangère",
+            "it": "Succursale estera",
+            "en": "Foreign branch"
+          },
+          "shortName": {
+            "de": "ZNA",
+            "fr": "SUCE",
+            "it": "SUCE",
+            "en": "FB"
+          }
+        },
+        "status": "CANCELLED",
+        "sogcDate": "2026-12-09",
+        "deletionDate": "2026-12-09"
+      }
+    }
+  },
+  {
+    "publication_id": "40bfdd4acfa2e63fe8c2d1f7",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | GR | 2026-12-04 | <FT TYPE=\"N\">Andreas Enderlin Weine</FT>, in <FT TYPE=\"5\">Maienfeld</FT>, <FT TYPE=\"A\">CHE-483.208.586</FT>, Jeninserstrasse 1, 7304 Maienfeld, Einzelunternehmen (Neueintragung). Zweck: Weinhandel, Landwirtschaftliche Lohnarbeiten. Eingetragene Personen: Enderlin, Andreas, von Maienfeld, in Maienfeld, Inhaber, mit Einzelunterschrift. | status | status.neu | Andreas Enderlin Weine | CHE483208586 | CH35010151547 | Maienfeld | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-12-09",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "010151547"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833785,
+        "registryOfCommerceId": 350,
+        "registryOfCommerceCanton": "GR",
+        "registryOfCommerceJournalId": 6078,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">Andreas Enderlin Weine</FT>, in <FT TYPE=\"5\">Maienfeld</FT>, <FT TYPE=\"A\">CHE-483.208.586</FT>, Jeninserstrasse 1, 7304 Maienfeld, Einzelunternehmen (Neueintragung). Zweck: Weinhandel, Landwirtschaftliche Lohnarbeiten. Eingetragene Personen: Enderlin, Andreas, von Maienfeld, in Maienfeld, Inhaber, mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Andreas Enderlin Weine",
+        "ehraid": 1780583,
+        "uid": "CHE483208586",
+        "chid": "CH35010151547",
+        "legalSeatId": 3953,
+        "legalSeat": "Maienfeld",
+        "registryOfCommerceId": 350,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "1bd56bb4358d1b9dab0e9f7a",
+    "publication_date": "2026-12-09",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | BL | 2026-12-04 | <FT TYPE=\"F\">AQUAPLUS Drinks AG</FT>, in <FT TYPE=\"S\">Allschwil</FT>, <FT TYPE=\"A\">CHE-486.456.117</FT>, Aktiengesellschaft (SHAB Nr. 194 vom 08.10.2025, Publ. 1006452912). Ausgeschiedene Personen und erloschene Unterschriften: Heinrich, Markus, von Basel, in Basel, Mitglied des Verwaltungsrates, mit Kollektivunterschrift zu zweien. | aenderungorgane | AQUAPLUS Drinks AG | CHE486456117 | CH28030261773 | Allschwil | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-09",
+    "categories": [
+      "allgemein"
+    ],
+    "confidence": 60,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006452912)",
+      "030261773"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833672,
+        "registryOfCommerceId": 280,
+        "registryOfCommerceCanton": "BL",
+        "registryOfCommerceJournalId": 7451,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"F\">AQUAPLUS Drinks AG</FT>, in <FT TYPE=\"S\">Allschwil</FT>, <FT TYPE=\"A\">CHE-486.456.117</FT>, Aktiengesellschaft (SHAB Nr. 194 vom 08.10.2025, Publ. 1006452912). Ausgeschiedene Personen und erloschene Unterschriften: Heinrich, Markus, von Basel, in Basel, Mitglied des Verwaltungsrates, mit Kollektivunterschrift zu zweien.",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "AQUAPLUS Drinks AG",
+        "ehraid": 1498313,
+        "uid": "CHE486456117",
+        "chid": "CH28030261773",
+        "legalSeatId": 2762,
+        "legalSeat": "Allschwil",
+        "registryOfCommerceId": 280,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "24bf344ee7e1c47b96a0eb11",
+    "publication_date": "2026-12-09",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | TG | 2026-12-04 | <FT TYPE=\"F\">AS INFORMATIK AG</FT>, in <FT TYPE=\"S\">Weinfelden</FT>, <FT TYPE=\"A\">CHE-106.365.357</FT>, Aktiengesellschaft (SHAB Nr. 202 vom 19.10.2026, Publ. 1006786754). Eingetragene Personen neu oder mutierend: De Nardi, Marco, von Wald (AR), in Amriswil, Mitglied des Verwaltungsrates, mit Einzelunterschrift [bisher: Mitglied des Verwaltungsrates, mit Kollektivunterschrift zu zweien]; Tenchio, Henrik, von Riggisberg, in Appenzell, Mitglied des Verwaltungsrates, mit Einzelunterschrift. | aenderungorgane | AS INFORMATIK AG | CHE106365357 | CH44030021461 | Weinfelden | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-09",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006786754)",
+      "030021461"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833893,
+        "registryOfCommerceId": 440,
+        "registryOfCommerceCanton": "TG",
+        "registryOfCommerceJournalId": 7538,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"F\">AS INFORMATIK AG</FT>, in <FT TYPE=\"S\">Weinfelden</FT>, <FT TYPE=\"A\">CHE-106.365.357</FT>, Aktiengesellschaft (SHAB Nr. 202 vom 19.10.2026, Publ. 1006786754). Eingetragene Personen neu oder mutierend: De Nardi, Marco, von Wald (AR), in Amriswil, Mitglied des Verwaltungsrates, mit Einzelunterschrift [bisher: Mitglied des Verwaltungsrates, mit Kollektivunterschrift zu zweien]; Tenchio, Henrik, von Riggisberg, in Appenzell, Mitglied des Verwaltungsrates, mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "AS INFORMATIK AG",
+        "ehraid": 9385,
+        "uid": "CHE106365357",
+        "chid": "CH44030021461",
+        "legalSeatId": 4946,
+        "legalSeat": "Weinfelden",
+        "registryOfCommerceId": 440,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "9adcde77ca21bd17cf08d970",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | NE | 2026-12-04 | <FT TYPE=\"N\">Brasserie des 3 Lacs Sàrl</FT>, à <FT TYPE=\"5\">Laténa</FT>, Chemin du Rafour 9, 2073 Enges, <FT TYPE=\"A\">CHE-298.141.398</FT>. Nouvelle société à responsabilité limitée. Statuts du 30.11.2026. But: La société a pour but le brassage, la production, l&apos;embouteillage, le conditionnement, la promotion et la vente de bières et de boissons alcoolisées ou non, en gros et au détail, notamment par la reprise et l&apos;exploitation d&apos;une brasserie, de ses recettes, marques, équipements et stocks. Elle a également pour but d&apos;organiser des dégustations, visites, évènements et animations; le commerce des produits dérivés et accessoires; exploiter des points de vente, en ligne et en physique et des services de restauration ou de buvette en lien avec son activité; conclure des contrats de distribution, de licence et de collaboration. La société peut en outre exercer toute autre activité ayant un lien direct ou indirect avec ces buts; elle peut notamment créer des succursales en Suisse et à l&apos;étranger, participer à d&apos;autres entreprises en Suisse et à l&apos;étranger, acquérir des entreprises visant un but identique ou analogue, ou fusionner avec de telles entreprises, faire toutes opérations et conclure tous contrats propres à développer et à étendre son but ou s&apos;y rapportant directement ou indirectement. Prestations accessoires, droits de préférence, de préemption ou d&apos;emption: selon statuts. Capital social: CHF 21&apos;000.00. Associés: Stahel David, de Zürich, à Nidau, Meyer Thomas, de Reinach (BL), à Delémont, et Röthlisberger Alain, de Langnau im Emmental, à Val-de-Ruz, chacun d&apos;eux avec 70 parts sociales de CHF 100. Stahel David est gérant unique avec signature individuelle. Signature collective à deux a été conférée aux associés Meyer Thomas et Röthlisberger Alain. Organe de publication: Feuille officielle suisse du commerce. Communications aux associés: par écrit ou par courriel. Selon déclar",
+    "categories": [
+      "allgemein",
+      "bier"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": []
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006834193,
+        "registryOfCommerceId": 645,
+        "registryOfCommerceCanton": "NE",
+        "registryOfCommerceJournalId": 4644,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">Brasserie des 3 Lacs Sàrl</FT>, à <FT TYPE=\"5\">Laténa</FT>, Chemin du Rafour 9, 2073 Enges, <FT TYPE=\"A\">CHE-298.141.398</FT>. Nouvelle société à responsabilité limitée. Statuts du 30.11.2026. But: La société a pour but le brassage, la production, l&apos;embouteillage, le conditionnement, la promotion et la vente de bières et de boissons alcoolisées ou non, en gros et au détail, notamment par la reprise et l&apos;exploitation d&apos;une brasserie, de ses recettes, marques, équipements et stocks. Elle a également pour but d&apos;organiser des dégustations, visites, évènements et animations; le commerce des produits dérivés et accessoires; exploiter des points de vente, en ligne et en physique et des services de restauration ou de buvette en lien avec son activité; conclure des contrats de distribution, de licence et de collaboration. La société peut en outre exercer toute autre activité ayant un lien direct ou indirect avec ces buts; elle peut notamment créer des succursales en Suisse et à l&apos;étranger, participer à d&apos;autres entreprises en Suisse et à l&apos;étranger, acquérir des entreprises visant un but identique ou analogue, ou fusionner avec de telles entreprises, faire toutes opérations et conclure tous contrats propres à développer et à étendre son but ou s&apos;y rapportant directement ou indirectement. Prestations accessoires, droits de préférence, de préemption ou d&apos;emption: selon statuts. Capital social: CHF 21&apos;000.00. Associés: Stahel David, de Zürich, à Nidau, Meyer Thomas, de Reinach (BL), à Delémont, et Röthlisberger Alain, de Langnau im Emmental, à Val-de-Ruz, chacun d&apos;eux avec 70 parts sociales de CHF 100. Stahel David est gérant unique avec signature individuelle. Signature collective à deux a été conférée aux associés Meyer Thomas et Röthlisberger Alain. Organe de publication: Feuille officielle suisse du commerce. Communications aux associés: par écrit ou par courriel. Selon déclaration à la constitution de la société, il est renoncé à un contrôle restreint.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Brasserie des 3 Lacs Sàrl",
+        "ehraid": 1780587,
+        "uid": "CHE298141398",
+        "chid": "CH64541332888",
+        "legalSeatId": 6513,
+        "legalSeat": "Laténa",
+        "registryOfCommerceId": 645,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "3af710d9ed4737208bc8065f",
+    "publication_date": "2026-12-09",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | VD | 2026-12-04 | <FT TYPE=\"F\">Brasserie La Mine de Bex SA</FT>, à <FT TYPE=\"S\">Bex</FT>, <FT TYPE=\"A\">CHE-317.443.904</FT> (FOSC du 03.12.2026, p. 0/1006828178). Nouvelle adresse: Route de Massongex 4, 1880 Bex. Bavaud Victor est nommé président. Dupertuis Michael n&apos;est plus président. | adressaenderung | aenderungorgane | Brasserie La Mine de Bex SA | CHE317443904 | CH55011965121 | Bex | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | ACTIVE | 2026-12-09",
+    "categories": [
+      "bier"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006828178)",
+      "011965121"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006834075,
+        "registryOfCommerceId": 550,
+        "registryOfCommerceCanton": "VD",
+        "registryOfCommerceJournalId": 25537,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"F\">Brasserie La Mine de Bex SA</FT>, à <FT TYPE=\"S\">Bex</FT>, <FT TYPE=\"A\">CHE-317.443.904</FT> (FOSC du 03.12.2026, p. 0/1006828178). Nouvelle adresse: Route de Massongex 4, 1880 Bex. Bavaud Victor est nommé président. Dupertuis Michael n&apos;est plus président.",
+        "mutationTypes": [
+          {
+            "id": 16,
+            "key": "adressaenderung"
+          },
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Brasserie La Mine de Bex SA",
+        "ehraid": 1495801,
+        "uid": "CHE317443904",
+        "chid": "CH55011965121",
+        "legalSeatId": 5402,
+        "legalSeat": "Bex",
+        "registryOfCommerceId": 550,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "19494cd7395ee04c711ea97d",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | SG | 2026-12-04 | <FT TYPE=\"N\">De León Gastro GmbH</FT>, in <FT TYPE=\"5\">Buchs (SG)</FT>, <FT TYPE=\"A\">CHE-201.713.902</FT>, Bahnhofstrasse 7, 9470 Buchs SG, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 26.11.2026. Zweck: Die Gesellschaft bezweckt den Betrieb und die Führung von Gastronomie-, Restaurant-, Café- und Barbetrieben sowie die Erbringung damit zusammenhängender Dienstleistungen. Dazu gehören insbesondere die Herstellung und der Handel mit Lebensmitteln und Getränken, Catering, die Organisation und Durchführung von Veranstaltungen sowie Beratungs- und Managementdienstleistungen in den Bereichen Gastronomie und Gastgewerbe. Die Gesellschaft kann Gastronomiekonzepte und Marken entwickeln und vermarkten, Lizenzen vergeben, sich an anderen Unternehmen beteiligen, Zweigniederlassungen errichten sowie sämtliche Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck zusammenhängen. Stammkapital: CHF 20&apos;000.00. Nebenleistungspflichten, Vorhand-, Vorkaufs- oder Kaufsrechte gemäss näherer Umschreibung in den Statuten. Publikationsorgan: SHAB. Mitteilungen der Gesellschaft an die Gesellschafter erfolgen per Brief oder E-Mail an die im Anteilbuch verzeichneten Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Müntener, Harald, von Buchs (SG), in Sevelen, Gesellschafter und Vorsitzender der Geschäftsführung, mit Einzelunterschrift, mit 60 Stammanteilen zu je CHF 100.00; Wälti, Martir, von Schlieren, in Grabs, Gesellschafterin und Geschäftsführerin, mit Einzelunterschrift, mit 140 Stammanteilen zu je CHF 100.00. | status | status.neu | De León Gastro GmbH | CHE201713902 | CH32041075164 | Buchs (SG) | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-09",
+    "categories": [
+      "allgemein",
+      "kaffee_tee",
+      "handel_vertrieb"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "041075164"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833732,
+        "registryOfCommerceId": 320,
+        "registryOfCommerceCanton": "SG",
+        "registryOfCommerceJournalId": 13934,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">De León Gastro GmbH</FT>, in <FT TYPE=\"5\">Buchs (SG)</FT>, <FT TYPE=\"A\">CHE-201.713.902</FT>, Bahnhofstrasse 7, 9470 Buchs SG, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 26.11.2026. Zweck: Die Gesellschaft bezweckt den Betrieb und die Führung von Gastronomie-, Restaurant-, Café- und Barbetrieben sowie die Erbringung damit zusammenhängender Dienstleistungen. Dazu gehören insbesondere die Herstellung und der Handel mit Lebensmitteln und Getränken, Catering, die Organisation und Durchführung von Veranstaltungen sowie Beratungs- und Managementdienstleistungen in den Bereichen Gastronomie und Gastgewerbe. Die Gesellschaft kann Gastronomiekonzepte und Marken entwickeln und vermarkten, Lizenzen vergeben, sich an anderen Unternehmen beteiligen, Zweigniederlassungen errichten sowie sämtliche Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck zusammenhängen. Stammkapital: CHF 20&apos;000.00. Nebenleistungspflichten, Vorhand-, Vorkaufs- oder Kaufsrechte gemäss näherer Umschreibung in den Statuten. Publikationsorgan: SHAB. Mitteilungen der Gesellschaft an die Gesellschafter erfolgen per Brief oder E-Mail an die im Anteilbuch verzeichneten Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Müntener, Harald, von Buchs (SG), in Sevelen, Gesellschafter und Vorsitzender der Geschäftsführung, mit Einzelunterschrift, mit 60 Stammanteilen zu je CHF 100.00; Wälti, Martir, von Schlieren, in Grabs, Gesellschafterin und Geschäftsführerin, mit Einzelunterschrift, mit 140 Stammanteilen zu je CHF 100.00.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "De León Gastro GmbH",
+        "ehraid": 1780730,
+        "uid": "CHE201713902",
+        "chid": "CH32041075164",
+        "legalSeatId": 3271,
+        "legalSeat": "Buchs (SG)",
+        "registryOfCommerceId": 320,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "29bb33d0ebe1c91dcb1c61d3",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | SG | 2026-12-04 | <FT TYPE=\"N\">Egli Reinigung &amp; Alltagshilfe</FT>, in <FT TYPE=\"5\">Wil (SG)</FT>, <FT TYPE=\"A\">CHE-324.426.963</FT>, Weinbergstrasse 11a, 9500 Wil SG, Einzelunternehmen (Neueintragung). Zweck: Reinigung von Privathaushalten und Büros. Haushaltshilfe. Unterstützung für Seniorinnen und Senioren. Einkaufen und Besorgungen. Begleitung und Fahrdienste. Hygiene und Wäschepflege. Eingetragene Personen: Egli, Xhevahire, albanische Staatsangehörige, in Wil SG, Inhaberin, mit Einzelunterschrift. | status | status.neu | Egli Reinigung & Alltagshilfe | CHE324426963 | CH32011075171 | Wil (SG) | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-12-09",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "011075171"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833733,
+        "registryOfCommerceId": 320,
+        "registryOfCommerceCanton": "SG",
+        "registryOfCommerceJournalId": 13935,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">Egli Reinigung &amp; Alltagshilfe</FT>, in <FT TYPE=\"5\">Wil (SG)</FT>, <FT TYPE=\"A\">CHE-324.426.963</FT>, Weinbergstrasse 11a, 9500 Wil SG, Einzelunternehmen (Neueintragung). Zweck: Reinigung von Privathaushalten und Büros. Haushaltshilfe. Unterstützung für Seniorinnen und Senioren. Einkaufen und Besorgungen. Begleitung und Fahrdienste. Hygiene und Wäschepflege. Eingetragene Personen: Egli, Xhevahire, albanische Staatsangehörige, in Wil SG, Inhaberin, mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Egli Reinigung & Alltagshilfe",
+        "ehraid": 1780732,
+        "uid": "CHE324426963",
+        "chid": "CH32011075171",
+        "legalSeatId": 3427,
+        "legalSeat": "Wil (SG)",
+        "registryOfCommerceId": 320,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "32a344059713387df81b36f3",
+    "publication_date": "2026-12-09",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | BE | 2026-12-04 | <FT TYPE=\"F\">Gastro Nardan GmbH</FT>, in <FT TYPE=\"S\">Konolfingen</FT>, <FT TYPE=\"A\">CHE-268.051.661</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 150 vom 06.08.2026, Publ. 1006725299). Statutenänderung: 16.11.2026. Sitz neu: <FT TYPE=\"5\">Bern</FT>. Domizil neu: Bethlehemstrasse 21, 3027 Bern. Zweck neu: Die Gesellschaft bezweckt die Führung eines oder mehrerer gastwirtschaftlicher Betriebe, insbesondere von Cafes, Restaurants und Bars, sowie die Erbringung von Catering-Dienstleistungen. Die Gesellschaft bezweckt ferner die Ausführung allgemeiner Bauarbeiten, insbesondere Neubau-, Umbau-, Renovations-, Sanierungs- und Innenausbauarbeiten, sowie die Erbringung damit zusammenhängender Dienstleistungen. Weiter bezweckt die Gesellschaft die Erbringung von Reinigungsdienstleistungen für private und gewerbliche Kunden, insbesondere Gebäude-, Unterhalts-, Büro-, Fenster-, Bau- und Endreinigungen. Die Gesellschaft bezweckt zudem den Betrieb von Kiosken sowie den Detailhandel mit kiosküblichen Waren, insbesondere Lebensmitteln, Getränken, Tabakwaren, Presseerzeugnissen und Artikeln des täglichen Bedarfs. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten, sich an anderen Unternehmen beteiligen sowie gleichartige oder verwandte Unternehmen erwerben und veräussern. Ausgeschiedene Personen und erloschene Unterschriften: Nardan, Nazan, türkische Staatsangehörige, in Oberdiessbach, Gesellschafterin und Geschäftsführerin, mit Einzelunterschrift, mit 20&apos;000 Stammanteilen zu je CHF 1.00. Eingetragene Personen neu oder mutierend: Hayrat, Mert, türkischer Staatsangehöriger, in Bern, Gesellschafter und Geschäftsführer, mit Einzelunterschrift, mit 20&apos;000 Stammanteilen zu je CHF 1.00. | zweckaenderung | adressaenderung | aenderungorgane | Gastro Nardan GmbH | CHE268051661 | CH03641085969 | Bern | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanz",
+    "categories": [
+      "allgemein",
+      "handel_vertrieb"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006725299)",
+      "03641085969"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833271,
+        "registryOfCommerceId": 36,
+        "registryOfCommerceCanton": "BE",
+        "registryOfCommerceJournalId": 22788,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"F\">Gastro Nardan GmbH</FT>, in <FT TYPE=\"S\">Konolfingen</FT>, <FT TYPE=\"A\">CHE-268.051.661</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 150 vom 06.08.2026, Publ. 1006725299). Statutenänderung: 16.11.2026. Sitz neu: <FT TYPE=\"5\">Bern</FT>. Domizil neu: Bethlehemstrasse 21, 3027 Bern. Zweck neu: Die Gesellschaft bezweckt die Führung eines oder mehrerer gastwirtschaftlicher Betriebe, insbesondere von Cafes, Restaurants und Bars, sowie die Erbringung von Catering-Dienstleistungen. Die Gesellschaft bezweckt ferner die Ausführung allgemeiner Bauarbeiten, insbesondere Neubau-, Umbau-, Renovations-, Sanierungs- und Innenausbauarbeiten, sowie die Erbringung damit zusammenhängender Dienstleistungen. Weiter bezweckt die Gesellschaft die Erbringung von Reinigungsdienstleistungen für private und gewerbliche Kunden, insbesondere Gebäude-, Unterhalts-, Büro-, Fenster-, Bau- und Endreinigungen. Die Gesellschaft bezweckt zudem den Betrieb von Kiosken sowie den Detailhandel mit kiosküblichen Waren, insbesondere Lebensmitteln, Getränken, Tabakwaren, Presseerzeugnissen und Artikeln des täglichen Bedarfs. Die Gesellschaft kann im In- und Ausland Zweigniederlassungen und Tochtergesellschaften errichten, sich an anderen Unternehmen beteiligen sowie gleichartige oder verwandte Unternehmen erwerben und veräussern. Ausgeschiedene Personen und erloschene Unterschriften: Nardan, Nazan, türkische Staatsangehörige, in Oberdiessbach, Gesellschafterin und Geschäftsführerin, mit Einzelunterschrift, mit 20&apos;000 Stammanteilen zu je CHF 1.00. Eingetragene Personen neu oder mutierend: Hayrat, Mert, türkischer Staatsangehöriger, in Bern, Gesellschafter und Geschäftsführer, mit Einzelunterschrift, mit 20&apos;000 Stammanteilen zu je CHF 1.00.",
+        "mutationTypes": [
+          {
+            "id": 11,
+            "key": "zweckaenderung"
+          },
+          {
+            "id": 16,
+            "key": "adressaenderung"
+          },
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Gastro Nardan GmbH",
+        "ehraid": 1762242,
+        "uid": "CHE268051661",
+        "chid": "CH03641085969",
+        "legalSeatId": 351,
+        "legalSeat": "Bern",
+        "registryOfCommerceId": 36,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "9be31fa0fc3da639c6e0f41c",
+    "publication_date": "2026-12-09",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | VS | 2026-12-04 | <FT TYPE=\"F\">GR2P Sàrl</FT>, à <FT TYPE=\"S\">Sierre</FT>, <FT TYPE=\"A\">CHE-218.259.969</FT>, société à responsabilité limitée (No. FOSC 212 du 02.11.2026, Publ. 1006798925). Modification des statuts: 01.12.2026. Nouveau siège: <FT TYPE=\"5\">Sion</FT>. Nouvelle adresse: Rue de la Dent-Blanche 12, 1950 Sion. Nouveau but: La société a pour but la vente de vins, de toutes boissons alcoolisées ou non alcoolisées, de tous types d&apos;articles et accessoires s&apos;y rapportant, ainsi que d&apos;épicerie fine. De plus, la société a pour but la prestation de services, l&apos;organisation d&apos;événements et la formation dans le domaine des vins et spiritueux ainsi que l&apos;exploitation d&apos;un bar à vin, la conception, l&apos;élaboration et le développement de sites internet. La société a également pour but la conception, le développement, l&apos;exploitation et la commercialisation de projets et solutions numériques, notamment sites internet, boutiques en ligne, applications, logiciels et plateformes, ainsi que toutes prestations de conseil, de formation, de communication et de marketing digital, liées ou non au domaine du vin. La société peut constituer des succursales et des filiales et peut participer à d&apos;autres entreprises, tant en Suisse qu&apos;à l&apos;étranger et, de manière générale, exercer toute activité en rapport direct ou indirect avec son but. La société peut acquérir, détenir et aliéner des biens immobiliers tant en Suisse qu&apos;à l&apos;étranger. Elle peut faire, soit pour son compte, soit pour le compte de tiers, toutes opérations financières ainsi que se porter caution ou garantir pour filiales ou pour tiers. | zweckaenderung | adressaenderung | GR2P Sàrl | CHE218259969 | CH62640203548 | Sion | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-09",
+    "categories": [
+      "allgemein",
+      "wein",
+      "spirituosen"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006798925)"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006834182,
+        "registryOfCommerceId": 626,
+        "registryOfCommerceCanton": "VS",
+        "registryOfCommerceJournalId": 5367,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"F\">GR2P Sàrl</FT>, à <FT TYPE=\"S\">Sierre</FT>, <FT TYPE=\"A\">CHE-218.259.969</FT>, société à responsabilité limitée (No. FOSC 212 du 02.11.2026, Publ. 1006798925). Modification des statuts: 01.12.2026. Nouveau siège: <FT TYPE=\"5\">Sion</FT>. Nouvelle adresse: Rue de la Dent-Blanche 12, 1950 Sion. Nouveau but: La société a pour but la vente de vins, de toutes boissons alcoolisées ou non alcoolisées, de tous types d&apos;articles et accessoires s&apos;y rapportant, ainsi que d&apos;épicerie fine. De plus, la société a pour but la prestation de services, l&apos;organisation d&apos;événements et la formation dans le domaine des vins et spiritueux ainsi que l&apos;exploitation d&apos;un bar à vin, la conception, l&apos;élaboration et le développement de sites internet. La société a également pour but la conception, le développement, l&apos;exploitation et la commercialisation de projets et solutions numériques, notamment sites internet, boutiques en ligne, applications, logiciels et plateformes, ainsi que toutes prestations de conseil, de formation, de communication et de marketing digital, liées ou non au domaine du vin. La société peut constituer des succursales et des filiales et peut participer à d&apos;autres entreprises, tant en Suisse qu&apos;à l&apos;étranger et, de manière générale, exercer toute activité en rapport direct ou indirect avec son but. La société peut acquérir, détenir et aliéner des biens immobiliers tant en Suisse qu&apos;à l&apos;étranger. Elle peut faire, soit pour son compte, soit pour le compte de tiers, toutes opérations financières ainsi que se porter caution ou garantir pour filiales ou pour tiers.",
+        "mutationTypes": [
+          {
+            "id": 11,
+            "key": "zweckaenderung"
+          },
+          {
+            "id": 16,
+            "key": "adressaenderung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "GR2P Sàrl",
+        "ehraid": 1438886,
+        "uid": "CHE218259969",
+        "chid": "CH62640203548",
+        "legalSeatId": 6266,
+        "legalSeat": "Sion",
+        "registryOfCommerceId": 626,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "1b1f85af43f6e372c747f442",
+    "publication_date": "2026-12-09",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | SZ | 2026-12-04 | Nachtrag zum im SHAB publizierten TR-Eintrag Nr. 7&apos;075 vom 27.10.2025 <FT TYPE=\"F\">HAUG Confiserie Café Restaurant AG in Liquidation</FT>, in <FT TYPE=\"S\">Schwyz</FT>, <FT TYPE=\"A\">CHE-108.078.466</FT>, Aktiengesellschaft (SHAB Nr. 196 vom 09.10.2026, Publ. 1006778886). Aktien neu: 60 Namenaktien zu CHF 2&apos;000.00 [nicht: 60 vinkulierte Namenaktien zu CHF 2&apos;000.00]. | kapitalaenderung | kapitalaenderung.stueckelung | HAUG Confiserie Café Restaurant AG in Liquidation | CHE108078466 | CH13000001007 | Schwyz | 0106 | Aktiengesellschaft | Société anonyme | Società anonima | Corporation | AG | SA | SA | Ltd | BEING_CANCELLED | 2026-12-09",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006778886)",
+      "000001007"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833405,
+        "registryOfCommerceId": 130,
+        "registryOfCommerceCanton": "SZ",
+        "registryOfCommerceJournalId": 8544,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "Nachtrag zum im SHAB publizierten TR-Eintrag Nr. 7&apos;075 vom 27.10.2025 <FT TYPE=\"F\">HAUG Confiserie Café Restaurant AG in Liquidation</FT>, in <FT TYPE=\"S\">Schwyz</FT>, <FT TYPE=\"A\">CHE-108.078.466</FT>, Aktiengesellschaft (SHAB Nr. 196 vom 09.10.2026, Publ. 1006778886). Aktien neu: 60 Namenaktien zu CHF 2&apos;000.00 [nicht: 60 vinkulierte Namenaktien zu CHF 2&apos;000.00].",
+        "mutationTypes": [
+          {
+            "id": 12,
+            "key": "kapitalaenderung"
+          },
+          {
+            "id": 15,
+            "key": "kapitalaenderung.stueckelung"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "HAUG Confiserie Café Restaurant AG in Liquidation",
+        "ehraid": 29407,
+        "uid": "CHE108078466",
+        "chid": "CH13000001007",
+        "legalSeatId": 1372,
+        "legalSeat": "Schwyz",
+        "registryOfCommerceId": 130,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "BEING_CANCELLED",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "7a048ec6eeeaecc65dc270ee",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | TG | 2026-12-04 | <FT TYPE=\"N\">Historische Mittel-Thurgau-Bahn</FT>, in <FT TYPE=\"5\">Märstetten</FT>, <FT TYPE=\"A\">CHE-324.599.115</FT>, c/o Jürg Schumacher, Weinfelderstrasse 5a, 8560 Märstetten, Verein (Neueintragung). Statutendatum: 30.11.2020. Zweck: Dem Verein obliegt die Vertretung aller Interessen, die dem Erhalt der historischen Substanz der ehemaligen &quot;Mittel-Thurgau-Bahn&quot; dienen. Mittel: Mittel: Mitgliederbeiträge, Erträge aus Vereinsaktivitäten, Sponsoring, Spenden, Legate, Schenkungen sowie Erträge aus Vereinsvermögen. Eingetragene Personen: Schumacher, Jürg, von Märstetten, in Märstetten, Präsident des Vorstandes, mit Kollektivunterschrift zu zweien; Fetzel, Jürg, von Frauenfeld, in Weinfelden, Vizepräsident des Vorstandes, mit Kollektivunterschrift zu zweien; Mente, Michael, von Wolfhalden, in Weinfelden, Vizepräsident des Vorstandes, mit Kollektivunterschrift zu zweien; Blöchlinger, Markus, von Eschenbach (SG), in Frasnacht (Arbon), Mitglied des Vorstandes, mit Kollektivunterschrift zu zweien; Bänziger, Marcel, von Reute (AR), in Romanshorn, Mitglied des Vorstandes, ohne Zeichnungsberechtigung; Gast, Peter, genannt Pesche, von Valbroye, in Reutigen, Mitglied des Vorstandes, ohne Zeichnungsberechtigung; Rutschmann, Daniel, von Dietlikon, in Dietlikon, Mitglied des Vorstandes, ohne Zeichnungsberechtigung; Schmidt, Thomas, von Schaffhausen, in Lengwil, Mitglied des Vorstandes, ohne Zeichnungsberechtigung. | status | status.neu | Historische Mittel-Thurgau-Bahn | CHE324599115 | CH44060452075 | Märstetten | 0109 | Verein | Association | Associazione | Association | Verein | Asso | Asso | Asso | ACTIVE | 2026-12-09",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "060452075"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833890,
+        "registryOfCommerceId": 440,
+        "registryOfCommerceCanton": "TG",
+        "registryOfCommerceJournalId": 7535,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">Historische Mittel-Thurgau-Bahn</FT>, in <FT TYPE=\"5\">Märstetten</FT>, <FT TYPE=\"A\">CHE-324.599.115</FT>, c/o Jürg Schumacher, Weinfelderstrasse 5a, 8560 Märstetten, Verein (Neueintragung). Statutendatum: 30.11.2020. Zweck: Dem Verein obliegt die Vertretung aller Interessen, die dem Erhalt der historischen Substanz der ehemaligen &quot;Mittel-Thurgau-Bahn&quot; dienen. Mittel: Mittel: Mitgliederbeiträge, Erträge aus Vereinsaktivitäten, Sponsoring, Spenden, Legate, Schenkungen sowie Erträge aus Vereinsvermögen. Eingetragene Personen: Schumacher, Jürg, von Märstetten, in Märstetten, Präsident des Vorstandes, mit Kollektivunterschrift zu zweien; Fetzel, Jürg, von Frauenfeld, in Weinfelden, Vizepräsident des Vorstandes, mit Kollektivunterschrift zu zweien; Mente, Michael, von Wolfhalden, in Weinfelden, Vizepräsident des Vorstandes, mit Kollektivunterschrift zu zweien; Blöchlinger, Markus, von Eschenbach (SG), in Frasnacht (Arbon), Mitglied des Vorstandes, mit Kollektivunterschrift zu zweien; Bänziger, Marcel, von Reute (AR), in Romanshorn, Mitglied des Vorstandes, ohne Zeichnungsberechtigung; Gast, Peter, genannt Pesche, von Valbroye, in Reutigen, Mitglied des Vorstandes, ohne Zeichnungsberechtigung; Rutschmann, Daniel, von Dietlikon, in Dietlikon, Mitglied des Vorstandes, ohne Zeichnungsberechtigung; Schmidt, Thomas, von Schaffhausen, in Lengwil, Mitglied des Vorstandes, ohne Zeichnungsberechtigung.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Historische Mittel-Thurgau-Bahn",
+        "ehraid": 1780761,
+        "uid": "CHE324599115",
+        "chid": "CH44060452075",
+        "legalSeatId": 4941,
+        "legalSeat": "Märstetten",
+        "registryOfCommerceId": 440,
+        "legalForm": {
+          "id": 6,
+          "uid": "0109",
+          "name": {
+            "de": "Verein",
+            "fr": "Association",
+            "it": "Associazione",
+            "en": "Association"
+          },
+          "shortName": {
+            "de": "Verein",
+            "fr": "Asso",
+            "it": "Asso",
+            "en": "Asso"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "44729a9f728164cc07baaf97",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | BE | 2026-12-04 | <FT TYPE=\"N\">Kafiwage GmbH</FT>, in <FT TYPE=\"5\">Oberbipp</FT>, <FT TYPE=\"A\">CHE-161.540.881</FT>, Hasenweg 8, 4538 Oberbipp, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 16.11.2026. Zweck: Die Gesellschaft bezweckt den Betrieb eines Kaffeewagens sowie den Verkauf von Kaffee, Kaffeebohnen, Gebäck, selbst hergestellten Kerzen und Blumenarrangements. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Stammkapital: CHF 20&apos;000.00. Nebenleistungspflichten, Vorhand-, Vorkaufs- oder Kaufsrechte: gemäss näherer Umschreibung in den Statuten. Publikationsorgan: SHAB. Mitteilungen an die Gesellschafter: per Brief oder E-Mail. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Graber, Tanja, von Bottenwil, in Oberbipp, Gesellschafterin und Vorsitzende der Geschäftsführung, mit Einzelunterschrift, mit 100 Stammanteilen zu je CHF 100.00; Schmid, Olivier Kuno, von Tegerfelden, in Oberbipp, Gesellschafter und Geschäftsführer, mit Einzelunterschrift, mit 100 Stammanteilen zu je CHF 100.00. | status | status.neu | Kafiwage GmbH | CHE161540881 | CH03641099589 | Oberbipp | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-09",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "03641099589"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833245,
+        "registryOfCommerceId": 36,
+        "registryOfCommerceCanton": "BE",
+        "registryOfCommerceJournalId": 22762,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">Kafiwage GmbH</FT>, in <FT TYPE=\"5\">Oberbipp</FT>, <FT TYPE=\"A\">CHE-161.540.881</FT>, Hasenweg 8, 4538 Oberbipp, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 16.11.2026. Zweck: Die Gesellschaft bezweckt den Betrieb eines Kaffeewagens sowie den Verkauf von Kaffee, Kaffeebohnen, Gebäck, selbst hergestellten Kerzen und Blumenarrangements. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Stammkapital: CHF 20&apos;000.00. Nebenleistungspflichten, Vorhand-, Vorkaufs- oder Kaufsrechte: gemäss näherer Umschreibung in den Statuten. Publikationsorgan: SHAB. Mitteilungen an die Gesellschafter: per Brief oder E-Mail. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Graber, Tanja, von Bottenwil, in Oberbipp, Gesellschafterin und Vorsitzende der Geschäftsführung, mit Einzelunterschrift, mit 100 Stammanteilen zu je CHF 100.00; Schmid, Olivier Kuno, von Tegerfelden, in Oberbipp, Gesellschafter und Geschäftsführer, mit Einzelunterschrift, mit 100 Stammanteilen zu je CHF 100.00.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Kafiwage GmbH",
+        "ehraid": 1780656,
+        "uid": "CHE161540881",
+        "chid": "CH03641099589",
+        "legalSeatId": 983,
+        "legalSeat": "Oberbipp",
+        "registryOfCommerceId": 36,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "9cb8aa95a6e1397a8b2fc4d9",
+    "publication_date": "2026-12-09",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | FR | 2026-12-04 | <FT TYPE=\"F\">Kunstkaffeehaus Que Sera GmbH</FT>, in <FT TYPE=\"S\">Murten</FT>, <FT TYPE=\"A\">CHE-178.530.804</FT> (FOSC du 30.09.2015, p. 0/2400393). Die Gesellschaft wird gemäss Beschluss der Gesellschafterversammlung vom 15.09.2026 aufgelöst. Neue Firma: <FT TYPE=\"N\">Kunstkaffeehaus Que Sera GmbH in Liq.</FT>. Neue zusätzliche Adresse: Liquidationsadresse: Schattengässli 3, c/o Buchhaltungsservice Wälti AG, Herrn Jürg Wälti, Postfach 50, 4800 Zofingen. Eingetragene Personen geändert: Schlup Werner, Gesellschafter, Geschäftsführer, Einzelunterschrift, neu Gesellschafter, Geschäftsführer, ohne Unterschrift, nun in Traben-Trarbach (DE); Känzig Schlup Elisabeth, Gesellschafterin, vorsitzende Geschäftsführerin, Einzelunterschrift, neu Gesellschafterin, vorsitzende Geschäftsführerin, ohne Unterschrift, nun in Traben-Trarbach (DE). Neu eingetragene Person: Buchhaltungsservice Wälti AG (<FT TYPE=\"B\">CHE-491.798.486</FT>), in Zofingen, Liquidatorin. | status | status.aufl | status.aufl.liq | aenderungorgane | Kunstkaffeehaus Que Sera GmbH in Liq. | CHE178530804 | CH21735589742 | Murten | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | BEING_CANCELLED | 2026-12-09",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": []
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833562,
+        "registryOfCommerceId": 217,
+        "registryOfCommerceCanton": "FR",
+        "registryOfCommerceJournalId": 8612,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"F\">Kunstkaffeehaus Que Sera GmbH</FT>, in <FT TYPE=\"S\">Murten</FT>, <FT TYPE=\"A\">CHE-178.530.804</FT> (FOSC du 30.09.2015, p. 0/2400393). Die Gesellschaft wird gemäss Beschluss der Gesellschafterversammlung vom 15.09.2026 aufgelöst. Neue Firma: <FT TYPE=\"N\">Kunstkaffeehaus Que Sera GmbH in Liq.</FT>. Neue zusätzliche Adresse: Liquidationsadresse: Schattengässli 3, c/o Buchhaltungsservice Wälti AG, Herrn Jürg Wälti, Postfach 50, 4800 Zofingen. Eingetragene Personen geändert: Schlup Werner, Gesellschafter, Geschäftsführer, Einzelunterschrift, neu Gesellschafter, Geschäftsführer, ohne Unterschrift, nun in Traben-Trarbach (DE); Känzig Schlup Elisabeth, Gesellschafterin, vorsitzende Geschäftsführerin, Einzelunterschrift, neu Gesellschafterin, vorsitzende Geschäftsführerin, ohne Unterschrift, nun in Traben-Trarbach (DE). Neu eingetragene Person: Buchhaltungsservice Wälti AG (<FT TYPE=\"B\">CHE-491.798.486</FT>), in Zofingen, Liquidatorin.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 3,
+            "key": "status.aufl"
+          },
+          {
+            "id": 4,
+            "key": "status.aufl.liq"
+          },
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Kunstkaffeehaus Que Sera GmbH in Liq.",
+        "ehraid": 1236812,
+        "uid": "CHE178530804",
+        "chid": "CH21735589742",
+        "legalSeatId": 2275,
+        "legalSeat": "Murten",
+        "registryOfCommerceId": 217,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "BEING_CANCELLED",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "5be0b6c7a757c18312094b82",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | ZH | 2026-12-04 | <FT TYPE=\"N\">Lenaris GmbH</FT> <FT TYPE=\"V\">(Lenaris Sàrl) (Lenaris LLC)</FT>, in <FT TYPE=\"5\">Weiningen (ZH)</FT>, <FT TYPE=\"A\">CHE-417.842.736</FT>, Badenerstrasse 56, 8104 Weiningen ZH, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 01.12.2026. Zweck: Die Gesellschaft bezweckt die Erbringung von Beratungs-, Schulungs- und Weiterbildungsdienstleistungen, insbesondere in den Bereichen künstliche Intelligenz, Informatik und Digitalisierung und die Entwicklung, den Vertrieb, den Betrieb und die Lizenzierung von Software sowie die Erbringung von damit zusammenhängenden Dienstleistungen im In- und Ausland. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmungen im In- und Ausland beteiligen. Die Gesellschaft kann im In- und Ausland Immaterialgüterrechte und Grundeigentum erwerben, verwalten, belasten und veräussern sowie überhaupt alle Geschäfte tätigen, die mit dem Zweck zusammenhängen oder diesen zu fördern geeignet sind. Stammkapital: CHF 20&apos;000.00. Publikationsorgan: SHAB. Mitteilungen der Gesellschaft an die Gesellschafter erfolgen schriftlich per Brief, E-Mail oder andere elektronische Medien an die im Anteilbuch eingetragenen Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Wabbel, Fabian, von Zürich, in Weiningen (ZH), Gesellschafter und Geschäftsführer, mit Einzelunterschrift, mit 20&apos;000 Stammanteilen zu je CHF 1.00. | status | status.neu | Lenaris GmbH | CHE417842736 | CH02040945052 | Weiningen (ZH) | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-09",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "02040945052"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833056,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 57148,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">Lenaris GmbH</FT> <FT TYPE=\"V\">(Lenaris Sàrl) (Lenaris LLC)</FT>, in <FT TYPE=\"5\">Weiningen (ZH)</FT>, <FT TYPE=\"A\">CHE-417.842.736</FT>, Badenerstrasse 56, 8104 Weiningen ZH, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 01.12.2026. Zweck: Die Gesellschaft bezweckt die Erbringung von Beratungs-, Schulungs- und Weiterbildungsdienstleistungen, insbesondere in den Bereichen künstliche Intelligenz, Informatik und Digitalisierung und die Entwicklung, den Vertrieb, den Betrieb und die Lizenzierung von Software sowie die Erbringung von damit zusammenhängenden Dienstleistungen im In- und Ausland. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmungen im In- und Ausland beteiligen. Die Gesellschaft kann im In- und Ausland Immaterialgüterrechte und Grundeigentum erwerben, verwalten, belasten und veräussern sowie überhaupt alle Geschäfte tätigen, die mit dem Zweck zusammenhängen oder diesen zu fördern geeignet sind. Stammkapital: CHF 20&apos;000.00. Publikationsorgan: SHAB. Mitteilungen der Gesellschaft an die Gesellschafter erfolgen schriftlich per Brief, E-Mail oder andere elektronische Medien an die im Anteilbuch eingetragenen Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Wabbel, Fabian, von Zürich, in Weiningen (ZH), Gesellschafter und Geschäftsführer, mit Einzelunterschrift, mit 20&apos;000 Stammanteilen zu je CHF 1.00.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Lenaris GmbH",
+        "ehraid": 1780679,
+        "uid": "CHE417842736",
+        "chid": "CH02040945052",
+        "legalSeatId": 251,
+        "legalSeat": "Weiningen (ZH)",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "b37de6239f6012f8c2b7fb90",
+    "publication_date": "2026-12-09",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | BE | 2026-12-04 | <FT TYPE=\"F\">Personalvorsorgestiftung GLB</FT>, in <FT TYPE=\"S\">Langnau im Emmental</FT>, <FT TYPE=\"A\">CHE-109.708.235</FT>, Stiftung (SHAB Nr. 120 vom 25.06.2025, Publ. 1006365410). Ausgeschiedene Personen und erloschene Unterschriften: Gerber, Florian, von Langnau im Emmental, in Langnau im Emmental, Präsident des Stiftungsrates, mit Kollektivunterschrift zu zweien; Weber, Michael, von Freienbach, in Pfäffikon ZH (Pfäffikon), Mitglied des Stiftungsrates, ohne Zeichnungsberechtigung. Eingetragene Personen neu oder mutierend: Kobel, Bruno, von Langnau im Emmental, in Langnau im Emmental, Präsident des Stiftungsrates, mit Kollektivunterschrift zu zweien; Egli, Sabrina, von Signau, in Thun, Mitglied des Stiftungsrates, ohne Zeichnungsberechtigung; Bieri, Thomas, von Thun, in Thun, Geschäftsführer, mit Kollektivunterschrift zu zweien. | aenderungorgane | Personalvorsorgestiftung GLB | CHE109708235 | CH05370070437 | Langnau im Emmental | 0110 | Stiftung | Fondation | Fondazione | Foundation | Stift | Fond | Fond | Found | ACTIVE | 2026-12-09",
+    "categories": [
+      "bier"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006365410)",
+      "05370070437"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833291,
+        "registryOfCommerceId": 36,
+        "registryOfCommerceCanton": "BE",
+        "registryOfCommerceJournalId": 22808,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"F\">Personalvorsorgestiftung GLB</FT>, in <FT TYPE=\"S\">Langnau im Emmental</FT>, <FT TYPE=\"A\">CHE-109.708.235</FT>, Stiftung (SHAB Nr. 120 vom 25.06.2025, Publ. 1006365410). Ausgeschiedene Personen und erloschene Unterschriften: Gerber, Florian, von Langnau im Emmental, in Langnau im Emmental, Präsident des Stiftungsrates, mit Kollektivunterschrift zu zweien; Weber, Michael, von Freienbach, in Pfäffikon ZH (Pfäffikon), Mitglied des Stiftungsrates, ohne Zeichnungsberechtigung. Eingetragene Personen neu oder mutierend: Kobel, Bruno, von Langnau im Emmental, in Langnau im Emmental, Präsident des Stiftungsrates, mit Kollektivunterschrift zu zweien; Egli, Sabrina, von Signau, in Thun, Mitglied des Stiftungsrates, ohne Zeichnungsberechtigung; Bieri, Thomas, von Thun, in Thun, Geschäftsführer, mit Kollektivunterschrift zu zweien.",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Personalvorsorgestiftung GLB",
+        "ehraid": 273742,
+        "uid": "CHE109708235",
+        "chid": "CH05370070437",
+        "legalSeatId": 902,
+        "legalSeat": "Langnau im Emmental",
+        "registryOfCommerceId": 36,
+        "legalForm": {
+          "id": 7,
+          "uid": "0110",
+          "name": {
+            "de": "Stiftung",
+            "fr": "Fondation",
+            "it": "Fondazione",
+            "en": "Foundation"
+          },
+          "shortName": {
+            "de": "Stift",
+            "fr": "Fond",
+            "it": "Fond",
+            "en": "Found"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "2853a09b53167cd71d9921b1",
+    "publication_date": "2026-12-09",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | ZH | 2026-12-04 | <FT TYPE=\"F\">PIK Renovationen GmbH</FT>, in <FT TYPE=\"S\">Weiningen (ZH)</FT>, <FT TYPE=\"A\">CHE-212.033.409</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 31 vom 16.02.2026, Publ. 1006570168). Firma neu: <FT TYPE=\"N\">PIK Renovationen GmbH in Liquidation</FT>. Mit Urteil vom 01.12.2026 hat das Konkursgericht des Bezirksgerichts Dietikon über die Gesellschaft mit Wirkung ab dem 01.12.2026, 10.00 Uhr, den Konkurs eröffnet; demnach ist die Gesellschaft aufgelöst. | status | status.aufl | status.aufl.konk | PIK Renovationen GmbH in Liquidation | CHE212033409 | CH40044465863 | Weiningen (ZH) | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | BEING_CANCELLED | 2026-12-09",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006570168)",
+      "0044465863"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833153,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 57246,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"F\">PIK Renovationen GmbH</FT>, in <FT TYPE=\"S\">Weiningen (ZH)</FT>, <FT TYPE=\"A\">CHE-212.033.409</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 31 vom 16.02.2026, Publ. 1006570168). Firma neu: <FT TYPE=\"N\">PIK Renovationen GmbH in Liquidation</FT>. Mit Urteil vom 01.12.2026 hat das Konkursgericht des Bezirksgerichts Dietikon über die Gesellschaft mit Wirkung ab dem 01.12.2026, 10.00 Uhr, den Konkurs eröffnet; demnach ist die Gesellschaft aufgelöst.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 3,
+            "key": "status.aufl"
+          },
+          {
+            "id": 5,
+            "key": "status.aufl.konk"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "PIK Renovationen GmbH in Liquidation",
+        "ehraid": 1414211,
+        "uid": "CHE212033409",
+        "chid": "CH40044465863",
+        "legalSeatId": 251,
+        "legalSeat": "Weiningen (ZH)",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "BEING_CANCELLED",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "f54cba8285deab700ade530f",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | ZH | 2026-12-04 | <FT TYPE=\"N\">Pizzeria Linde GmbH</FT>, in <FT TYPE=\"5\">Hüntwangen</FT>, <FT TYPE=\"A\">CHE-414.429.564</FT>, Linde 16, 8194 Hüntwangen, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 25.11.2026. Zweck: Die Gesellschaft bezweckt den Betrieb eines oder mehrerer Restaurants und Pizzerias sowie die Herstellung und den Verkauf von Speisen und Getränken, einschliesslich Take-Away. Sie betreibt zudem einen Kurierdienst für die Lieferung von Speisen und Getränken, im eigenen Namen und für Dritte. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für Verbindlichkeiten verbundener Gesellschaften abgeben. Stammkapital: CHF 20&apos;000.00. Publikationsorgan: SHAB. Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen per Brief oder E-Mail an die im Anteilbuch verzeichneten Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Cucciniello, Matteo, italienischer Staatsangehöriger, in Hüntwangen, Gesellschafter und Vorsitzender der Geschäftsführung, mit Einzelunterschrift, mit 10 Stammanteilen zu je CHF 1&apos;000.00; Gigliotti, Marco, italienischer Staatsangehöriger, in Wil (ZH), Gesellschafter und Geschäftsführer, mit Einzelunterschrift, mit 10 Stammanteilen zu je CHF 1&apos;000.00. | status | status.neu | Pizzeria Linde GmbH | CHE414429564 | CH02040944379 | Hüntwangen | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-1",
+    "categories": [
+      "allgemein"
+    ],
+    "confidence": 60,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "02040944379"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833064,
+        "registryOfCommerceId": 20,
+        "registryOfCommerceCanton": "ZH",
+        "registryOfCommerceJournalId": 57156,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">Pizzeria Linde GmbH</FT>, in <FT TYPE=\"5\">Hüntwangen</FT>, <FT TYPE=\"A\">CHE-414.429.564</FT>, Linde 16, 8194 Hüntwangen, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 25.11.2026. Zweck: Die Gesellschaft bezweckt den Betrieb eines oder mehrerer Restaurants und Pizzerias sowie die Herstellung und den Verkauf von Speisen und Getränken, einschliesslich Take-Away. Sie betreibt zudem einen Kurierdienst für die Lieferung von Speisen und Getränken, im eigenen Namen und für Dritte. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für Verbindlichkeiten verbundener Gesellschaften abgeben. Stammkapital: CHF 20&apos;000.00. Publikationsorgan: SHAB. Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen per Brief oder E-Mail an die im Anteilbuch verzeichneten Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Cucciniello, Matteo, italienischer Staatsangehöriger, in Hüntwangen, Gesellschafter und Vorsitzender der Geschäftsführung, mit Einzelunterschrift, mit 10 Stammanteilen zu je CHF 1&apos;000.00; Gigliotti, Marco, italienischer Staatsangehöriger, in Wil (ZH), Gesellschafter und Geschäftsführer, mit Einzelunterschrift, mit 10 Stammanteilen zu je CHF 1&apos;000.00.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Pizzeria Linde GmbH",
+        "ehraid": 1780626,
+        "uid": "CHE414429564",
+        "chid": "CH02040944379",
+        "legalSeatId": 61,
+        "legalSeat": "Hüntwangen",
+        "registryOfCommerceId": 20,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "3c2685f8c659eeb10e51cabb",
+    "publication_date": "2026-12-09",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | SH | 2026-12-04 | <FT TYPE=\"F\">QLOCKTWO Swiss GmbH</FT>, in <FT TYPE=\"S\">Neuhausen am Rheinfall</FT>, <FT TYPE=\"A\">CHE-362.730.356</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 117 vom 22.06.2026, Publ. 1006684191). Ausgeschiedene Personen und erloschene Unterschriften: Adamik, Jens, deutscher Staatsangehöriger, in Weinheim (DE), mit Einzelprokura. | aenderungorgane | QLOCKTWO Swiss GmbH | CHE362730356 | CH29040206863 | Neuhausen am Rheinfall | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-09",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006684191)",
+      "040206863"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833711,
+        "registryOfCommerceId": 290,
+        "registryOfCommerceCanton": "SH",
+        "registryOfCommerceJournalId": 2401,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"F\">QLOCKTWO Swiss GmbH</FT>, in <FT TYPE=\"S\">Neuhausen am Rheinfall</FT>, <FT TYPE=\"A\">CHE-362.730.356</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 117 vom 22.06.2026, Publ. 1006684191). Ausgeschiedene Personen und erloschene Unterschriften: Adamik, Jens, deutscher Staatsangehöriger, in Weinheim (DE), mit Einzelprokura.",
+        "mutationTypes": [
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "QLOCKTWO Swiss GmbH",
+        "ehraid": 1475443,
+        "uid": "CHE362730356",
+        "chid": "CH29040206863",
+        "legalSeatId": 2937,
+        "legalSeat": "Neuhausen am Rheinfall",
+        "registryOfCommerceId": 290,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "69e37feaa42e3579c8ac9819",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | VD | 2026-12-04 | <FT TYPE=\"N\">Restaurant Kosann Sàrl</FT>, à <FT TYPE=\"5\">Morges</FT>, Rue de Lausanne 39a, 1110 Morges, <FT TYPE=\"A\">CHE-498.872.592</FT>. Nouvelle société à responsabilité limitée. Statuts: 25.11.2026. But: la société a pour but l&apos;exploitation d&apos;établissements de restauration et de service de repas de toutes sortes, notamment de restaurants, cafés, salons de thé et entreprises de traiteur, ainsi que l&apos;achat, la vente, l&apos;importation et l&apos;exportation de denrées alimentaires et de boissons de toutes sortes. La société peut constituer des succursales et des filiales et peut participer à d&apos;autres entreprises, tant en Suisse qu&apos;à l&apos;étranger et, de manière générale, exercer toute activité en rapport direct ou indirect avec son but. La société peut acquérir, détenir et aliéner des biens immobiliers tant en Suisse qu&apos;à l&apos;étranger. Elle peut faire, soit pour son compte, soit pour le compte de tiers, toutes opérations financières ainsi que se porter caution ou garant pour des filiales ou des tiers. Obligation de fournir des prestations accessoires, droits de préférence, de préemption ou d&apos;emption: pour les détails, voir les statuts. Capital social: CHF 20&apos;000. Associé-gérant avec signature individuelle: Leng Zhuoyue, de Pully, à Prilly, avec 200 parts de CHF 100. Organe de publication: Feuille officielle suisse du commerce. Communications aux associés: par lettre ou par courriel. Selon déclaration à la constitution de la société, il est renoncé à un contrôle restreint. | status | status.neu | Restaurant Kosann Sàrl | CHE498872592 | CH55012605612 | Morges | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-09",
+    "categories": [
+      "allgemein",
+      "kaffee_tee"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "012605612"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006834056,
+        "registryOfCommerceId": 550,
+        "registryOfCommerceCanton": "VD",
+        "registryOfCommerceJournalId": 25520,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">Restaurant Kosann Sàrl</FT>, à <FT TYPE=\"5\">Morges</FT>, Rue de Lausanne 39a, 1110 Morges, <FT TYPE=\"A\">CHE-498.872.592</FT>. Nouvelle société à responsabilité limitée. Statuts: 25.11.2026. But: la société a pour but l&apos;exploitation d&apos;établissements de restauration et de service de repas de toutes sortes, notamment de restaurants, cafés, salons de thé et entreprises de traiteur, ainsi que l&apos;achat, la vente, l&apos;importation et l&apos;exportation de denrées alimentaires et de boissons de toutes sortes. La société peut constituer des succursales et des filiales et peut participer à d&apos;autres entreprises, tant en Suisse qu&apos;à l&apos;étranger et, de manière générale, exercer toute activité en rapport direct ou indirect avec son but. La société peut acquérir, détenir et aliéner des biens immobiliers tant en Suisse qu&apos;à l&apos;étranger. Elle peut faire, soit pour son compte, soit pour le compte de tiers, toutes opérations financières ainsi que se porter caution ou garant pour des filiales ou des tiers. Obligation de fournir des prestations accessoires, droits de préférence, de préemption ou d&apos;emption: pour les détails, voir les statuts. Capital social: CHF 20&apos;000. Associé-gérant avec signature individuelle: Leng Zhuoyue, de Pully, à Prilly, avec 200 parts de CHF 100. Organe de publication: Feuille officielle suisse du commerce. Communications aux associés: par lettre ou par courriel. Selon déclaration à la constitution de la société, il est renoncé à un contrôle restreint.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Restaurant Kosann Sàrl",
+        "ehraid": 1780663,
+        "uid": "CHE498872592",
+        "chid": "CH55012605612",
+        "legalSeatId": 5642,
+        "legalSeat": "Morges",
+        "registryOfCommerceId": 550,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "4a09acf3988ef61a435cb081",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | TG | 2026-12-04 | <FT TYPE=\"N\">Shibuya Food GmbH</FT>, in <FT TYPE=\"5\">Weinfelden</FT>, <FT TYPE=\"A\">CHE-276.497.102</FT>, Wilerstrasse 8, 8570 Weinfelden, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 27.11.2026. Zweck: Die Gesellschaft bezweckt den Betrieb von Restaurants und Take Aways, Lieferdienstleistungen sowie den Handel mit Lebensmitteln. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland gründen und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundstücke erwerben, belasten, veräussern und verwalten. Sie kann ausserdem Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte übernehmen. Stammkapital: CHF 20&apos;000.00. Publikationsorgan: SHAB. Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen per Brief oder E-Mail an die im Anteilbuch verzeichneten Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Hsiang, Jacopo, italienischer Staatsangehöriger, in Tuggen, Gesellschafter und Vorsitzender der Geschäftsführung, mit Einzelunterschrift, mit 30 Stammanteilen zu je CHF 200.00; Allon, Nancy, niederländische Staatsangehörige, in Tuggen, Gesellschafterin und Geschäftsführerin, mit Einzelunterschrift, mit 10 Stammanteilen zu je CHF 200.00; Huang, Yuke, schwedischer Staatsangehöriger, in Cham, Gesellschafter und Geschäftsführer, mit Kollektivunterschrift zu zweien, mit 30 Stammanteilen zu je CHF 200.00; Ji, Hongyu, schwedischer Staatsangehöriger, in Cham, Gesellschafter und Geschäftsführer, mit Kollektivunterschrift zu zweien, mit 30 Stammanteilen zu je CHF 200.00. | status | status.neu | Shibuya Food GmbH | CHE276497102 | CH44040452926 | Weinfelden | 0107 | Gesellschaft mit beschr",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "040452926"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833891,
+        "registryOfCommerceId": 440,
+        "registryOfCommerceCanton": "TG",
+        "registryOfCommerceJournalId": 7536,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">Shibuya Food GmbH</FT>, in <FT TYPE=\"5\">Weinfelden</FT>, <FT TYPE=\"A\">CHE-276.497.102</FT>, Wilerstrasse 8, 8570 Weinfelden, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 27.11.2026. Zweck: Die Gesellschaft bezweckt den Betrieb von Restaurants und Take Aways, Lieferdienstleistungen sowie den Handel mit Lebensmitteln. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland gründen und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundstücke erwerben, belasten, veräussern und verwalten. Sie kann ausserdem Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte übernehmen. Stammkapital: CHF 20&apos;000.00. Publikationsorgan: SHAB. Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen per Brief oder E-Mail an die im Anteilbuch verzeichneten Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Hsiang, Jacopo, italienischer Staatsangehöriger, in Tuggen, Gesellschafter und Vorsitzender der Geschäftsführung, mit Einzelunterschrift, mit 30 Stammanteilen zu je CHF 200.00; Allon, Nancy, niederländische Staatsangehörige, in Tuggen, Gesellschafterin und Geschäftsführerin, mit Einzelunterschrift, mit 10 Stammanteilen zu je CHF 200.00; Huang, Yuke, schwedischer Staatsangehöriger, in Cham, Gesellschafter und Geschäftsführer, mit Kollektivunterschrift zu zweien, mit 30 Stammanteilen zu je CHF 200.00; Ji, Hongyu, schwedischer Staatsangehöriger, in Cham, Gesellschafter und Geschäftsführer, mit Kollektivunterschrift zu zweien, mit 30 Stammanteilen zu je CHF 200.00.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Shibuya Food GmbH",
+        "ehraid": 1780762,
+        "uid": "CHE276497102",
+        "chid": "CH44040452926",
+        "legalSeatId": 4946,
+        "legalSeat": "Weinfelden",
+        "registryOfCommerceId": 440,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "f0075f1585d741d448356ebd",
+    "publication_date": "2026-12-09",
+    "event_type": "mutation",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | GR | 2026-12-04 | <FT TYPE=\"F\">Silca Dorfladen GmbH</FT>, in <FT TYPE=\"S\">Chur</FT>, <FT TYPE=\"A\">CHE-110.538.721</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 158 vom 16.08.2024, Publ. 1006108404). Domizil neu: Calandagass 10, 7023 Haldenstein. Weitere Adressen: [gestrichen: Loëstrasse 80, 7000 Chur]. Ausgeschiedene Personen und erloschene Unterschriften: Muscogiuri, Serena, von Chiasso, in Chur, Gesellschafterin und Geschäftsführerin, mit Kollektivunterschrift zu zweien, mit einem Stammanteil von CHF 10&apos;000.00. Eingetragene Personen neu oder mutierend: Genossenschaft nah und gut (<FT TYPE=\"B\">CHE-156.972.890</FT>), in Chur, Gesellschafterin, mit 2 Stammanteilen zu je CHF 10&apos;000.00; Muscogiuri-Bianchi, Silvana, von Chiasso, in Chur, Vorsitzende der Geschäftsführung, mit Kollektivunterschrift zu zweien [bisher: in Haldenstein, Gesellschafterin und Vorsitzende der Geschäftsführung, mit Kollektivunterschrift zu zweien, mit einem Stammanteil von CHF 10&apos;000.00]; Bundi, Martin, von Ilanz/Glion, in Trin, Geschäftsführer, mit Kollektivunterschrift zu zweien; Weingart, Giancarlo, von St. Moritz, in Chur, Geschäftsführer, mit Kollektivunterschrift zu zweien; Catrina, Arno, von Andeer, in Chur, mit Kollektivunterschrift zu zweien; Dietler, Christof, von Aarberg, in Chur, mit Kollektivunterschrift zu zweien. | adressaenderung | aenderungorgane | Silca Dorfladen GmbH | CHE110538721 | CH35040014586 | Chur | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-09",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006108404)",
+      "040014586"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833805,
+        "registryOfCommerceId": 350,
+        "registryOfCommerceCanton": "GR",
+        "registryOfCommerceJournalId": 6098,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"F\">Silca Dorfladen GmbH</FT>, in <FT TYPE=\"S\">Chur</FT>, <FT TYPE=\"A\">CHE-110.538.721</FT>, Gesellschaft mit beschränkter Haftung (SHAB Nr. 158 vom 16.08.2024, Publ. 1006108404). Domizil neu: Calandagass 10, 7023 Haldenstein. Weitere Adressen: [gestrichen: Loëstrasse 80, 7000 Chur]. Ausgeschiedene Personen und erloschene Unterschriften: Muscogiuri, Serena, von Chiasso, in Chur, Gesellschafterin und Geschäftsführerin, mit Kollektivunterschrift zu zweien, mit einem Stammanteil von CHF 10&apos;000.00. Eingetragene Personen neu oder mutierend: Genossenschaft nah und gut (<FT TYPE=\"B\">CHE-156.972.890</FT>), in Chur, Gesellschafterin, mit 2 Stammanteilen zu je CHF 10&apos;000.00; Muscogiuri-Bianchi, Silvana, von Chiasso, in Chur, Vorsitzende der Geschäftsführung, mit Kollektivunterschrift zu zweien [bisher: in Haldenstein, Gesellschafterin und Vorsitzende der Geschäftsführung, mit Kollektivunterschrift zu zweien, mit einem Stammanteil von CHF 10&apos;000.00]; Bundi, Martin, von Ilanz/Glion, in Trin, Geschäftsführer, mit Kollektivunterschrift zu zweien; Weingart, Giancarlo, von St. Moritz, in Chur, Geschäftsführer, mit Kollektivunterschrift zu zweien; Catrina, Arno, von Andeer, in Chur, mit Kollektivunterschrift zu zweien; Dietler, Christof, von Aarberg, in Chur, mit Kollektivunterschrift zu zweien.",
+        "mutationTypes": [
+          {
+            "id": 16,
+            "key": "adressaenderung"
+          },
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Silca Dorfladen GmbH",
+        "ehraid": 737929,
+        "uid": "CHE110538721",
+        "chid": "CH35040014586",
+        "legalSeatId": 3901,
+        "legalSeat": "Chur",
+        "registryOfCommerceId": 350,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "1f02f5037ee69249bc904848",
+    "publication_date": "2026-12-09",
+    "event_type": "closure",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | SG | 2026-12-04 | <FT TYPE=\"F\">SUNsation</FT>, in <FT TYPE=\"S\">Zuzwil (SG)</FT>, <FT TYPE=\"A\">CHE-183.978.748</FT>, Verein (SHAB Nr. 125 vom 01.07.2024, Publ. 1006071615). Name neu: <FT TYPE=\"N\">SUNsation in Liquidation</FT>. Der Verein ist mit Beschluss der Vereinsversammlung vom 01.12.2026 aufgelöst. Eingetragene Personen neu oder mutierend: Randegger, Christian, von Ossingen, in Eschlikon TG (Eschlikon), Präsident des Vorstandes, Liquidator, mit Einzelunterschrift [bisher: Präsident des Vorstandes, mit Einzelunterschrift]; Dinkwa, Jasmin, von Weinfelden, in Eschlikon TG (Eschlikon), Vizepräsidentin des Vorstandes, Liquidatorin, mit Einzelunterschrift [bisher: Vizepräsidentin des Vorstandes, mit Einzelunterschrift]. | status | status.aufl | status.aufl.liq | aenderungorgane | SUNsation in Liquidation | CHE183978748 | CH32061000971 | Zuzwil (SG) | 0109 | Verein | Association | Associazione | Association | Verein | Asso | Asso | Asso | BEING_CANCELLED | 2026-12-09",
+    "categories": [
+      "wein"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "006071615)",
+      "061000971"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833774,
+        "registryOfCommerceId": 320,
+        "registryOfCommerceCanton": "SG",
+        "registryOfCommerceJournalId": 13976,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"F\">SUNsation</FT>, in <FT TYPE=\"S\">Zuzwil (SG)</FT>, <FT TYPE=\"A\">CHE-183.978.748</FT>, Verein (SHAB Nr. 125 vom 01.07.2024, Publ. 1006071615). Name neu: <FT TYPE=\"N\">SUNsation in Liquidation</FT>. Der Verein ist mit Beschluss der Vereinsversammlung vom 01.12.2026 aufgelöst. Eingetragene Personen neu oder mutierend: Randegger, Christian, von Ossingen, in Eschlikon TG (Eschlikon), Präsident des Vorstandes, Liquidator, mit Einzelunterschrift [bisher: Präsident des Vorstandes, mit Einzelunterschrift]; Dinkwa, Jasmin, von Weinfelden, in Eschlikon TG (Eschlikon), Vizepräsidentin des Vorstandes, Liquidatorin, mit Einzelunterschrift [bisher: Vizepräsidentin des Vorstandes, mit Einzelunterschrift].",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 3,
+            "key": "status.aufl"
+          },
+          {
+            "id": 4,
+            "key": "status.aufl.liq"
+          },
+          {
+            "id": 17,
+            "key": "aenderungorgane"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "SUNsation in Liquidation",
+        "ehraid": 1646812,
+        "uid": "CHE183978748",
+        "chid": "CH32061000971",
+        "legalSeatId": 3426,
+        "legalSeat": "Zuzwil (SG)",
+        "registryOfCommerceId": 320,
+        "legalForm": {
+          "id": 6,
+          "uid": "0109",
+          "name": {
+            "de": "Verein",
+            "fr": "Association",
+            "it": "Associazione",
+            "en": "Association"
+          },
+          "shortName": {
+            "de": "Verein",
+            "fr": "Asso",
+            "it": "Asso",
+            "en": "Asso"
+          }
+        },
+        "status": "BEING_CANCELLED",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "83714361a8b9d3bf7910b47e",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | VS | 2026-12-04 | <FT TYPE=\"N\">Suwimon Labung L&apos;Quat Sous Thai Food</FT>, à <FT TYPE=\"5\">Sion</FT>, <FT TYPE=\"A\">CHE-489.125.065</FT>, Rue de la Blancherie 35, 1950 Sion, entreprise individuelle (Nouvelle inscription). But de l&apos;entreprise: Exploitation d&apos;un restaurant de cuisine thaïlandaise, vente de mets et boissons (avec et sans alcool) sur place et à l&apos;emporter. Personne(s) inscrite(s): Labung, Suwimon, ressortissante thaïlandaise, à Savièse, titulaire, avec signature individuelle. | status | status.neu | Suwimon Labung L'Quat Sous Thai Food | CHE489125065 | CH62610271753 | Sion | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-12-09",
+    "categories": [
+      "allgemein"
+    ],
+    "confidence": 60,
+    "contact_names": [],
+    "emails": [],
+    "phones": [],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": []
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006834168,
+        "registryOfCommerceId": 626,
+        "registryOfCommerceCanton": "VS",
+        "registryOfCommerceJournalId": 5352,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">Suwimon Labung L&apos;Quat Sous Thai Food</FT>, à <FT TYPE=\"5\">Sion</FT>, <FT TYPE=\"A\">CHE-489.125.065</FT>, Rue de la Blancherie 35, 1950 Sion, entreprise individuelle (Nouvelle inscription). But de l&apos;entreprise: Exploitation d&apos;un restaurant de cuisine thaïlandaise, vente de mets et boissons (avec et sans alcool) sur place et à l&apos;emporter. Personne(s) inscrite(s): Labung, Suwimon, ressortissante thaïlandaise, à Savièse, titulaire, avec signature individuelle.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Suwimon Labung L'Quat Sous Thai Food",
+        "ehraid": 1780745,
+        "uid": "CHE489125065",
+        "chid": "CH62610271753",
+        "legalSeatId": 6266,
+        "legalSeat": "Sion",
+        "registryOfCommerceId": 626,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "9d74f0bdcef7038d8dad74de",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | AG | 2026-12-04 | <FT TYPE=\"N\">Tampondruck Locher AG</FT> <FT TYPE=\"V\">(Tampondruck Locher SA) (Tampondruck Locher Ltd)</FT>, in <FT TYPE=\"5\">Oberrohrdorf</FT>, <FT TYPE=\"A\">CHE-148.760.682</FT>, Chellerächer 10, 5452 Oberrohrdorf, Aktiengesellschaft (Neueintragung). Statutendatum: 20.11.2026. Zweck: Die Gesellschaft bezweckt die Erbringung von Dienstleistungen in den Bereichen industrielle Kennzeichnung, Oberflächenveredelung und Bedruckung, insbesondere mittels Tampondruck. Weiter bezweckt sie die Herstellung, Verarbeitung und den Handel mit Konsumgütern sowie Werbe- und GeschenkartikeIn, insbesondere über E-Commerce-Plattformen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Immaterialgüterrechte und Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Aktienkapital: CHF 100&apos;000.00. Liberierung Aktienkapital: CHF 100&apos;000.00. Aktien: 1&apos;000 Namenaktien zu CHF 100.00. Publikationsorgan: SHAB. Die Mitteilungen an die Aktionäre erfolgen durch Brief oder E-Mail an die im Aktienbuch verzeichneten Adressen. Vinkulierung: Die Übertragbarkeit der Namenaktien ist nach Massgabe der Statuten beschränkt. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Locher, Alex, von Remetschwil, in Oberrohrdorf, Mitglied des Verwaltungsrates, mit Einzelunterschrift; Novak-Locher, Tea, von Mellingen, in Oberrohrdorf, mit Einzelunterschrift. | status | status.neu | Tampondruck Locher AG | CHE148760682 | CH40034600207 | Oberrohrdorf | 0106 | Aktiengesellschaft | Société anonyme | Società anon",
+    "categories": [
+      "kaffee_tee"
+    ],
+    "confidence": 80,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "0034600207"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833830,
+        "registryOfCommerceId": 400,
+        "registryOfCommerceCanton": "AG",
+        "registryOfCommerceJournalId": 17349,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">Tampondruck Locher AG</FT> <FT TYPE=\"V\">(Tampondruck Locher SA) (Tampondruck Locher Ltd)</FT>, in <FT TYPE=\"5\">Oberrohrdorf</FT>, <FT TYPE=\"A\">CHE-148.760.682</FT>, Chellerächer 10, 5452 Oberrohrdorf, Aktiengesellschaft (Neueintragung). Statutendatum: 20.11.2026. Zweck: Die Gesellschaft bezweckt die Erbringung von Dienstleistungen in den Bereichen industrielle Kennzeichnung, Oberflächenveredelung und Bedruckung, insbesondere mittels Tampondruck. Weiter bezweckt sie die Herstellung, Verarbeitung und den Handel mit Konsumgütern sowie Werbe- und GeschenkartikeIn, insbesondere über E-Commerce-Plattformen. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Immaterialgüterrechte und Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen. Aktienkapital: CHF 100&apos;000.00. Liberierung Aktienkapital: CHF 100&apos;000.00. Aktien: 1&apos;000 Namenaktien zu CHF 100.00. Publikationsorgan: SHAB. Die Mitteilungen an die Aktionäre erfolgen durch Brief oder E-Mail an die im Aktienbuch verzeichneten Adressen. Vinkulierung: Die Übertragbarkeit der Namenaktien ist nach Massgabe der Statuten beschränkt. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: Locher, Alex, von Remetschwil, in Oberrohrdorf, Mitglied des Verwaltungsrates, mit Einzelunterschrift; Novak-Locher, Tea, von Mellingen, in Oberrohrdorf, mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Tampondruck Locher AG",
+        "ehraid": 1780692,
+        "uid": "CHE148760682",
+        "chid": "CH40034600207",
+        "legalSeatId": 4037,
+        "legalSeat": "Oberrohrdorf",
+        "registryOfCommerceId": 400,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "af9131aedda3adef1576029c",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | LU | 2026-12-04 | <FT TYPE=\"N\">TINY AG</FT>, in <FT TYPE=\"5\">Malters</FT>, <FT TYPE=\"A\">CHE-453.797.994</FT>, Mettlenmatte 6, 6102 Malters, Aktiengesellschaft (Neueintragung). Statutendatum: 30.11.2026. Zweck: Die Gesellschaft bezweckt die Herstellung, Produktion, Gewinnung, Erzeugung, Bearbeitung und den Vertrieb von Getränken, sowie weitere Dienstleistungen im Zusammenhang mit Getränken. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften in der Schweiz und im Ausland errichten, sich an anderen Unternehmungen des In- und des Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben oder sich mit solchen zusammenschliessen sowie alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen. Sie kann Grundstücke, Immaterialgüterrechte und Lizenzen aller Art erwerben, verwalten, belasten und veräussern. Aktienkapital: CHF 100&apos;000.00. Liberierung Aktienkapital: CHF 100&apos;000.00. Aktien: 10&apos;000 vinkulierte Namenaktien zu CHF 10.00. Publikationsorgan: SHAB. Mitteilungen erfolgen per Brief oder E-Mail. Vinkulierung: Die Übertragbarkeit der Namenaktien ist nach Massgabe der Statuten beschränkt. Eingetragene Personen: Rölli, Fabian Emmanuel, von Willisau, in Luzern, Präsident des Verwaltungsrates, Mitglied der Geschäftsleitung, mit Kollektivunterschrift zu zweien; Lecardonnel, Glen, von Grindelwald, in Luzern, Mitglied des Verwaltungsrates, Mitglied der Geschäftsleitung, mit Kollektivunterschrift zu zweien; Rölli, Matthias Andreas, von Willisau, in Luzern, Mitglied des Verwaltungsrates, Mitglied der Geschäftsleitung und Geschäftsführer, mit Kollektivunterschrift zu zweien; Duttweiler &amp; Partner Wirtschaftsprüfung AG (<FT TYPE=\"B\">CHE-113.952.407</FT>), in Liestal, Revisionsstelle. | status | status.neu | TINY AG | CHE453797994 | CH10038250628 | Malters | 0106 | Aktiengesellschaft | Société anonyme | Società anon",
+    "categories": [
+      "allgemein"
+    ],
+    "confidence": 60,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "0038250628"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833336,
+        "registryOfCommerceId": 100,
+        "registryOfCommerceCanton": "LU",
+        "registryOfCommerceJournalId": 12772,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">TINY AG</FT>, in <FT TYPE=\"5\">Malters</FT>, <FT TYPE=\"A\">CHE-453.797.994</FT>, Mettlenmatte 6, 6102 Malters, Aktiengesellschaft (Neueintragung). Statutendatum: 30.11.2026. Zweck: Die Gesellschaft bezweckt die Herstellung, Produktion, Gewinnung, Erzeugung, Bearbeitung und den Vertrieb von Getränken, sowie weitere Dienstleistungen im Zusammenhang mit Getränken. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften in der Schweiz und im Ausland errichten, sich an anderen Unternehmungen des In- und des Auslandes beteiligen, gleichartige oder verwandte Unternehmen erwerben oder sich mit solchen zusammenschliessen sowie alle Geschäfte eingehen und Verträge abschliessen, die geeignet sind, den Zweck der Gesellschaft zu fördern oder die direkt oder indirekt damit im Zusammenhang stehen. Sie kann Grundstücke, Immaterialgüterrechte und Lizenzen aller Art erwerben, verwalten, belasten und veräussern. Aktienkapital: CHF 100&apos;000.00. Liberierung Aktienkapital: CHF 100&apos;000.00. Aktien: 10&apos;000 vinkulierte Namenaktien zu CHF 10.00. Publikationsorgan: SHAB. Mitteilungen erfolgen per Brief oder E-Mail. Vinkulierung: Die Übertragbarkeit der Namenaktien ist nach Massgabe der Statuten beschränkt. Eingetragene Personen: Rölli, Fabian Emmanuel, von Willisau, in Luzern, Präsident des Verwaltungsrates, Mitglied der Geschäftsleitung, mit Kollektivunterschrift zu zweien; Lecardonnel, Glen, von Grindelwald, in Luzern, Mitglied des Verwaltungsrates, Mitglied der Geschäftsleitung, mit Kollektivunterschrift zu zweien; Rölli, Matthias Andreas, von Willisau, in Luzern, Mitglied des Verwaltungsrates, Mitglied der Geschäftsleitung und Geschäftsführer, mit Kollektivunterschrift zu zweien; Duttweiler &amp; Partner Wirtschaftsprüfung AG (<FT TYPE=\"B\">CHE-113.952.407</FT>), in Liestal, Revisionsstelle.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "TINY AG",
+        "ehraid": 1780722,
+        "uid": "CHE453797994",
+        "chid": "CH10038250628",
+        "legalSeatId": 1062,
+        "legalSeat": "Malters",
+        "registryOfCommerceId": 100,
+        "legalForm": {
+          "id": 3,
+          "uid": "0106",
+          "name": {
+            "de": "Aktiengesellschaft",
+            "fr": "Société anonyme",
+            "it": "Società anonima",
+            "en": "Corporation"
+          },
+          "shortName": {
+            "de": "AG",
+            "fr": "SA",
+            "it": "SA",
+            "en": "Ltd"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "11738b4ee1a627077c49b7ab",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | AG | 2026-12-04 | <FT TYPE=\"N\">Wilhelm Tell Imbiss, Inh. V. Qazimi</FT>, in <FT TYPE=\"5\">Aarau</FT>, <FT TYPE=\"A\">CHE-143.478.675</FT>, Delfterstrasse 30, 5004 Aarau, Einzelunternehmen (Neueintragung). Zweck: Vorbereitung und Verkauf von Imbisswaren, insbesondere Pljeskavica, Cevapcici, Pouletbratwürsten, Pommes frites sowie alkoholfreien Getränken. Eingetragene Personen: Qazimi, Vulnet, nordmazedonischer Staatsangehöriger, in Aarau, Inhaber, mit Einzelunterschrift. | status | status.neu | Wilhelm Tell Imbiss, Inh. V. Qazimi | CHE143478675 | CH40016151358 | Aarau | 0101 | Einzelunternehmen | Entreprise individuelle | Ditta individuale | Sole proprietorship | EIU | EI | IPI | SP | ACTIVE | 2026-12-09",
+    "categories": [
+      "allgemein"
+    ],
+    "confidence": 60,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "0016151358"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833884,
+        "registryOfCommerceId": 400,
+        "registryOfCommerceCanton": "AG",
+        "registryOfCommerceJournalId": 17404,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">Wilhelm Tell Imbiss, Inh. V. Qazimi</FT>, in <FT TYPE=\"5\">Aarau</FT>, <FT TYPE=\"A\">CHE-143.478.675</FT>, Delfterstrasse 30, 5004 Aarau, Einzelunternehmen (Neueintragung). Zweck: Vorbereitung und Verkauf von Imbisswaren, insbesondere Pljeskavica, Cevapcici, Pouletbratwürsten, Pommes frites sowie alkoholfreien Getränken. Eingetragene Personen: Qazimi, Vulnet, nordmazedonischer Staatsangehöriger, in Aarau, Inhaber, mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Wilhelm Tell Imbiss, Inh. V. Qazimi",
+        "ehraid": 1780704,
+        "uid": "CHE143478675",
+        "chid": "CH40016151358",
+        "legalSeatId": 4001,
+        "legalSeat": "Aarau",
+        "registryOfCommerceId": 400,
+        "legalForm": {
+          "id": 1,
+          "uid": "0101",
+          "name": {
+            "de": "Einzelunternehmen",
+            "fr": "Entreprise individuelle",
+            "it": "Ditta individuale",
+            "en": "Sole proprietorship"
+          },
+          "shortName": {
+            "de": "EIU",
+            "fr": "EI",
+            "it": "IPI",
+            "en": "SP"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-09",
+        "deletionDate": null
+      }
+    }
+  },
+  {
+    "publication_id": "e4621629349bede91ce23b04",
+    "publication_date": "2026-12-09",
+    "event_type": "new",
+    "company_name": "",
+    "uid": "",
+    "canton": "",
+    "locality": "",
+    "purpose": "2026-12-09 | BS | 2026-12-04 | <FT TYPE=\"N\">Yannick Perroud Architecte GmbH</FT>, in <FT TYPE=\"5\">Basel</FT>, <FT TYPE=\"A\">CHE-184.442.172</FT>, c/o Yannick Perroud, Oberwilerstrasse 102, 4054 Basel, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 16.11.2026. Zweck: Die Gesellschaft bezweckt den Betrieb von Kiosken und Detailhandelsgeschäften sowie den Handel mit Waren aller Art, insbesondere Lebensmitteln, Getränken, Tabakwaren, Presseerzeugnissen und Artikeln des täglichen Bedarfs. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für Verbindlichkeiten verbundener Gesellschaften abgeben. Stammkapital: CHF 20&apos;000.00. Nebenleistungspflichten, Vorhand-, Vorkaufs- oder Kaufrechte gemäss näherer Umschreibung in den Statuten. Publikationsorgan: SHAB. Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen per Brief oder E-Mail an die im Anteilbuch verzeichneten Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: LYFA Holding GmbH (<FT TYPE=\"B\">CHE-388.143.120</FT>), in Basel, Gesellschafterin, mit 200 Stammanteilen zu je CHF 100.00; Perroud, Yannick, von Attalens, in Basel, Geschäftsführer, mit Einzelunterschrift. | status | status.neu | Yannick Perroud Architecte GmbH | CHE184442172 | CH27040105998 | Basel | 0107 | Gesellschaft mit beschränkter Haftung | Société à responsabilité limitée | Società a garanzia limitata | Limited Liability Company | GmbH | Sàrl | Sagl | LLC | ACTIVE | 2026-12-14",
+    "categories": [
+      "allgemein",
+      "handel_vertrieb"
+    ],
+    "confidence": 95,
+    "contact_names": [],
+    "emails": [],
+    "phones": [
+      "040105998"
+    ],
+    "website": "",
+    "contact_sources": {
+      "names": [],
+      "emails": [],
+      "phones": [
+        "ZEFIX/SHAB publication"
+      ]
+    },
+    "source_url": "",
+    "raw": {
+      "sogcPublication": {
+        "sogcDate": "2026-12-09",
+        "sogcId": 1006833635,
+        "registryOfCommerceId": 270,
+        "registryOfCommerceCanton": "BS",
+        "registryOfCommerceJournalId": 8487,
+        "registryOfCommerceJournalDate": "2026-12-04",
+        "message": "<FT TYPE=\"N\">Yannick Perroud Architecte GmbH</FT>, in <FT TYPE=\"5\">Basel</FT>, <FT TYPE=\"A\">CHE-184.442.172</FT>, c/o Yannick Perroud, Oberwilerstrasse 102, 4054 Basel, Gesellschaft mit beschränkter Haftung (Neueintragung). Statutendatum: 16.11.2026. Zweck: Die Gesellschaft bezweckt den Betrieb von Kiosken und Detailhandelsgeschäften sowie den Handel mit Waren aller Art, insbesondere Lebensmitteln, Getränken, Tabakwaren, Presseerzeugnissen und Artikeln des täglichen Bedarfs. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Sicherheiten für Verbindlichkeiten verbundener Gesellschaften abgeben. Stammkapital: CHF 20&apos;000.00. Nebenleistungspflichten, Vorhand-, Vorkaufs- oder Kaufrechte gemäss näherer Umschreibung in den Statuten. Publikationsorgan: SHAB. Mitteilungen der Geschäftsführung an die Gesellschafter erfolgen per Brief oder E-Mail an die im Anteilbuch verzeichneten Adressen. Gemäss Erklärung bei der Gründung der Gesellschaft wird auf eine eingeschränkte Revision verzichtet. Eingetragene Personen: LYFA Holding GmbH (<FT TYPE=\"B\">CHE-388.143.120</FT>), in Basel, Gesellschafterin, mit 200 Stammanteilen zu je CHF 100.00; Perroud, Yannick, von Attalens, in Basel, Geschäftsführer, mit Einzelunterschrift.",
+        "mutationTypes": [
+          {
+            "id": 1,
+            "key": "status"
+          },
+          {
+            "id": 2,
+            "key": "status.neu"
+          }
+        ]
+      },
+      "companyShort": {
+        "name": "Yannick Perroud Architecte GmbH",
+        "ehraid": 1780582,
+        "uid": "CHE184442172",
+        "chid": "CH27040105998",
+        "legalSeatId": 2701,
+        "legalSeat": "Basel",
+        "registryOfCommerceId": 270,
+        "legalForm": {
+          "id": 4,
+          "uid": "0107",
+          "name": {
+            "de": "Gesellschaft mit beschränkter Haftung",
+            "fr": "Société à responsabilité limitée",
+            "it": "Società a garanzia limitata",
+            "en": "Limited Liability Company"
+          },
+          "shortName": {
+            "de": "GmbH",
+            "fr": "Sàrl",
+            "it": "Sagl",
+            "en": "LLC"
+          }
+        },
+        "status": "ACTIVE",
+        "sogcDate": "2026-12-14",
+        "deletionDate": null
+      }
+    }
+  }
+]
